@@ -104,6 +104,22 @@ const config: PillarPageConfig = {
       ],
     },
     {
+      id: "pay-per-lead",
+      eyebrow: "Pay per lead",
+      title: ["Legal pay per lead vs", "owning your lead source"],
+      paras: [
+        "Many attorney lead companies sell on a pay per lead basis: you pay a set price for each lead, or per call in pay per call programs. It is easy to budget and quick to start, which is why most firms try it first.",
+        "The question to ask is what you are left with. With pay per lead, the company that sold you the lead keeps the ads, the audience data and the right to sell to your competitors. When you buy attorney leads this way, you are renting demand.",
+        "Lawyer lead generation in your own ad account costs ad spend plus a fee instead of a per-lead price. Every lead is exclusive, and the account, the creative and the data stay with your firm. Compare the two on cost per signed case over a few months, not on the price of a single lead.",
+      ],
+      list: [
+        "Pay per lead: predictable price, shared or exclusive depending on the vendor",
+        "Pay per call: you pay for phone calls of a minimum length",
+        "Pay per signed case: highest price, lowest risk",
+        "Own campaigns: ad spend plus a fee, leads are yours alone",
+      ],
+    },
+    {
       id: "checklist",
       eyebrow: "Before you buy",
       title: ["Questions to ask any", "legal lead provider"],

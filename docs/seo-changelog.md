@@ -146,3 +146,21 @@ Not built (sources could not be verified today): /law-firm-marketing/texas and /
 | New page /private-mastermind/personal-injury-facebook-ads | No page (the old /mvaleadgeneration Sniper Method page was merged into /exclusive-mva-leads on 25 Nov) | Same structure as qualifiedleadsx.com/mastermind/personal-injury-facebook-ads in the Scale With Ads design: headline, 1h 33m Vimeo mastermind (loads on click), answer block, 6 lessons, why it matters, SWA's own published legal results, training videos, testimonials, 7 FAQs, lead form. Course + VideoObject + FAQPage + BreadcrumbList schema. Title "Personal Injury Facebook Ads: Sniper Method Mastermind" |
 | 301s | /mvaleadgeneration and /snipermethod to /exclusive-mva-leads | Both now 301 to the new mastermind page (same content as the original) |
 | Navigation | No link | Mastermind menu, footer, sitemap and llms.txt link to the new page |
+
+## 2026-11-29: Conflicts fixed, landing pages deepened, daily blog started (owner dropped the 7-day rule)
+
+| Change | Page | Before | After |
+|---|---|---|---|
+| Keyword conflict | /blog/how-to-get-workers-comp-leads | Primary keyword "workers comp leads", first FAQ "What are workers' comp leads?", competed with /workers-comp-leads ("workers comp leads" fell 17.0 to 28.7) | Targets "how to get workers comp leads"; first paragraph links to /workers-comp-leads; first FAQ "How do attorneys get workers' comp leads?" |
+| Keyword conflict | /blog/how-to-choose-a-legal-lead-generation-company | Description and proof callout named MVA; showed for "mva leads for attorneys" (10.8 to 31.1) | MVA wording removed from the description and callout; one anchor link to /exclusive-mva-leads kept |
+| Key facts block + guide section | /facebook-ads-for-lawyers | 1,383 words | 1,774 words; "Can lawyers advertise on Facebook?" with 4 verified state examples |
+| Key facts block + guide section | /car-accident-leads | 1,395 words | 1,773 words; "Should you buy car accident leads or build your own?" |
+| Key facts block + guide section | /workers-comp-leads | 1,104 words | 1,415 words; "How to find workers comp leads" |
+| Key facts block + guide section | /mass-tort-leads | 1,228 words | 1,547 words; "How mass tort marketing and advertising work" |
+| Key facts block + guide section | /exclusive-mva-leads | 1,677 words | 2,027 words; "MVA leads for attorneys: what to check before you pay" |
+| Key facts block + guide section | /personal-injury-lead-generation | 1,491 words | 1,827 words; "Pay per lead vs your own PI campaigns" |
+| New section + FAQ | /google-ads-for-lawyers | 1,510 words | 1,660 words; "Google Ads management for lawyers", FAQ on Google AdWords |
+| New section | /legal-lead-generation | 1,399 words | 1,599 words; "Legal pay per lead vs owning your lead source" |
+| New article (day 1 of the daily calendar) | /blog/can-lawyers-advertise-on-facebook | No page | 1,367 words, 4-state rules table with official source links, launch checklist, 5 FAQs |
+| Daily blog calendar | docs/blog-calendar.md | None | 30 topics, one per day to 28 Dec, with rules and the indexing routine |
+| External links in articles | Blog template | Opened in the same tab | Open in a new tab |

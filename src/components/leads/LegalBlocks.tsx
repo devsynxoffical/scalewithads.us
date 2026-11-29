@@ -1,3 +1,4 @@
+import type React from "react";
 import { CheckCircle2, Wallet } from "lucide-react";
 import { LEGAL_PROOF } from "@/lib/legalProof";
 
@@ -100,3 +101,56 @@ export function ChecklistBlock({ title, intro, items }: { title: [string, string
     </section>
   );
 }
+
+/** "Key facts" block: short, quotable facts for answer engines and AI search. */
+export function KeyFactsBlock({ facts }: { facts: [string, string][] }) {
+  return (
+    <section aria-label="Key facts" className="pb-14 sm:pb-16 px-4 md:px-8">
+      <div className="max-w-4xl mx-auto">
+        <p className="font-mono text-[11px] font-black uppercase tracking-widest text-purple-700">Key facts</p>
+        <dl className="mt-4 grid gap-3 sm:grid-cols-2">
+          {facts.map(([k, v]) => (
+            <div key={k} className="rounded-2xl border-2 border-stone-200 bg-white p-5">
+              <dt className="font-mono text-[11px] font-black uppercase tracking-widest text-stone-500">{k}</dt>
+              <dd className="mt-1.5 text-[15px] text-stone-800 leading-relaxed">{v}</dd>
+            </div>
+          ))}
+        </dl>
+      </div>
+    </section>
+  );
+}
+
+export type GuideConfig = { eyebrow: string; title: [string, string]; paras: React.ReactNode[]; list?: string[] };
+
+/** Long-form explainer section that answers the questions people search before they contact a firm. */
+export function GuideBlock({ g }: { g: GuideConfig }) {
+  return (
+    <section className="py-20 sm:py-24 px-4 md:px-8 bg-white border-y border-stone-200">
+      <div className="max-w-4xl mx-auto">
+        <span className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-100 border border-purple-200 text-purple-900 font-mono font-black text-[11px] tracking-widest uppercase">{g.eyebrow}</span>
+        <h2 className="mt-5 text-3xl sm:text-5xl font-black text-stone-950 tracking-tight uppercase font-hero leading-[1.05]">
+          {g.title[0]} <span className="animate-purple-gradient font-hero">{g.title[1]}</span>
+        </h2>
+        {g.paras.map((p, i) => <p key={i} className="mt-5 text-[16px] sm:text-lg text-stone-600 leading-relaxed">{p}</p>)}
+        {g.list && (
+          <ul className="mt-7 grid gap-3 sm:grid-cols-2">
+            {g.list.map((t) => (
+              <li key={t} className="flex gap-3 rounded-2xl border border-stone-200 bg-[#FAF8F4] px-4 py-3 text-[15px] font-semibold text-stone-800">
+                <CheckCircle2 className="mt-0.5 h-5 w-5 shrink-0 text-purple-700" />{t}
+              </li>
+            ))}
+          </ul>
+        )}
+      </div>
+    </section>
+  );
+}
+
+/** Facts shared by every legal lead page. */
+export const SHARED_FACTS: [string, string][] = [
+  ["Exclusivity", "Leads come from ads in your firm's own ad account and are never shared or resold."],
+  ["Pricing model", "Ad spend paid directly to Meta, plus a management fee scoped on the strategy call. No per-lead price."],
+  ["Setup time", "Campaigns typically go live 14 to 21 days after the kickoff call."],
+  ["Compliance", "Your firm approves every ad and landing page against its state bar's advertising rules. Ads never promise case outcomes."],
+];

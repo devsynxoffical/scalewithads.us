@@ -93,6 +93,23 @@ const config: PillarPageConfig = {
       ],
     },
     {
+      id: "management",
+      eyebrow: "What is included",
+      title: ["Google Ads management", "for lawyers"],
+      paras: [
+        "Google Ads management for a law firm is ongoing work, not a one-time setup. Legal clicks are expensive, and search behavior changes every week, so an account that is left alone slowly fills with wasted searches.",
+        "Google AdWords was renamed Google Ads in 2018, so AdWords for lawyers and Google Ads for lawyers mean the same thing today. The work is the same too: choose the searches worth paying for, block the ones that are not, and send each click to a page that screens and converts.",
+      ],
+      list: [
+        "Weekly search term review and new negative keywords",
+        "Bid and budget changes by case type and area",
+        "Ad copy tests for each practice area",
+        "Landing page and form improvements",
+        "Call and form tracking tied to keywords",
+        "A monthly report on cost per lead and signed cases",
+      ],
+    },
+    {
       id: "waste",
       eyebrow: "Wasted spend",
       title: ["Common Google Ads", "mistakes law firms make"],
@@ -130,6 +147,7 @@ const config: PillarPageConfig = {
     "No long-term lock-in: the account, data and pages stay with your firm.",
   ],
   faqs: [
+    { q: "Is Google AdWords for lawyers the same as Google Ads?", a: "Yes. Google renamed AdWords to Google Ads in 2018. The platform, the search ads and the pay-per-click model are the same, so both names describe the same service." },
     { q: "Do Google Ads work for lawyers?", a: "They can, because they reach people actively searching for legal help. Legal clicks are expensive, so results depend on tight keywords, negative keywords, case-type landing pages and fast follow-up." },
     { q: "What is PPC for lawyers?", a: "Pay-per-click advertising, where a law firm's ad appears in search results and the firm pays each time someone clicks. Google Ads is the most common PPC platform for law firms." },
     { q: "Is Google Ads or Facebook ads better for personal injury lawyers?", a: "They do different jobs. Google Ads reach people searching right now, while Facebook ads reach people earlier. Many firms use both and compare them on cost per signed case." },
