@@ -29,7 +29,7 @@ import { EditorialFooter } from "@/components/redesign/EditorialFooter";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { LegalProofSection } from "@/components/leads/LegalProofSection";
 import { LEGAL_FORM_NOTE } from "@/components/leads/LegalLeadPage";
-import { AnswerBlock, ChecklistBlock, LEGAL_PRICING, PricingBlock } from "@/components/leads/LegalBlocks";
+import { AnswerBlock, ChecklistBlock, GuideBlock, KeyFactsBlock, LEGAL_PRICING, PricingBlock, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 import { Breadcrumbs, RelatedResources, type RelatedItem } from "@/components/seo/RelatedResources";
 import type { Faq } from "@/lib/faqs";
 import { SITE_URL, breadcrumbJsonLd, faqJsonLd, pageMeta } from "@/lib/seo";
@@ -235,6 +235,13 @@ export default function PersonalInjuryLeadGenerationPage() {
       <AnswerBlock
         question="What are personal injury leads?"
         answer="Personal injury leads are people recently hurt in an accident who want to speak to a personal injury lawyer. The best ones are exclusive to your firm, screened for injury, treatment, fault and representation, and called within minutes. Our published campaigns include 530 leads in 7 days for a Texas personal injury firm."
+      />
+      <KeyFactsBlock
+        facts={[
+          ["Who it is for", "Personal injury law firms and agencies that advertise for attorneys."],
+          ["Published result", "530 leads in 7 days at $26.93 per lead for a Texas personal injury firm (June 2026)."],
+          ...SHARED_FACTS,
+        ]}
       />
 
       <LegalProofSection subtitle="530 leads in 7 days for a Texas PI firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days, all from campaigns in the firm's own ad account. Click a result to see the Meta Ads dashboard it came from." />
@@ -447,6 +454,25 @@ export default function PersonalInjuryLeadGenerationPage() {
         hideFeaturedProof
       />
       <ClientTestimonialsSection />
+
+      <GuideBlock
+        g={{
+          eyebrow: "Pay per lead or own it",
+          title: ["Pay per lead vs", "your own PI campaigns"],
+          paras: [
+            "Most firms first meet personal injury leads through a pay per lead offer: a vendor runs the advertising and charges for each lead. It is simple and quick. The limits show up later. Leads may be shared, the vendor decides who to target and what the ad promises, and when you stop paying, the flow stops and nothing is left behind.",
+            "Running your own campaigns turns the same budget into an asset. The ads sit in your firm's ad account, every PI lead goes only to you, and each month of data makes the next month's targeting better. You also see exactly which ad and audience produced each signed case.",
+            <>Neither model is right for every firm. If your intake team cannot call leads within minutes, exclusive leads from your own campaign will not fix that. See <Link href="/legal-intake" className="font-bold text-purple-700 underline underline-offset-4">legal intake</Link> for the follow-up side, and <Link href="/blog/how-much-do-personal-injury-leads-cost" className="font-bold text-purple-700 underline underline-offset-4">how much personal injury leads cost</Link> for pricing models and our published numbers.</>,
+            <>For the wider strategy, read <Link href="/personal-injury-marketing" className="font-bold text-purple-700 underline underline-offset-4">personal injury marketing</Link>, or compare provider types in <Link href="/best-personal-injury-lead-generation-companies" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation companies</Link>.</>,
+          ],
+          list: [
+            "Pay per lead: fast, no setup, vendor owns the source",
+            "Own campaigns: 14 to 21 days to launch, you own everything",
+            "Either way: judge on cost per signed case",
+            "Either way: speed to lead decides who signs the client",
+          ],
+        }}
+      />
 
       {/* 8. FAQ (accordion, same as the home page) */}
       <FaqSection

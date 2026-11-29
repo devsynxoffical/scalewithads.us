@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BadgeCheck, Bike, Car, Crosshair, Footprints, Megaphone, MessageSquare, ShieldAlert, Smartphone, Truck, TrafficCone } from "lucide-react";
 import { LegalLeadPage, type LegalLeadPageConfig } from "@/components/leads/LegalLeadPage";
 import { pageMeta } from "@/lib/seo";
-import { LEGAL_PRICING } from "@/components/leads/LegalBlocks";
+import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 
 const PATH = "/car-accident-leads";
 
@@ -62,6 +62,27 @@ const config: LegalLeadPageConfig = {
   answer:
     "Car accident leads, also called auto accident leads, are people recently hurt in a car crash who want to speak to a personal injury lawyer. The best ones are exclusive, screened for fault, injury, treatment and representation, and called within minutes. Our published MVA campaigns produced 76 leads in 5 days at $17.13 each.",
   pricing: LEGAL_PRICING,
+  keyFacts: [
+    ["Who it is for", "Personal injury attorneys who want exclusive car and auto accident cases."],
+    ["Published result", "76 MVA leads in 5 days at $17.13 per lead and 203 MVA leads in 21 days at $18.69 (July 2026)."],
+    ...SHARED_FACTS,
+  ],
+  guide: {
+    eyebrow: "Buy or build",
+    title: ["Should you buy car accident leads", "or build your own?"],
+    paras: [
+      "Firms that want more car accident cases have two routes. You can buy car accident leads from a vendor, or you can generate auto accident leads yourself with ads in your own account. Both can work. They differ in who else gets the lead, who owns the source and what happens when you stop paying.",
+      "When you buy auto accident leads, the vendor runs the ads and sells you the result. It is fast to start, but shared leads are often sold to several firms, so your team races other firms to the phone. Exclusive vendor leads fix that at a higher price, yet the vendor still owns the ads, the audience data and the history.",
+      <>When you build your own car accident lead generation, the ads run in your firm&apos;s ad account. Every lead is yours alone, you can see which ad produced each case, and the account keeps improving over time. The trade-off is setup time and the need for a fast intake team. Read <Link href="/blog/how-much-do-mva-leads-cost" className="font-bold text-purple-700 underline underline-offset-4">how much MVA leads cost</Link> to compare the numbers, or see how providers differ in <Link href="/best-personal-injury-lead-generation-companies" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation companies compared</Link>.</>,
+      <>Car accidents are the largest part of motor vehicle accident work. If you also want truck, motorcycle and rideshare cases, see <Link href="/exclusive-mva-leads" className="font-bold text-purple-700 underline underline-offset-4">exclusive MVA leads</Link>.</>,
+    ],
+    list: [
+      "Shared leads: lowest price, several firms call the same person",
+      "Exclusive vendor leads: only you call, the vendor owns the source",
+      "Your own campaigns: only you call, and you own the source",
+      "Compare every option on cost per signed case",
+    ],
+  },
   showCostTable: true,
   steps: [
     { icon: Crosshair, title: "Audience research", text: "We map audiences and areas for each crash type in the states you take cases in." },

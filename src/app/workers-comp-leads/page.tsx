@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BadgeCheck, Building2, Crosshair, HardHat, HeartPulse, Megaphone, MessageSquare, Package, Repeat, Truck, BarChart3 } from "lucide-react";
 import { LegalLeadPage, type LegalLeadPageConfig } from "@/components/leads/LegalLeadPage";
 import { pageMeta } from "@/lib/seo";
-import { LEGAL_PRICING } from "@/components/leads/LegalBlocks";
+import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 
 const PATH = "/workers-comp-leads";
 
@@ -66,6 +66,27 @@ const config: LegalLeadPageConfig = {
   answer:
     "Workers comp leads are people injured on the job who want help with a workers' compensation claim, often after a claim was denied, delayed or reduced. Good leads are screened for a work injury, reporting, claim status and representation before intake calls. We have not published workers comp results yet.",
   pricing: LEGAL_PRICING,
+  keyFacts: [
+    ["Who it is for", "Workers' compensation attorneys and personal injury firms adding a workers comp practice."],
+    ["Published result", "None yet. Our published legal results come from MVA and personal injury campaigns."],
+    ...SHARED_FACTS,
+  ],
+  guide: {
+    eyebrow: "Finding leads",
+    title: ["How to find", "workers comp leads"],
+    paras: [
+      "Workers compensation leads come from four places: referrals, search, social ads and lead vendors. Referrals are the strongest but hard to scale. Search catches people who already have a problem with a claim. Lead vendors are quick, but leads are often shared between firms.",
+      "Social ads work differently. Instead of waiting for an injured worker to search, they reach people by job and industry, such as construction, warehousing, delivery and healthcare, in the states where you practice. The ad speaks to a specific situation, like a denied or delayed claim, and a short form screens the worker before your intake team calls.",
+      "Workers compensation is state law, so the rules, deadlines and benefits differ in every state. That is why every campaign is built for the states you practice in, with qualifying questions your firm sets, rather than one national form.",
+      <>For a step-by-step version, read <Link href="/blog/how-to-get-workers-comp-leads" className="font-bold text-purple-700 underline underline-offset-4">how to get workers&apos; comp leads</Link>. If your firm also takes accident cases, see <Link href="/personal-injury-lead-generation" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation</Link>.</>,
+    ],
+    list: [
+      "Target by job, industry and state",
+      "Speak to one situation per ad, such as a denied claim",
+      "Screen for work injury, reporting, claim status and representation",
+      "Reply in seconds and call within minutes",
+    ],
+  },
   steps: [
     { icon: Crosshair, title: "Audience research", text: "Industries, job types and areas mapped for the states you practice in." },
     { icon: Megaphone, title: "Ads & landing pages", text: "Work-injury ads and pages, approved by your firm before launch." },

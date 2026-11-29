@@ -3,7 +3,7 @@ import Link from "next/link";
 import { BadgeCheck, BarChart3, ClipboardList, Crosshair, FileSearch, Layers, Megaphone, MessageSquare, Pill, ShieldCheck } from "lucide-react";
 import { LegalLeadPage, type LegalLeadPageConfig } from "@/components/leads/LegalLeadPage";
 import { pageMeta } from "@/lib/seo";
-import { LEGAL_PRICING } from "@/components/leads/LegalBlocks";
+import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 
 const PATH = "/mass-tort-leads";
 
@@ -70,6 +70,29 @@ const config: LegalLeadPageConfig = {
   answer:
     "A mass tort lead is a person who may qualify for a specific mass tort, such as a defective product or drug case, and has asked to speak to a law firm. Good leads are screened against the case criteria before intake. We have not published mass tort results yet.",
   pricing: LEGAL_PRICING,
+  keyFacts: [
+    ["Who it is for", "Plaintiff law firms building a docket for a specific mass tort."],
+    ["Published result", "None yet. Our published legal results come from MVA and personal injury campaigns."],
+    ...SHARED_FACTS,
+  ],
+  guide: {
+    eyebrow: "Mass tort marketing",
+    title: ["How mass tort marketing", "and advertising work"],
+    paras: [
+      "Mass tort marketing is different from other legal advertising because the audience is defined by the case. A campaign only works if it reaches people who used a specific product or were exposed to a specific harm, in a specific time window, and who have a qualifying diagnosis.",
+      "That makes screening the heart of mass tort advertising. A qualified mass tort lead has answered questions on product use or exposure, dates, diagnosis and whether they already have a lawyer. Without that, a firm pays for volume and then spends intake time rejecting most of it.",
+      "Mass tort digital advertising on Facebook and Instagram lets plaintiff law firms reach claimants at scale, then narrow them with the form. We build each tort as its own campaign, with ads and questions your firm approves, so the criteria can change as the litigation develops.",
+      <>Mass tort ads are attorney advertising, so the same state bar rules apply. See <Link href="/facebook-ads-for-lawyers" className="font-bold text-purple-700 underline underline-offset-4">Facebook ads for lawyers</Link> for the rules that matter, and <Link href="/legal-lead-generation" className="font-bold text-purple-700 underline underline-offset-4">legal lead generation</Link> for how leads are delivered.</>,
+    ],
+    list: [
+      "One campaign per tort",
+      "Criteria set with your firm before launch",
+      "Screening on product use, dates and diagnosis",
+      "Phone verification before intake",
+      "Reporting from lead to signed retainer",
+      "Ads approved by your firm",
+    ],
+  },
   calcIntro: (
     <>
       In mass tort, the real measure is cost per signed retainer. We report leads, qualified claimants and signed cases. Note: we do not publish mass tort results yet. We will add them once campaigns complete reporting. See how we run <Link href="/facebook-ads-for-lawyers" className="font-bold text-purple-700 underline underline-offset-4">Facebook ads for lawyers</Link>.

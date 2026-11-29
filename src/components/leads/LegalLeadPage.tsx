@@ -12,7 +12,7 @@ import { Breadcrumbs, RelatedResources, type RelatedItem } from "@/components/se
 import { LeadForm } from "@/components/leads/LeadForm";
 import { CaseCostCalculator } from "@/components/leads/Calculators";
 import { LegalProofSection } from "@/components/leads/LegalProofSection";
-import { AnswerBlock, PricingBlock } from "@/components/leads/LegalBlocks";
+import { AnswerBlock, GuideBlock, KeyFactsBlock, PricingBlock, type GuideConfig } from "@/components/leads/LegalBlocks";
 import type { Faq } from "@/lib/faqs";
 import { SITE_URL, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 
@@ -45,6 +45,8 @@ export type LegalLeadPageConfig = {
   answer?: string;
   pricing?: string[];
   showCostTable?: boolean;
+  keyFacts?: [string, string][];
+  guide?: GuideConfig;
   calcIntro?: ReactNode;
   steps: Card[];
   compliance: string;
@@ -111,6 +113,7 @@ export function LegalLeadPage({ c }: { c: LegalLeadPageConfig }) {
       <TrustBarSection />
 
       {c.answerQuestion && c.answer && <AnswerBlock question={c.answerQuestion} answer={c.answer} />}
+      {c.keyFacts && <KeyFactsBlock facts={c.keyFacts} />}
 
       {c.showProof && <LegalProofSection title={c.proofTitle} subtitle={c.proofIntro} />}
 
@@ -208,6 +211,8 @@ export function LegalLeadPage({ c }: { c: LegalLeadPageConfig }) {
       </section>
 
       <ClientTestimonialsSection />
+
+      {c.guide && <GuideBlock g={c.guide} />}
 
       <FaqSection faqs={c.faqs} eyebrow={`${c.crumb} FAQ`} title={<>Questions about <span className="font-serif italic animate-purple-gradient">{c.faqTitle}</span></>} />
 

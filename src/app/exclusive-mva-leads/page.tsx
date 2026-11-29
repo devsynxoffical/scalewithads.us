@@ -32,7 +32,7 @@ import { LegalProofSection } from "@/components/leads/LegalProofSection";
 import { Breadcrumbs, RelatedResources } from "@/components/seo/RelatedResources";
 import { LeadForm } from "@/components/leads/LeadForm";
 import { LEGAL_FORM_NOTE } from "@/components/leads/LegalLeadPage";
-import { AnswerBlock, ChecklistBlock, LEGAL_PRICING, PricingBlock } from "@/components/leads/LegalBlocks";
+import { AnswerBlock, ChecklistBlock, GuideBlock, KeyFactsBlock, LEGAL_PRICING, PricingBlock, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 import { CaseCostCalculator } from "@/components/leads/Calculators";
 import { InquiryFlowTabs } from "@/components/leads/Interactive";
 import type { Faq } from "@/lib/faqs";
@@ -174,6 +174,13 @@ export default function ExclusiveMvaLeadsPage() {
       <AnswerBlock
         question="What are MVA leads?"
         answer="MVA leads are people recently injured in a motor vehicle accident, such as a car, truck, motorcycle or rideshare crash, who want legal help. A qualified MVA lead has an injury, has seen a doctor, was not at fault and has no lawyer yet. Our published campaigns produced 203 MVA leads in 21 days at $18.69 each."
+      />
+      <KeyFactsBlock
+        facts={[
+          ["Who it is for", "Personal injury attorneys who want motor vehicle accident cases no other firm is calling."],
+          ["Published results", "76 MVA leads in 5 days at $17.13 per lead and 203 MVA leads in 21 days at $18.69 (July 2026)."],
+          ...SHARED_FACTS,
+        ]}
       />
 
       <LegalProofSection subtitle="76 MVA leads in 5 days, 203 MVA leads in 21 days and 530 leads in 7 days for a Texas PI firm. Click a result to see the Meta Ads dashboard it came from." />
@@ -326,6 +333,27 @@ export default function ExclusiveMvaLeadsPage() {
       </section>
 
       <ClientTestimonialsSection />
+
+      <GuideBlock
+        g={{
+          eyebrow: "For attorneys",
+          title: ["MVA leads for attorneys:", "what to check before you pay"],
+          paras: [
+            "MVA leads for attorneys are sold in very different ways, and the label alone tells you little. Two offers with the same price per lead can produce very different numbers of signed cases, depending on whether the lead is shared, how it was screened and how fast it reaches your team.",
+            "Motor vehicle accident leads are only valuable when the person was injured, has sought treatment, was not mainly at fault and has not hired another lawyer. A lead that fails any of those is a cost, not a case. That is why screening and phone verification matter more than volume.",
+            <>The cost of MVA leads also depends on your state and the case type. Truck and motorcycle cases are usually harder to reach than everyday car crashes. For real numbers, see <Link href="/blog/how-much-do-mva-leads-cost" className="font-bold text-purple-700 underline underline-offset-4">how much MVA leads cost</Link>, and for a wider comparison of providers see <Link href="/best-personal-injury-lead-generation-companies" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation companies compared</Link>.</>,
+            <>If you want to learn the audience research behind these campaigns, watch the <Link href="/private-mastermind/personal-injury-facebook-ads" className="font-bold text-purple-700 underline underline-offset-4">Sniper Method mastermind</Link>. For car crashes only, see <Link href="/car-accident-leads" className="font-bold text-purple-700 underline underline-offset-4">car accident leads</Link>.</>,
+          ],
+          list: [
+            "Is the lead sent to my firm only?",
+            "Was the person injured and treated?",
+            "Is the accident inside the filing deadline?",
+            "Has the phone number been verified?",
+            "How many minutes until my team gets it?",
+            "Do I own the ads and data if I stop?",
+          ],
+        }}
+      />
 
       <FaqSection faqs={faqs} eyebrow="MVA leads FAQ" title={<>Questions about <span className="font-serif italic animate-purple-gradient">MVA leads.</span></>} />
 
