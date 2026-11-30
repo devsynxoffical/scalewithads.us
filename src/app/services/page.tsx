@@ -510,7 +510,7 @@ export default function ServicesPage() {
                 <div className="p-5 rounded-2xl bg-white border-2 border-stone-950 shadow-md">
                   <span className="text-[10px] font-mono font-black text-purple-700 uppercase">SOP FRAMEWORK 01</span>
                   <h4 className="text-base font-extrabold text-stone-950 font-hero uppercase mt-1">Hidden Interest Framework</h4>
-                  <p className="text-xs text-stone-600 font-medium mt-1">Uncovering uncompetitive Facebook audience pockets to generate 300–500 pre-qualified calls.</p>
+                  <p className="text-xs text-stone-600 font-medium mt-1">Uncovering uncompetitive Facebook audience pockets to generate 300 to 500 pre-qualified calls.</p>
                 </div>
 
                 <div className="p-5 rounded-2xl bg-white border-2 border-stone-950 shadow-md">

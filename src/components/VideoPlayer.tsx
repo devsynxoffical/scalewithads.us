@@ -148,7 +148,7 @@ export function VideoPlayer({
         >
           <Image
             src={cover}
-            alt=""
+            alt={`${title}: video cover`}
             fill
             className="object-cover"
             sizes="(max-width: 1024px) 100vw, 70vw"

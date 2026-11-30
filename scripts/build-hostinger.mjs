@@ -10,6 +10,7 @@ const PARKED = ".hostinger-api-parked";
 const SITE = "www.scalewithads.us";
 
 // Route handlers can't be statically exported; hostinger/api/lead.php replaces /api/lead.
+execSync("node scripts/gen-lastmod.mjs", { stdio: "inherit" });
 if (existsSync(API)) renameSync(API, PARKED);
 try {
   rmSync("out", { recursive: true, force: true });
@@ -72,6 +73,30 @@ RewriteRule ^(.+)$ $1.html [L]
 </IfModule>
 `,
 );
+
+// llms-full.txt: clean text of every sitemap page, for AI crawlers that read whole-site text.
+{
+  const decode = (t) => t.replace(/&amp;/g, "&").replace(/&#x27;|&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ");
+  const locs = [...readFileSync("out/sitemap.xml", "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
+  const parts = [`# Scale With Ads: full site text\n\nSource: https://${SITE}. One section per page, in sitemap order. Generated at build time from the published pages.\n`];
+  for (const loc of locs) {
+    const path = loc.replace(`https://${SITE}`, "") || "/";
+    const file = path === "/" ? "out/index.html" : `out${path}.html`;
+    if (!existsSync(file)) continue;
+    const html = readFileSync(file, "utf8");
+    const title = decode((html.match(/<title>([^<]*)<\/title>/) || [])[1] || path);
+    let main = (html.match(/<main[\s\S]*?<\/main>/) || [""])[0];
+    main = main
+      .replace(/<(script|style|svg|nav|footer|form|iframe|noscript)[\s\S]*?<\/\1>/g, " ")
+      .replace(/<h1[^>]*>/g, "\n\n# ").replace(/<h2[^>]*>/g, "\n\n## ").replace(/<h3[^>]*>/g, "\n\n### ")
+      .replace(/<li[^>]*>/g, "\n- ").replace(/<\/(p|div|section|tr|dd|dt|ul|ol|h[1-6])>/g, "\n")
+      .replace(/<[^>]+>/g, " ");
+    const text = decode(main).split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter((l, i, a) => l && l !== a[i - 1]).join("\n");
+    parts.push(`\n---\n\nURL: ${loc}\nTitle: ${title}\n\n${text}\n`);
+  }
+  writeFileSync("out/llms-full.txt", parts.join(""));
+  console.log(`llms-full.txt: ${parts.length - 1} pages`);
+}
 
 // Server-only files that must never be overwritten by a deploy.
 writeFileSync("out/.gitignore", "api/config.php\napi/leads.log\n");

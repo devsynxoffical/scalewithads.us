@@ -65,7 +65,7 @@ const LEAD_TYPES = [
     tag: "How we work",
     featured: true,
     good: ["Every inquiry is yours alone", "You own ads, pages and data", "You see where each case came from", "Instant follow-up built in"],
-    bad: ["Takes 14–21 days to build", "You pay Meta directly for ad spend"],
+    bad: ["Takes 14 to 21 days to build", "You pay Meta directly for ad spend"],
   },
 ];
 
@@ -152,7 +152,7 @@ export default function ExclusiveMvaLeadsPage() {
               Stop racing other firms for the same shared leads. We build and run Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, so every car, truck and motorcycle accident inquiry goes to your firm only, qualified and followed up in seconds.
             </p>
             <ul className="mt-7 grid gap-2.5 sm:grid-cols-3 max-w-2xl mx-auto lg:mx-0">
-              {["Never shared or resold", "You own every asset", "Live in 14–21 days"].map((t) => (
+              {["Never shared or resold", "You own every asset", "Live in 14 to 21 days"].map((t) => (
                 <li key={t} className="flex items-center justify-center lg:justify-start gap-2 rounded-xl border border-stone-200 bg-white px-3 py-2.5 text-sm font-bold text-stone-800 shadow-sm">
                   <CheckCircle2 className="w-4 h-4 shrink-0 text-purple-700" /> {t}
                 </li>
@@ -365,7 +365,7 @@ export default function ExclusiveMvaLeadsPage() {
             <ShieldCheck className="w-10 h-10 text-purple-300" />
             <h2 className="mt-5 text-3xl sm:text-5xl font-black tracking-tight uppercase font-hero leading-[1.05]">Get MVA leads no other firm is calling</h2>
             <ul className="mt-7 space-y-3">
-              {["A campaign plan for your state and case types", "What it would take to launch in 14–21 days", "No obligation, no long-term lock-in"].map((t) => (
+              {["A campaign plan for your state and case types", "What it would take to launch in 14 to 21 days", "No obligation, no long-term lock-in"].map((t) => (
                 <li key={t} className="flex gap-3 text-[16px] sm:text-lg text-purple-50"><CheckCircle2 className="w-5 h-5 mt-1 shrink-0 text-purple-300" />{t}</li>
               ))}
             </ul>

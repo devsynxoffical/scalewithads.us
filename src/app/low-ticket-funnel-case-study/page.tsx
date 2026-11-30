@@ -28,22 +28,22 @@ export default function MetaLTOPage() {
   const caseTimeline = [
     {
       phase: "Phase 1: Creative & Offer Testing",
-      time: "Days 1 – 15",
+      time: "Days 1 to 15",
       desc: "Deployed 14 hook variations with a $27 low-ticket frontend offer, establishing a baseline 2.1x ROAS on cold traffic.",
     },
     {
       phase: "Phase 2: CAPI & Funnel Optimization",
-      time: "Days 16 – 45",
+      time: "Days 16 to 45",
       desc: "Integrated server-side Meta Conversions API (CAPI) and 1-click upsells, increasing average order value (AOV) by 64%.",
     },
     {
       phase: "Phase 3: Advantage+ Audience Scaling",
-      time: "Days 46 – 75",
+      time: "Days 46 to 75",
       desc: "Scaled daily ad spend from $1,500/day to $6,000/day across un-tapped interest clusters while maintaining a 3.32x ROAS.",
     },
     {
       phase: "Phase 4: High-Ticket Backend Conversion",
-      time: "Days 76 – 90",
+      time: "Days 76 to 90",
       desc: "Automated GoHighLevel CRM SMS follow-ups, booking 180+ qualified high-ticket consultations directly from frontend buyers.",
     },
   ];

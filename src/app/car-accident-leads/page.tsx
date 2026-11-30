@@ -25,7 +25,7 @@ const config: LegalLeadPageConfig = {
       <Link href="/exclusive-mva-leads" className="font-bold text-purple-700 underline underline-offset-4">exclusive MVA leads</Link> page.
     </>
   ),
-  bullets: ["Never shared or resold", "Screened for fault & injury", "Live in 14–21 days"],
+  bullets: ["Never shared or resold", "Screened for fault & injury", "Live in 14 to 21 days"],
   industry: "Personal injury (car accident)",
   formTitle: "Get car accident leads",
   formSubmit: "Get my lead plan",

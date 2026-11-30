@@ -235,10 +235,10 @@ export const POSTS: Post[] = [
       {
         type: "ol",
         items: [
-          "Days 1–15, creative and offer testing: 14 hook variations with a $27 front-end offer established a baseline 2.1x ROAS on cold traffic.",
-          "Days 16–45, CAPI and funnel optimization: server-side Conversions API tracking and one-click upsells raised average order value by 64%.",
-          "Days 46–75, audience scaling: daily spend went from $1,500 to $6,000 across untapped interest clusters while holding a 3.32x ROAS.",
-          "Days 76–90, high-ticket backend: automated CRM SMS follow-ups booked more than 180 qualified high-ticket consultations from front-end buyers.",
+          "Days 1 to 15, creative and offer testing: 14 hook variations with a $27 front-end offer established a baseline 2.1x ROAS on cold traffic.",
+          "Days 16 to 45, CAPI and funnel optimization: server-side Conversions API tracking and one-click upsells raised average order value by 64%.",
+          "Days 46 to 75, audience scaling: daily spend went from $1,500 to $6,000 across untapped interest clusters while holding a 3.32x ROAS.",
+          "Days 76 to 90, high-ticket backend: automated CRM SMS follow-ups booked more than 180 qualified high-ticket consultations from front-end buyers.",
         ],
       },
       {
@@ -378,31 +378,37 @@ export const POSTS: Post[] = [
     title: "How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers",
     metaTitle: "How Much Do MVA Leads Cost? Pricing & Real Numbers",
     description:
-      "What MVA leads cost under each pricing model, what drives the price, our published Meta Ads cost per lead, and how to work out your real cost per signed case.",
+      "How much MVA leads cost under each pricing model, what drives the price, our published cost per lead, and how to find your cost per signed case.",
     category: "Legal Marketing",
     datePublished: "2026-11-23",
-    dateModified: "2026-11-23",
+    dateModified: "2026-11-30",
     primaryKeyword: "how much do mva leads cost",
     related: { label: "Get exclusive MVA leads", href: "/exclusive-mva-leads" },
     faqs: [
       {
         q: "How much do MVA leads cost?",
-        a: "It depends on the pricing model, state, case type and how exclusive and verified the lead is. In our own published Meta Ads campaigns, MVA and personal injury leads cost $17.13 to $26.93 each. The number that matters more is your cost per signed case.",
+        a: "It depends on the pricing model, the state, the case type and how exclusive and verified the lead is. In our own published Meta ads campaigns, MVA and personal injury leads cost $17.13 to $26.93 each. The number that matters more is what each signed case costs your firm.",
       },
       {
         q: "Are cheaper MVA leads worse?",
-        a: "Not always, but very cheap leads are often shared with several firms or loosely qualified, which lowers your sign rate. Compare offers on cost per signed case, not price per lead.",
+        a: "Not always, but very cheap leads are often shared with several firms or loosely screened, which lowers the share that sign. A lead that costs half as much and signs a third as often is the more expensive one. Compare offers on cost per signed case, not on price per lead.",
       },
       {
         q: "How do I calculate cost per signed case?",
-        a: "Divide what you spend on leads by the number of cases you sign. For example, 50 leads at $100 each that produce 3.5 signed cases cost about $1,429 per case. These are example numbers; use your own.",
+        a: "Divide what you spend on leads by the number of cases you sign from them. For example, 50 leads at $100 each that produce 3.5 signed cases cost about $1,429 per case. Those are example numbers. Use your own figures in our cost per signed case calculator.",
       },
       {
         q: "Is it cheaper to generate MVA leads yourself?",
-        a: "Running ads in your own account means you pay the ad platform directly and own the data, but it takes setup, creative, qualification and fast follow-up to work. Many firms use an agency to build and run it.",
+        a: "Running ads in your own account means you pay the ad platform directly and own the leads and the data. It takes setup, creative, screening and fast follow-up to work, so many firms use an agency to build and run it. Whether it is cheaper depends on your sign rate.",
+      },
+      {
+        q: "Why do MVA lead prices vary so much?",
+        a: "Because the same word covers different products. A shared lead with only a name and number, an exclusive lead screened for injury and fault, and a lead from your own campaign are priced differently. Market, case type and delivery speed also change what a lead is worth to a firm.",
       },
     ],
     body: [
+      { type: "h2", text: "How much do MVA leads cost?" },
+      { type: "p", text: "There is no single market price for MVA leads. The cost depends on the pricing model, your state, the case type and whether the lead is exclusive and screened. In our own published Meta ads campaigns, MVA and personal injury leads cost $17.13 to $26.93 each. If you want leads generated for your firm, see our [exclusive MVA leads](/exclusive-mva-leads) service." },
       { type: "p", text: "MVA leads are inquiries from people injured in a motor vehicle accident who want to speak to a lawyer. What you pay for them depends less on a single market price and more on how they are generated, who else receives them and how well they are qualified." },
       { type: "h2", text: "The four ways firms pay for MVA leads" },
       { type: "ol", items: ["Shared pay-per-lead: you pay per lead, and the same person may be sold to several firms.", "Exclusive pay-per-lead: the vendor sells each lead to one firm only, usually at a higher price.", "Pay per signed case or retainer: you only pay when the client signs, at a much higher price per case.", "Generating your own: you run ads in your own account, pay the platform directly and own every lead and the data."] },
@@ -410,10 +416,19 @@ export const POSTS: Post[] = [
       { type: "ul", items: ["State and city: competitive legal markets cost more to advertise in.", "Case type: car, truck, motorcycle and rideshare cases are priced differently.", "Exclusivity: a lead no other firm is calling is worth more than a shared one.", "Qualification: leads screened for injury, fault and representation cost more but sign more often.", "Speed of follow-up: a lead called within minutes is worth more than one called the next day."] },
       { type: "h2", text: "Our published Meta Ads numbers" },
       { type: "p", text: "These come from client dashboards we have published, each with a date and screenshot on our [results page](/work):" },
-      { type: "ul", items: ["76 MVA leads in 5 days at $17.13 per lead ($1,301.63 spent, Jul 27 to Jul 31, 2026).", "203 MVA leads in 21 days at $18.69 per lead across 5 campaigns ($3,793.86 spent, Jul 1 to Jul 21, 2026).", "530 leads in 7 days at $26.93 per lead for a Texas personal injury firm ($14,270 spent, Jun 1 to Jun 7, 2026)."] },
+      {
+        type: "table",
+        caption: "Published MVA and personal injury campaign lead costs",
+        head: ["Campaign", "Leads", "Cost per lead", "Ad spend", "Dates"],
+        rows: [
+          ["MVA campaign", "76 in 5 days", "$17.13", "$1,301.63", "Jul 27 to Jul 31, 2026"],
+          ["MVA campaigns (5)", "203 in 21 days", "$18.69", "$3,793.86", "Jul 1 to Jul 21, 2026"],
+          ["Texas personal injury firm", "530 in 7 days", "$26.93", "$14,270", "Jun 1 to Jun 7, 2026"],
+        ],
+      },
       { type: "callout", title: "Past results, not a quote", text: "These are lead costs from specific campaigns in specific markets. Your cost will depend on your state, case types, offer and how fast your intake team follows up." },
       { type: "h2", text: "Why cost per signed case matters more than cost per lead" },
-      { type: "p", text: "A cheap lead that never signs is expensive. Divide your total lead spend by the cases you actually sign. As an example, 50 leads at $100 each with a 7% sign rate produce 3.5 cases, about $1,429 per signed case. If exclusive leads called instantly signed at 12% instead, the same spend would cost about $833 per case. You can try your own numbers with the calculator on our [exclusive MVA leads](/exclusive-mva-leads) page." },
+      { type: "p", text: "A cheap lead that never signs is expensive. Divide your total lead spend by the cases you actually sign. As an example, 50 leads at $100 each with a 7% sign rate produce 3.5 cases, about $1,429 per signed case. If exclusive leads called instantly signed at 12% instead, the same spend would cost about $833 per case. You can try your own numbers with our [cost per signed case calculator](/cost-per-signed-case-calculator)." },
       { type: "h2", text: "Questions to ask before you buy MVA leads" },
       { type: "ul", items: ["Is each lead sold to my firm only, or to several firms?", "How is each lead verified, and what questions does the form ask?", "How fast is the lead delivered, and in what format?", "Do I own the data and the ads if I stop?", "Can you show results with dates and dashboards, not just testimonials?"] },
       { type: "h2", text: "Key takeaways" },

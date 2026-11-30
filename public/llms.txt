@@ -4,7 +4,7 @@
 
 Founded and led by Vaishali Kapoor (Founder) and Gaurav Kapoor (Co-Founder). Website: https://www.scalewithads.us
 
-Last updated: 30 November 2026. Company facts: https://www.scalewithads.us/about
+Last updated: 30 November 2026. Company facts: https://www.scalewithads.us/about. Full text of every page: https://www.scalewithads.us/llms-full.txt
 
 ## Team
 
@@ -46,6 +46,9 @@ Clients own 100% of every asset we build. Onboarding and system build take rough
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers): done-for-you Meta Ads for law firms; published results include 530 leads in 7 days for a Texas personal injury firm
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads): auto accident leads screened for fault, injury and representation
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads): injured-worker inquiries screened for work injury and claim status
+- [Truck accident leads](https://www.scalewithads.us/truck-accident-leads): 18-wheeler and commercial vehicle accident inquiries, screened for vehicle type, injury and representation (no truck-only result published yet)
+- [Motorcycle accident leads](https://www.scalewithads.us/motorcycle-accident-leads): rider and passenger injury inquiries from campaigns built around riding audiences
+- [Slip and fall leads](https://www.scalewithads.us/slip-and-fall-leads): premises injury inquiries screened for location, cause, report and treatment (no slip and fall result published yet)
 - [Mass tort leads](https://www.scalewithads.us/mass-tort-leads): claimants screened against the firm's tort criteria (no mass tort results published yet)
 
 ## Key facts
@@ -62,6 +65,9 @@ Clients own 100% of every asset we build. Onboarding and system build take rough
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing): the 4 parts of a PI marketing system, channels compared, one campaign per case type
 - [Legal lead generation](https://www.scalewithads.us/legal-lead-generation): exclusive attorney leads from the firm's own campaigns, screened and verified
 - Local law firm marketing pages (state bar advertising rules and official crash and attorney data, sources linked on each page): [Florida](https://www.scalewithads.us/law-firm-marketing/florida), [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl), [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il), [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca), [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+- [Pay per lead for attorneys](https://www.scalewithads.us/pay-per-lead-for-attorneys): how the model works, pay per lead vs pay per call vs pay per signed case vs own campaigns. Scale With Ads does not sell leads per lead
+- [Facebook ads vs Google ads for lawyers](https://www.scalewithads.us/facebook-ads-vs-google-ads-for-lawyers): side-by-side comparison and a 6-step way to choose
+- [Cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator): free tool. Formula: cost per signed case = total spend on a lead source divided by cases signed from it
 - [Legal intake](https://www.scalewithads.us/legal-intake): screening, instant follow-up, CRM routing and signed-case tracking behind every lead campaign
 - [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers): search campaigns for personal injury firms in the firm's own Google Ads account (no Google Ads results published yet)
 - [Personal injury lead generation companies compared](https://www.scalewithads.us/best-personal-injury-lead-generation-companies): the 4 provider types, 8 criteria and red flags, with honest trade-offs

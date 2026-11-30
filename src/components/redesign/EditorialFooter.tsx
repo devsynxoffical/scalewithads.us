@@ -90,11 +90,29 @@ export function EditorialFooter() {
                 <Link href="/google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Google Ads for Lawyers
                 </Link>
+                <Link href="/facebook-ads-vs-google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Facebook vs Google Ads
+                </Link>
+                <Link href="/pay-per-lead-for-attorneys" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Pay Per Lead for Attorneys
+                </Link>
+                <Link href="/cost-per-signed-case-calculator" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Cost Per Case Calculator
+                </Link>
                 <Link href="/exclusive-mva-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Exclusive MVA Leads
                 </Link>
                 <Link href="/car-accident-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Car Accident Leads
+                </Link>
+                <Link href="/truck-accident-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Truck Accident Leads
+                </Link>
+                <Link href="/motorcycle-accident-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Motorcycle Accident Leads
+                </Link>
+                <Link href="/slip-and-fall-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Slip and Fall Leads
                 </Link>
                 <Link href="/personal-injury-lead-generation" className="text-stone-600 hover:text-purple-700 transition-colors">
                   PI Lead Generation

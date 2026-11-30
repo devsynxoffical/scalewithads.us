@@ -218,7 +218,7 @@ export default function PersonalInjuryLeadGenerationPage() {
               </Link>
             </div>
             <ul className="mt-8 grid sm:grid-cols-3 gap-3 text-left max-w-2xl mx-auto lg:mx-0">
-              {["Exclusive to your firm", "You own every asset", "Live in 14–21 days"].map((t) => (
+              {["Exclusive to your firm", "You own every asset", "Live in 14 to 21 days"].map((t) => (
                 <li key={t} className="flex items-center gap-2 rounded-xl border border-stone-200 bg-white/80 px-3 py-2.5 text-sm font-bold text-stone-800">
                   <CheckCircle2 className="w-4 h-4 text-purple-700 shrink-0" /> {t}
                 </li>

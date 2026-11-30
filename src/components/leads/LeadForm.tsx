@@ -4,7 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { ArrowRight, CalendarCheck, CheckCircle2, Loader2, Lock, MessageCircle } from "lucide-react";
 
-const BUDGETS = ["Under $3,000 / month", "$3,000 – $10,000 / month", "$10,000 – $30,000 / month", "$30,000+ / month", "Not sure yet"];
+const BUDGETS = ["Under $3,000 / month", "$3,000 to $10,000 / month", "$10,000 to $30,000 / month", "$30,000+ / month", "Not sure yet"];
 const WHATSAPP = "https://wa.me/918287782334?text=" + encodeURIComponent("Hi, I'd like to talk about getting leads from Meta Ads.");
 
 type Props = {
