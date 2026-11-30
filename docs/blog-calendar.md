@@ -24,7 +24,7 @@ One article per day. Each article targets one search question, answers it in the
 | # | Date | Status | Slug | Title | Primary keyword | Links to |
 |---|---|---|---|---|---|---|
 | 1 | 29 Nov | done | can-lawyers-advertise-on-facebook | Can Lawyers Advertise on Facebook? Rules in 4 States | can lawyers advertise on facebook | /facebook-ads-for-lawyers |
-| 2 | 30 Nov | todo | facebook-ads-for-personal-injury-lawyers | Facebook Ads for Personal Injury Lawyers: A Practical Guide | facebook ads for personal injury lawyers | /facebook-ads-for-lawyers |
+| 2 | 30 Nov | done (30 Nov) | facebook-ads-for-personal-injury-lawyers | How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps | how to run facebook ads for personal injury lawyers | /facebook-ads-for-lawyers |
 | 3 | 1 Dec | todo | pay-per-lead-for-attorneys | Pay Per Lead for Attorneys: How It Works and What It Costs | attorney pay per lead | /legal-lead-generation |
 | 4 | 2 Dec | todo | google-ads-vs-facebook-ads-for-lawyers | Google Ads vs Facebook Ads for Lawyers | google ads vs facebook ads for lawyers | /google-ads-for-lawyers |
 | 5 | 3 Dec | todo | how-to-get-personal-injury-clients | How to Get Personal Injury Clients: 7 Channels Compared | how to get personal injury clients | /personal-injury-marketing |
