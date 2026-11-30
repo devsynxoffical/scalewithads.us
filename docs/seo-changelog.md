@@ -166,3 +166,24 @@ Not built (sources could not be verified today): /law-firm-marketing/texas and /
 | External links in articles | Blog template | Opened in the same tab | Open in a new tab |
 
 - 2026-11-30: daily blog day 2, /blog/facebook-ads-for-personal-injury-lawyers ("how to run facebook ads for personal injury lawyers", links to /facebook-ads-for-lawyers). Retitled as a how-to so it does not compete with the service page.
+
+## 2026-11-30: 6 new pages, technical fixes, llms-full.txt (7-day rule back in force)
+
+Every existing on-lane page except one article was edited between 25 and 29 Nov, so only that article was upgraded. Bug fixes are exempt from the rule.
+
+| Change | Page | Before | After |
+|---|---|---|---|
+| New page | /truck-accident-leads | No page | "truck accident leads": answer block, who it is for, 6 steps, screening, comparison, pricing model, 6 FAQs, Service + FAQPage + BreadcrumbList + WebPage schema, visible "Last updated" |
+| New page | /motorcycle-accident-leads | No page | "motorcycle accident leads", same standard |
+| New page | /slip-and-fall-leads | No page | "slip and fall leads", same standard |
+| New page | /pay-per-lead-for-attorneys | No page | "pay per lead for attorneys": 4 pricing models compared, states that we do not sell per lead |
+| New page | /facebook-ads-vs-google-ads-for-lawyers | No page | "facebook ads vs google ads for lawyers": side by side table, how to choose |
+| New page | /cost-per-signed-case-calculator | No page | Working calculator, formula, worked example, how to improve, WebApplication schema |
+| Upgrade | /blog/how-much-do-mva-leads-cost | Last edited 23 Nov; description 158 chars; numbers in a list | Opening question and direct answer, results table, 5 FAQs of 40 to 80 words, link to the calculator, description 144 chars, updated date 30 Nov |
+| Bug fix: FAQ answers | All pages with an FAQ accordion | Only the first answer was in the page HTML; the rest appeared after a click, so crawlers could not read them | Every answer is in the HTML (closed ones are hidden until clicked) |
+| Bug fix: dashes | 15 files | 36 en dashes in visible text | 0 en dashes and 0 em dashes on every built page |
+| Bug fix: alt text | Video player cover image | Empty alt | Alt text from the video title |
+| Sitemap | /sitemap.xml | Hand-written dates | lastmod taken from the real last change of each page; 46 URLs |
+| llms-full.txt | /llms-full.txt | Did not exist | Clean text of all 46 sitemap pages, rebuilt on every deploy |
+| llms.txt, footer | Site-wide | No links to the new pages | 6 new pages linked from the footer and llms.txt |
+| Blog calendar | docs/blog-calendar.md | 5 topics overlapped the new pages | Replaced with how-to topics that link to the new pages |

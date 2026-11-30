@@ -48,7 +48,15 @@ export type PillarPageConfig = {
   finalTitle: string;
   finalBullets: string[];
   related: RelatedItem[];
+  /** ISO date of the last content change. Shown on the page and published as dateModified. */
+  updated?: string;
+  /** Breadcrumb parent, e.g. ["Personal Injury Lead Generation", "/personal-injury-lead-generation"]. */
+  parent?: [string, string];
+  /** Extra content rendered right after the answer block (for example a calculator). */
+  tool?: ReactNode;
 };
+
+const fmtDate = (iso: string) => new Date(`${iso}T00:00:00Z`).toLocaleDateString("en-US", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
 
 const H2 = "text-3xl sm:text-5xl font-black text-stone-950 tracking-tight uppercase font-hero leading-[1.05]";
 const CHIP = "inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-100 border border-purple-200 text-purple-900 font-mono font-black text-[11px] tracking-widest uppercase";
@@ -141,7 +149,21 @@ export function PillarPage({ c }: { c: PillarPageConfig }) {
         }}
       />
       <JsonLd data={faqJsonLd(c.faqs)} />
-      <JsonLd data={breadcrumbJsonLd([[c.crumb, c.path]])} />
+      <JsonLd data={breadcrumbJsonLd(c.parent ? [c.parent, [c.crumb, c.path]] : [[c.crumb, c.path]])} />
+      {c.updated && (
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "WebPage",
+            "@id": `${SITE_URL}${c.path}#webpage`,
+            url: `${SITE_URL}${c.path}`,
+            name: c.service.name,
+            dateModified: c.updated,
+            isPartOf: { "@id": `${SITE_URL}/#website` },
+            publisher: { "@id": `${SITE_URL}/#organization` },
+          }}
+        />
+      )}
       <FloatingNavbar />
 
       {/* Hero */}
@@ -149,7 +171,7 @@ export function PillarPage({ c }: { c: PillarPageConfig }) {
         <div className="pointer-events-none absolute top-0 left-1/2 -translate-x-1/2 w-[1100px] h-[600px] bg-gradient-to-tr from-purple-200/45 via-purple-100/20 to-amber-100/15 rounded-full blur-3xl" />
         <div className="relative max-w-6xl mx-auto grid lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-14 items-center">
           <div className="text-center lg:text-left">
-            <Breadcrumbs items={[["Home", "/"], [c.crumb]]} className="mb-5 flex justify-center lg:justify-start" />
+            <Breadcrumbs items={c.parent ? [["Home", "/"], c.parent, [c.crumb]] : [["Home", "/"], [c.crumb]]} className="mb-5 flex justify-center lg:justify-start" />
             <span className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-purple-100 border border-purple-200 text-purple-900 font-extrabold text-[11px] tracking-widest uppercase shadow-sm">
               <Scale className="w-3.5 h-3.5 text-purple-700" /> {c.chip}
             </span>
@@ -176,11 +198,16 @@ export function PillarPage({ c }: { c: PillarPageConfig }) {
       {/* Answer block */}
       <section className="py-16 sm:py-20 px-4 md:px-8">
         <div className="max-w-4xl mx-auto rounded-[28px] border-2 border-stone-950 bg-white p-6 sm:p-10 shadow-[0_25px_60px_rgba(147,51,234,0.15)]">
-          <p className="font-mono text-[11px] font-black uppercase tracking-widest text-purple-700">In short</p>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <p className="font-mono text-[11px] font-black uppercase tracking-widest text-purple-700">In short</p>
+            {c.updated && <p className="font-mono text-[11px] font-bold text-stone-500">Last updated: <time dateTime={c.updated}>{fmtDate(c.updated)}</time></p>}
+          </div>
           <h2 className="mt-3 text-2xl sm:text-4xl font-black text-stone-950 tracking-tight font-hero leading-tight">{c.answerQuestion}</h2>
           <p className="mt-4 text-[16px] sm:text-lg text-stone-700 leading-relaxed">{c.answer}</p>
         </div>
       </section>
+
+      {c.tool}
 
       {c.sections.slice(0, 2).map((s, i) => <Section key={s.id} s={s} alt={i % 2 === 0} />)}
 

@@ -3,7 +3,7 @@
 import { useState } from "react";
 import { ArrowRight, Calculator, Info } from "lucide-react";
 
-const usd = (n: number) => (isFinite(n) ? n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }) : "–");
+const usd = (n: number) => (isFinite(n) ? n.toLocaleString("en-US", { style: "currency", currency: "USD", maximumFractionDigits: 0 }) : "n/a");
 
 function Slider({
   label,

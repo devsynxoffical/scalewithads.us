@@ -49,7 +49,7 @@ export default function PaidPilotPage() {
     {
       feature: "Creative Testing",
       traditional: "Limited creative testing",
-      scalewithads: "5–10 creatives included",
+      scalewithads: "5 to 10 creatives included",
     },
     {
       feature: "Ad Copy",
@@ -87,7 +87,7 @@ export default function PaidPilotPage() {
     {
       step: "02",
       title: "Build & Approve",
-      desc: "We create your ad copy, marketing materials, and 5–10 creatives, then get everything approved and ready to go.",
+      desc: "We create your ad copy, marketing materials, and 5 to 10 creatives, then get everything approved and ready to go.",
     },
     {
       step: "03",
@@ -103,7 +103,7 @@ export default function PaidPilotPage() {
     },
     {
       q: "What’s included in the 7-Day Paid Pilot?",
-      a: "The pilot includes market segmentation, ad strategy, copy creation, 5–10 creatives, campaign setup, testing, monitoring, and optimization for 7 days.",
+      a: "The pilot includes market segmentation, ad strategy, copy creation, 5 to 10 creatives, campaign setup, testing, monitoring, and optimization for 7 days.",
     },
     {
       q: "What happens after the 7-day pilot?",

@@ -24,7 +24,7 @@ const config: LegalLeadPageConfig = {
       Done-for-you Facebook and Instagram ads for law firms, run in <strong className="text-stone-950">your own ad account</strong>. We build the ads, landing pages, qualification and follow-up, so your intake team talks to people with real cases, not tire-kickers.
     </>
   ),
-  bullets: ["Exclusive case inquiries", "Ads your firm approves", "Live in 14–21 days"],
+  bullets: ["Exclusive case inquiries", "Ads your firm approves", "Live in 14 to 21 days"],
   industry: "Law firm (Facebook ads)",
   formTitle: "Get a plan for your firm",
   formSubmit: "Get my campaign plan",

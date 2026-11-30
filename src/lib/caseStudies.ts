@@ -121,7 +121,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     primaryKeyword: "roofing marketing agency lead generation",
     industry: "Roofing marketing agency (B2B)",
     client: "Agency selling marketing services to roofing business owners",
-    period: "June 1 – June 8, 2026",
+    period: "June 1 to June 8, 2026",
     posted: "2026-06-08",
     headline: { value: "664", label: "Leads in 8 days" },
     stats: [
@@ -142,7 +142,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Leads tracked per ad, with budget concentrated on the strongest performer.",
     ],
     table: [
-      ["Date range", "June 1 – June 8, 2026"],
+      ["Date range", "June 1 to June 8, 2026"],
       ["Ad sets", "6"],
       ["Amount spent", "$2,996.01"],
       ["Leads", "664"],
@@ -211,7 +211,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     setup: [
       "Multiple ads tested at the same time, each tracked by cost per lead.",
       "Traffic sent to a landing page (745 landing page views from 938 link clicks).",
-      "Budget concentrated on the ads producing leads at roughly $11–$19, instead of those costing $20–$100+.",
+      "Budget concentrated on the ads producing leads at roughly $11 to $19, instead of those costing $20 to $100+.",
     ],
     table: [
       ["Date range", "28 days"],
@@ -261,7 +261,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     primaryKeyword: "florida roofing leads",
     industry: "Home services: roofing, gutters and solar",
     client: "Florida-based home-service company",
-    period: "May 1 – May 15, 2026",
+    period: "May 1 to May 15, 2026",
     posted: "2026-05-17",
     headline: { value: "280", label: "Qualified leads in 15 days" },
     stats: [
@@ -282,7 +282,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Each ad tracked by cost per lead, with budget concentrated on the strongest creative.",
     ],
     table: [
-      ["Date range", "May 1 – May 15, 2026"],
+      ["Date range", "May 1 to May 15, 2026"],
       ["Market", "Florida"],
       ["Services", "Roofing, gutters, solar"],
       ["Amount spent", "$3,196.79"],
@@ -331,7 +331,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     primaryKeyword: "roofing marketing agency case study",
     industry: "Roofing marketing agency",
     client: "Roofing marketing agency",
-    period: "March 1 – May 5, 2026 (67 days)",
+    period: "March 1 to May 5, 2026 (67 days)",
     posted: "2026-05-07",
     headline: { value: "$546K", label: "Won revenue in 67 days" },
     stats: [
@@ -352,7 +352,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Our system pairs Meta Ads with CRM tracking and instant follow-up, so new leads are contacted while they are still interested.",
     ],
     table: [
-      ["Date range", "March 1 – May 5, 2026"],
+      ["Date range", "March 1 to May 5, 2026"],
       ["Total opportunities", "1.13K"],
       ["Open opportunities", "975"],
       ["Deals won", "152"],
@@ -398,7 +398,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     primaryKeyword: "roofing leads facebook ads",
     industry: "Roofing",
     client: "Roofing company",
-    period: "April 20 – May 4, 2026",
+    period: "April 20 to May 4, 2026",
     posted: "2026-05-05",
     headline: { value: "154", label: "Roofing leads in 15 days" },
     stats: [
@@ -419,7 +419,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Budget weighted toward the ads that produced the most leads at the lowest cost.",
     ],
     table: [
-      ["Date range", "April 20 – May 4, 2026"],
+      ["Date range", "April 20 to May 4, 2026"],
       ["Ad sets / ads", "2 ad sets, 9 ads"],
       ["Amount spent", "$2,245.11"],
       ["Leads (form)", "154"],

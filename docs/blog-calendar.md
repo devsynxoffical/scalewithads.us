@@ -25,8 +25,8 @@ One article per day. Each article targets one search question, answers it in the
 |---|---|---|---|---|---|---|
 | 1 | 29 Nov | done | can-lawyers-advertise-on-facebook | Can Lawyers Advertise on Facebook? Rules in 4 States | can lawyers advertise on facebook | /facebook-ads-for-lawyers |
 | 2 | 30 Nov | done (30 Nov) | facebook-ads-for-personal-injury-lawyers | How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps | how to run facebook ads for personal injury lawyers | /facebook-ads-for-lawyers |
-| 3 | 1 Dec | todo | pay-per-lead-for-attorneys | Pay Per Lead for Attorneys: How It Works and What It Costs | attorney pay per lead | /legal-lead-generation |
-| 4 | 2 Dec | todo | google-ads-vs-facebook-ads-for-lawyers | Google Ads vs Facebook Ads for Lawyers | google ads vs facebook ads for lawyers | /google-ads-for-lawyers |
+| 3 | 1 Dec | todo | how-to-buy-attorney-leads | How to Buy Attorney Leads Without Wasting Budget | how to buy attorney leads | /pay-per-lead-for-attorneys |
+| 4 | 2 Dec | todo | how-to-track-law-firm-leads | How to Track Law Firm Leads From Ad to Signed Case | how to track law firm leads | /cost-per-signed-case-calculator |
 | 5 | 3 Dec | todo | how-to-get-personal-injury-clients | How to Get Personal Injury Clients: 7 Channels Compared | how to get personal injury clients | /personal-injury-marketing |
 | 6 | 4 Dec | todo | exclusive-vs-shared-legal-leads | Exclusive vs Shared Legal Leads: Which Signs More Cases? | exclusive vs shared leads | /legal-lead-generation |
 | 7 | 5 Dec | todo | what-is-a-mass-tort | What Is a Mass Tort? A Plain-English Guide for Law Firms | what is a mass tort | /mass-tort-leads |
@@ -34,14 +34,14 @@ One article per day. Each article targets one search question, answers it in the
 | 9 | 7 Dec | todo | speed-to-lead-for-law-firms | Speed to Lead for Law Firms: Why Minutes Decide the Case | speed to lead law firm | /legal-intake |
 | 10 | 8 Dec | todo | law-firm-intake-questions | Law Firm Intake Questions: What to Ask Every New Lead | law firm intake questions | /legal-intake |
 | 11 | 9 Dec | todo | florida-bar-advertising-rules | Florida Bar Advertising Rules for Social Media Ads | florida bar advertising rules | /law-firm-marketing/florida |
-| 12 | 10 Dec | todo | cost-per-signed-case | Cost Per Signed Case: The Number Law Firms Should Track | cost per signed case | /personal-injury-lead-generation |
+| 12 | 10 Dec | todo | law-firm-sign-rate | Law Firm Sign Rate: What It Is and How to Raise It | law firm sign rate | /cost-per-signed-case-calculator |
 | 13 | 11 Dec | todo | how-to-get-mass-tort-leads | How to Get Mass Tort Leads: Criteria, Ads and Screening | how to get mass tort leads | /mass-tort-leads |
 | 14 | 12 Dec | todo | law-firm-facebook-ad-examples | Law Firm Facebook Ad Examples: What a Compliant Ad Includes | law firm facebook ads examples | /facebook-ads-for-lawyers |
 | 15 | 13 Dec | todo | personal-injury-ppc | Personal Injury PPC: How to Stop Wasting Clicks | personal injury ppc | /google-ads-for-lawyers |
 | 16 | 14 Dec | todo | how-to-choose-a-law-firm-marketing-agency | How to Choose a Law Firm Marketing Agency: 10 Questions | law firm marketing agency | /law-firm-marketing |
 | 17 | 15 Dec | todo | workers-comp-marketing | Workers Comp Marketing for Law Firms: What Works | workers comp marketing | /workers-comp-leads |
-| 18 | 16 Dec | todo | truck-accident-leads | Truck Accident Leads: How Firms Reach 18-Wheeler Cases | truck accident leads | /exclusive-mva-leads |
-| 19 | 17 Dec | todo | motorcycle-accident-leads | Motorcycle Accident Leads for Personal Injury Attorneys | motorcycle accident leads | /exclusive-mva-leads |
+| 18 | 16 Dec | todo | how-to-get-truck-accident-cases | How to Get Truck Accident Cases for Your Law Firm | how to get truck accident cases | /truck-accident-leads |
+| 19 | 17 Dec | todo | how-to-get-motorcycle-accident-cases | How to Get Motorcycle Accident Cases: A Guide for Attorneys | how to get motorcycle accident cases | /motorcycle-accident-leads |
 | 20 | 18 Dec | todo | law-firm-crm-and-lead-tracking | Law Firm CRM and Lead Tracking: From Ad to Signed Case | law firm lead tracking | /tracking-and-attribution |
 | 21 | 19 Dec | todo | illinois-lawyer-advertising-rules | Illinois Lawyer Advertising Rules, Including Lead Generators | illinois lawyer advertising rules | /law-firm-marketing/chicago-il |
 | 22 | 20 Dec | todo | legal-marketing-budget | How Much Should a Law Firm Spend on Marketing? | law firm marketing budget | /law-firm-marketing |

@@ -44,6 +44,7 @@ export function FaqSection({ faqs = HOME_FAQS, eyebrow = "Answers & Clarificatio
               >
                 <button
                   onClick={() => setOpenIndex(isOpen ? null : idx)}
+                  aria-expanded={isOpen}
                   className="w-full p-6 text-left font-extrabold text-stone-900 text-base sm:text-lg flex items-center justify-between gap-4"
                 >
                   <span>{faq.q}</span>
@@ -54,11 +55,12 @@ export function FaqSection({ faqs = HOME_FAQS, eyebrow = "Answers & Clarificatio
                   />
                 </button>
 
-                {isOpen && (
-                  <div className="px-6 pb-6 text-stone-600 text-sm font-medium leading-relaxed border-t border-stone-200/60 pt-4">
-                    {faq.a}
-                  </div>
-                )}
+                <div
+                  hidden={!isOpen}
+                  className="px-6 pb-6 text-stone-600 text-sm font-medium leading-relaxed border-t border-stone-200/60 pt-4"
+                >
+                  {faq.a}
+                </div>
               </div>
             );
           })}

@@ -25,7 +25,7 @@ const config: LegalLeadPageConfig = {
       <Link href="/exclusive-mva-leads" className="font-bold text-purple-700 underline underline-offset-4">MVA campaigns</Link>, built around work injuries.
     </>
   ),
-  bullets: ["Exclusive to your firm", "Screened for work injury", "Live in 14–21 days"],
+  bullets: ["Exclusive to your firm", "Screened for work injury", "Live in 14 to 21 days"],
   industry: "Workers' compensation",
   formTitle: "Get workers comp leads",
   formSubmit: "Get my lead plan",

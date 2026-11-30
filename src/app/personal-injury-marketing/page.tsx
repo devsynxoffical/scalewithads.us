@@ -27,7 +27,7 @@ const config: PillarPageConfig = {
   answerQuestion: "What is personal injury marketing?",
   answer:
     "Personal injury marketing is how a law firm attracts people who were recently injured and turns them into signed cases. It combines advertising, screening, fast intake follow-up and tracking from first contact to signed retainer. The best personal injury law firm marketing is judged on cost per signed case, not on clicks or impressions.",
-  bullets: ["Exclusive to your firm", "Screened before intake", "Live in 14–21 days"],
+  bullets: ["Exclusive to your firm", "Screened before intake", "Live in 14 to 21 days"],
   industry: "Personal injury marketing",
   formTitle: "Get a PI marketing plan",
   service: {

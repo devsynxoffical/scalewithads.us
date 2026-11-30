@@ -40,10 +40,10 @@ export function PricingSection() {
       desc: "For clients who want us to build, launch, and scale the complete done-for-you client acquisition ecosystem.",
       features: [
         "Everything in Meta Ads Management",
-        "Custom 3–5 Page High-Converting Funnel",
+        "Custom 3 to 5 Page High-Converting Funnel",
         "24/7 AI Automations & Follow-Up Workflows",
         "Automated Email & SMS Nurture Sequences",
-        "40–50 Ad Creation & Variations",
+        "40 to 50 Ad Creation & Variations",
         "Multi-Validation Lead Qualification System",
         "CRM Pipeline Integration & Direct Calendar Booking",
         "Continuous Conversion & ROAS Optimization",
