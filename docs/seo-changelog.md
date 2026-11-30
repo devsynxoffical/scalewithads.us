@@ -164,3 +164,5 @@ Not built (sources could not be verified today): /law-firm-marketing/texas and /
 | New article (day 1 of the daily calendar) | /blog/can-lawyers-advertise-on-facebook | No page | 1,367 words, 4-state rules table with official source links, launch checklist, 5 FAQs |
 | Daily blog calendar | docs/blog-calendar.md | None | 30 topics, one per day to 28 Dec, with rules and the indexing routine |
 | External links in articles | Blog template | Opened in the same tab | Open in a new tab |
+
+- 2026-11-30: daily blog day 2, /blog/facebook-ads-for-personal-injury-lawyers ("how to run facebook ads for personal injury lawyers", links to /facebook-ads-for-lawyers). Retitled as a how-to so it does not compete with the service page.

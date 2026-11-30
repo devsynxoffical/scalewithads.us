@@ -675,6 +675,78 @@ export const POSTS: Post[] = [
       { type: "ul", items: ["Lawyers can advertise on Facebook in the United States.", "State bars set the rules, and they differ on filing, labels and required details.", "Never promise outcomes, and be careful with testimonials and past results.", "See how we run compliant campaigns in [Facebook ads for lawyers](/facebook-ads-for-lawyers) and [personal injury marketing](/personal-injury-marketing)."] },
     ],
   },
+  {
+    slug: "facebook-ads-for-personal-injury-lawyers",
+    title: "How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps",
+    metaTitle: "How to Run Facebook Ads for Personal Injury Lawyers",
+    description:
+      "7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.",
+    category: "Legal Marketing",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    primaryKeyword: "how to run facebook ads for personal injury lawyers",
+    related: { label: "See Facebook ads for lawyers", href: "/facebook-ads-for-lawyers" },
+    faqs: [
+      {
+        q: "How do you run Facebook ads for a personal injury law firm?",
+        a: "Pick one case type, research the audience, write an ad for that situation, send clicks to a short screening form, reply to every lead within seconds, call within minutes and track each lead to a signed case. Then move budget toward what signs.",
+      },
+      {
+        q: "How much should a personal injury firm spend on Facebook ads?",
+        a: "Start with a budget your intake team can follow up on quickly, then scale what produces signed cases. In our published campaigns, leads cost $17.13 to $26.93 each; your cost depends on your state, case types and intake speed.",
+      },
+      {
+        q: "What should a personal injury Facebook ad say?",
+        a: "It should speak to one situation, such as a recent car crash, explain the next step in plain words and name the responsible law firm. It must not promise or predict a result, and it has to follow your state bar's advertising rules.",
+      },
+      {
+        q: "Should personal injury ads use lead forms or a landing page?",
+        a: "Either can work. Instant forms are faster to fill in, while a landing page gives more room to explain and screen. What matters most is that the form asks qualifying questions and that the lead gets a reply right away.",
+      },
+      {
+        q: "How long before Facebook ads bring personal injury cases?",
+        a: "Leads can start soon after the ads are approved and running. Signed cases take longer, because they depend on how fast your team calls, how well leads are screened and how long your sign-up process takes.",
+      },
+    ],
+    body: [
+      { type: "h2", text: "How do you run Facebook ads for personal injury lawyers?" },
+      { type: "p", text: "You run Facebook ads for a personal injury firm in seven steps: choose one case type, research the audience, write an ad for that situation, screen every click with a short form, reply in seconds, call in minutes and track each lead to a signed case. If you would rather have this built and run for you, see our [Facebook ads for lawyers](/facebook-ads-for-lawyers) service." },
+      { type: "h2", text: "The 7 steps at a glance" },
+      {
+        type: "table",
+        caption: "Seven steps to run Facebook ads for a personal injury law firm",
+        head: ["Step", "What you do", "Why it matters"],
+        rows: [
+          ["1. Case type", "Pick one: car, truck, motorcycle, rideshare or another injury", "One message per situation converts better than a general ad"],
+          ["2. Audience", "Research who is likely to need that help, in the areas you serve", "Stops you bidding on the same audiences as every other firm"],
+          ["3. Ad creative", "Write video and image ads for that one situation", "People respond to an ad that describes their own problem"],
+          ["4. Screening form", "Ask about the incident, injuries, treatment and representation", "Filters out people your firm cannot help"],
+          ["5. Instant reply", "Send a text and email the moment the form is submitted", "Shows the firm is responsive before a competitor calls"],
+          ["6. Fast call", "Have intake call within minutes", "The first firm to speak to the person often signs them"],
+          ["7. Tracking", "Mark every lead as signed, declined or lost", "Lets you move budget toward what produces cases"],
+        ],
+      },
+      { type: "h2", text: "Step 1: Choose one case type" },
+      { type: "p", text: "A general ad that says you handle all injuries gives nobody a reason to stop scrolling. Start with the case type your firm most wants, and build one campaign for it. Car accidents are the usual starting point because they are the most common. Truck, motorcycle and rideshare cases can follow as separate campaigns, each with its own ad and questions. See how we split them on our [exclusive MVA leads](/exclusive-mva-leads) page." },
+      { type: "h2", text: "Step 2: Research the audience" },
+      { type: "p", text: "Most personal injury advertisers target the same broad legal and insurance interests, which makes those audiences crowded and expensive. Look one step further: the tools, publications, jobs and situations connected to the people most likely to need you, in the cities and counties you serve. Our guide on [how to find hidden Facebook interests](/blog/find-hidden-facebook-interests) walks through the workflow, and the [Sniper Method mastermind](/private-mastermind/personal-injury-facebook-ads) shows it on real accident campaigns." },
+      { type: "h2", text: "Step 3: Write ads for one situation" },
+      { type: "p", text: "A good personal injury ad does three things. It names the situation, for example a crash in the last few weeks. It explains the next step in plain words. And it tells the person who is speaking, by naming the law firm. Short video usually works well, but test image ads too." },
+      { type: "ul", items: ["Describe the situation, not your firm's history.", "Explain what happens after they fill in the form.", "Name the responsible lawyer or law firm.", "Never promise or predict a result or a settlement amount.", "Use a disclaimer if you mention past results or a client's story."] },
+      { type: "callout", title: "Check your state's rules first", text: "Attorney advertising is regulated by each state bar. Some states require a label, a named office location or filing before an ad runs. Read [can lawyers advertise on Facebook](/blog/can-lawyers-advertise-on-facebook) for four states we have checked against the official rules." },
+      { type: "h2", text: "Step 4: Screen every click" },
+      { type: "p", text: "Without screening, a campaign fills intake with people who were not injured, were at fault or already have a lawyer. A short form fixes that. Ask only what your team would ask on the first call." },
+      { type: "ol", items: ["What happened, and when?", "Were you injured?", "Have you seen a doctor or had treatment?", "Who was at fault?", "Do you already have a lawyer?", "What is the best number and time to reach you?"] },
+      { type: "h2", text: "Step 5 and 6: Reply in seconds, call in minutes" },
+      { type: "p", text: "An injured person who fills in one form often fills in several. An automatic text and email, sent the moment the form is submitted, tells them your firm is paying attention. A call from intake within minutes, with their answers on screen, usually decides who signs the client. This follow-up system is covered in detail on our [legal intake](/legal-intake) page." },
+      { type: "h2", text: "Step 7: Track signed cases, not clicks" },
+      { type: "p", text: "Cost per lead tells you what a form fill costs. It does not tell you what a client costs. Mark every lead with an outcome, then divide what you spent by the cases you signed. In our published campaigns, a Texas personal injury firm received 530 leads in 7 days at $26.93 per lead, and two accident campaigns ran at $17.13 and $18.69 per lead. Those are lead costs from specific campaigns, not a forecast for yours. Read [how much personal injury leads cost](/blog/how-much-do-personal-injury-leads-cost) for how to work out cost per signed case." },
+      { type: "h2", text: "Common mistakes" },
+      { type: "ul", items: ["One ad for every case type.", "Forms that ask only for a name and phone number.", "Leads that sit in an inbox for hours.", "Judging the campaign on cost per lead alone.", "Skipping the state bar check on ads and landing pages.", "Running ads in someone else's ad account, so you keep nothing if you stop."] },
+      { type: "h2", text: "Key takeaways" },
+      { type: "ul", items: ["Run one campaign per case type, with its own ad and screening questions.", "Research audiences beyond the obvious legal interests.", "Reply in seconds and call in minutes.", "Track every lead to a signed case and move budget toward what signs.", "For the wider strategy, see [personal injury marketing](/personal-injury-marketing)."] },
+    ],
+  },
 ];
 
 export function getPost(slug: string): Post | undefined {
