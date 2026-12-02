@@ -3,6 +3,8 @@
  * Inline links use [text](/path). Only use figures that are published elsewhere
  * on this site (e.g. the /metalto case study); never invent statistics.
  */
+import { GUIDE_POSTS } from "./blog-guides";
+
 export type Block =
   | { type: "p"; text: string }
   | { type: "h2"; text: string }
@@ -440,7 +442,7 @@ export const POSTS: Post[] = [
     title: "How to Get Workers' Comp Leads: A Practical Guide for Attorneys",
     metaTitle: "How to Get Workers' Comp Leads: Guide for Attorneys",
     description:
-      "Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the qualifying questions to ask and the mistakes that waste budget.",
+      "Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.",
     category: "Legal Marketing",
     datePublished: "2026-11-23",
     dateModified: "2026-11-29",
@@ -630,7 +632,7 @@ export const POSTS: Post[] = [
     title: "Can Lawyers Advertise on Facebook? Rules in 4 States Explained",
     metaTitle: "Can Lawyers Advertise on Facebook? State Rules",
     description:
-      "Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois and Pennsylvania require in an attorney ad, with links to the official rules.",
+      "Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois and Pennsylvania require in an attorney ad, with links to official rules.",
     category: "Legal Marketing",
     datePublished: "2026-11-29",
     dateModified: "2026-11-29",
@@ -762,6 +764,7 @@ export const POSTS: Post[] = [
       { type: "ul", items: ["Run one campaign per case type, with its own ad and screening questions.", "Research audiences beyond the obvious legal interests.", "Reply in seconds and call in minutes.", "Track every lead to a signed case and move budget toward what signs.", "For the wider strategy, see [personal injury marketing](/personal-injury-marketing)."] },
     ],
   },
+  ...GUIDE_POSTS,
 ];
 
 export function getPost(slug: string): Post | undefined {

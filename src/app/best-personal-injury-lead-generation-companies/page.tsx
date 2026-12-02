@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Best Personal Injury Lead Generation Companies",
   description:
-    "How to compare personal injury lead generation companies: the 4 provider types, 8 criteria, red flags and a fair comparison table. We are one of the options.",
+    "How to compare personal injury lead generation companies: the 4 provider types, 8 criteria, red flags and a fair comparison table. We are one option.",
   path: PATH,
 });
 

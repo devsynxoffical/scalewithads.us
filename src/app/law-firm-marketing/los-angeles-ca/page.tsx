@@ -10,7 +10,7 @@ const RULES = "https://www.calbar.ca.gov/sites/default/files/portals/0/documents
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Los Angeles, CA | Scale With Ads",
   description:
-    "Law firm marketing for Los Angeles personal injury firms: Meta ads, screened case leads and fast intake, built around California's lawyer advertising rules.",
+    "Law firm marketing for Los Angeles personal injury firms: Meta ads, screened case leads and fast intake, built around California's attorney ad rules.",
   path: PATH,
 });
 

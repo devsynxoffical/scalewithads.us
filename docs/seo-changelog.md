@@ -187,3 +187,20 @@ Every existing on-lane page except one article was edited between 25 and 29 Nov,
 | llms-full.txt | /llms-full.txt | Did not exist | Clean text of all 46 sitemap pages, rebuilt on every deploy |
 | llms.txt, footer | Site-wide | No links to the new pages | 6 new pages linked from the footer and llms.txt |
 | Blog calendar | docs/blog-calendar.md | 5 topics overlapped the new pages | Replaced with how-to topics that link to the new pages |
+
+## 2026-12-02: High-volume keyword plan, stage 1 and 2 (plan of 2 Dec)
+
+Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) and /google-ads-for-lawyers (29 Nov, due 6 Dec). Homepage H1, family law page and the review pages wait for owner decisions.
+
+| Change | Page | Before | After |
+|---|---|---|---|
+| Retarget | /personal-injury-marketing | Title "Personal Injury Marketing for Law Firms", H1 "Personal Injury Marketing", FAQ answers under 40 words, no date (last edit 25 Nov) | Main keyword "personal injury lawyer marketing" in title, H1, answer and first FAQ; "personal injury marketing" kept as an H2; 6 FAQs of 48 to 53 words; "Last updated" date; breadcrumb under Law Firm Marketing |
+| New page | /law-firm-digital-marketing | No page | "law firm digital marketing"; H2s for "digital marketing for law firms" and "digital marketing for lawyers"; 6 channels table, 6 steps, where to start, measurement, agency vs in-house, 6 FAQs |
+| New page | /law-firm-advertising | No page | "law firm advertising"; 7 channels table, 6 steps, common advertising rules, costs, own ads vs buying leads, 6 FAQs |
+| New guide | /blog/what-is-a-mass-tort | No page | "mass tort"; class action comparison, court process, 5 FAQs |
+| New guide | /blog/intake-specialist | No page | "intake specialist"; duties, skills table, first call checklist, 4 measures, 5 FAQs |
+| New guide | /blog/law-firm-branding | No page | "law firm branding"; 7 parts table, 8 steps, 5 FAQs |
+| New guide | /blog/best-law-firm-websites | No page | "best law firm websites"; 12 features, page checklist, website vs landing page, 5 FAQs. No outside sites ranked |
+| New guide | /blog/law-firm-names | No page | "law firm names"; 5 styles, Model Rule 7.1 points, 8 steps, 5 FAQs. No real firm names listed |
+| Descriptions over 155 | 7 pages | 156 to 160 characters | All 155 or fewer (wording trimmed only) |
+| Internal links | /law-firm-marketing hub, footer, llms.txt | No links to the new pages | Hub, footer on every page and llms.txt link to both new service pages; each guide links to two service pages |

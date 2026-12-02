@@ -166,6 +166,8 @@ export const SITEMAP_ROUTES: Route[] = [
   { path: "/pay-per-lead-for-attorneys", changeFrequency: "monthly", priority: 0.8 },
   { path: "/facebook-ads-vs-google-ads-for-lawyers", changeFrequency: "monthly", priority: 0.8 },
   { path: "/cost-per-signed-case-calculator", changeFrequency: "monthly", priority: 0.8 },
+  { path: "/law-firm-digital-marketing", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/law-firm-advertising", changeFrequency: "monthly", priority: 0.9 },
   { path: "/google-ads-for-lawyers", changeFrequency: "monthly", priority: 0.8 },
   { path: "/best-personal-injury-lead-generation-companies", changeFrequency: "monthly", priority: 0.8 },
   { path: "/low-ticket-funnel-case-study", changeFrequency: "monthly", priority: 0.7 },

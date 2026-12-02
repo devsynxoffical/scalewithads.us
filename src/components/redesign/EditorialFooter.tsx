@@ -79,7 +79,7 @@ export function EditorialFooter() {
                   Law Firm Marketing
                 </Link>
                 <Link href="/personal-injury-marketing" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Personal Injury Marketing
+                  Personal Injury Lawyer Marketing
                 </Link>
                 <Link href="/legal-lead-generation" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Legal Lead Generation
@@ -89,6 +89,12 @@ export function EditorialFooter() {
                 </Link>
                 <Link href="/google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Google Ads for Lawyers
+                </Link>
+                <Link href="/law-firm-digital-marketing" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Law Firm Digital Marketing
+                </Link>
+                <Link href="/law-firm-advertising" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Law Firm Advertising
                 </Link>
                 <Link href="/facebook-ads-vs-google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Facebook vs Google Ads

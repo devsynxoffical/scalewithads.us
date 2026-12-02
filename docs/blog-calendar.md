@@ -29,7 +29,7 @@ One article per day. Each article targets one search question, answers it in the
 | 4 | 2 Dec | todo | how-to-track-law-firm-leads | How to Track Law Firm Leads From Ad to Signed Case | how to track law firm leads | /cost-per-signed-case-calculator |
 | 5 | 3 Dec | todo | how-to-get-personal-injury-clients | How to Get Personal Injury Clients: 7 Channels Compared | how to get personal injury clients | /personal-injury-marketing |
 | 6 | 4 Dec | todo | exclusive-vs-shared-legal-leads | Exclusive vs Shared Legal Leads: Which Signs More Cases? | exclusive vs shared leads | /legal-lead-generation |
-| 7 | 5 Dec | todo | what-is-a-mass-tort | What Is a Mass Tort? A Plain-English Guide for Law Firms | what is a mass tort | /mass-tort-leads |
+| 7 | 5 Dec | done (2 Dec, keyword plan) | what-is-a-mass-tort | Mass Tort: What It Is and How It Works for Law Firms | mass tort | /mass-tort-leads |
 | 8 | 6 Dec | todo | how-to-get-car-accident-clients | How to Get Car Accident Clients for Your Law Firm | how to get car accident clients | /car-accident-leads |
 | 9 | 7 Dec | todo | speed-to-lead-for-law-firms | Speed to Lead for Law Firms: Why Minutes Decide the Case | speed to lead law firm | /legal-intake |
 | 10 | 8 Dec | todo | law-firm-intake-questions | Law Firm Intake Questions: What to Ask Every New Lead | law firm intake questions | /legal-intake |
@@ -53,3 +53,5 @@ One article per day. Each article targets one search question, answers it in the
 | 28 | 26 Dec | todo | how-to-qualify-personal-injury-leads | How to Qualify Personal Injury Leads Before Intake | qualify personal injury leads | /personal-injury-lead-generation |
 | 29 | 27 Dec | todo | legal-lead-generation-mistakes | 9 Legal Lead Generation Mistakes That Waste Budget | legal lead generation mistakes | /legal-lead-generation |
 | 30 | 28 Dec | todo | meta-ads-agency-vs-in-house | Meta Ads Agency vs In-House: What Fits a Law Firm? | meta ads agency vs in house | /services |
+
+Published outside the calendar on 2 Dec (keyword plan guides): intake-specialist, law-firm-branding, best-law-firm-websites, law-firm-names. The daily automatic run is paused at the owner's request (30 Nov).
