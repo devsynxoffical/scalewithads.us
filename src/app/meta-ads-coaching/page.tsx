@@ -14,7 +14,7 @@ import { AnswerBlock } from "@/components/leads/LegalBlocks";
 export const metadata: Metadata = pageMeta({
   title: "1-on-1 Meta Ads Coaching | Scale With Ads",
   description:
-    "Work directly with our team on your Meta Ads: offer, creatives, targeting and scaling, for businesses spending to grow. Watch the overview, then book a call.",
+    "Work directly with our team on your Meta Ads: offer, creatives, targeting and scaling, for businesses spending to grow. Watch the overview, then book.",
   path: "/meta-ads-coaching",
 });
 

@@ -8,30 +8,32 @@ const PATH = "/personal-injury-marketing";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Personal Injury Marketing for Law Firms | Scale With Ads",
+  title: "Personal Injury Lawyer Marketing | Scale With Ads",
   description:
-    "Personal injury marketing for law firms: Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with real PI campaign results.",
+    "Personal injury lawyer marketing built on Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with real results.",
   path: PATH,
 });
 
 const config: PillarPageConfig = {
   path: PATH,
-  crumb: "Personal Injury Marketing",
+  updated: "2026-12-02",
+  parent: ["Law Firm Marketing", "/law-firm-marketing"],
+  crumb: "Personal Injury Lawyer Marketing",
   chip: "For personal injury law firms",
-  h1: ["", "Personal Injury Marketing", "That Brings Signed Cases"],
+  h1: ["", "Personal Injury Lawyer Marketing", "That Brings Signed Cases"],
   intro: (
     <>
       Personal injury lawyer marketing is not about clicks or followers. It is about how many injured people call your firm, how many of them qualify and how many sign. We run Facebook and Instagram advertising for PI firms in <strong className="text-stone-950">your own ad account</strong>, screen every inquiry and get it to your intake team in minutes.
     </>
   ),
-  answerQuestion: "What is personal injury marketing?",
+  answerQuestion: "What is personal injury lawyer marketing?",
   answer:
-    "Personal injury marketing is how a law firm attracts people who were recently injured and turns them into signed cases. It combines advertising, screening, fast intake follow-up and tracking from first contact to signed retainer. The best personal injury law firm marketing is judged on cost per signed case, not on clicks or impressions.",
+    "Personal injury lawyer marketing is how an injury firm reaches people who were recently hurt and turns them into signed cases. It combines advertising, screening questions, fast intake follow-up and tracking from first contact to signed retainer. It should be judged on what each signed case costs, not on clicks, impressions or the number of leads.",
   bullets: ["Exclusive to your firm", "Screened before intake", "Live in 14 to 21 days"],
   industry: "Personal injury marketing",
   formTitle: "Get a PI marketing plan",
   service: {
-    name: "Personal injury marketing for law firms",
+    name: "Personal injury lawyer marketing",
     serviceType: "Personal injury law firm marketing",
     description: "Meta ads, lead screening, intake follow-up and signed-case reporting for personal injury law firms, run in the firm's own ad account.",
   },
@@ -44,7 +46,7 @@ const config: PillarPageConfig = {
       eyebrow: "The system",
       title: ["The 4 parts of", "personal injury marketing"],
       paras: [
-        "Most firms that are unhappy with their marketing are not short of traffic. They lose cases between the click and the signature. A personal injury marketing system has four parts, and a weak link in any one of them raises your cost per signed case.",
+        "Most firms that are unhappy with their marketing are not short of traffic. They lose cases between the click and the signature. Personal injury marketing has four parts, and a weak link in any one of them raises your cost per signed case.",
       ],
       cards: [
         { icon: Megaphone, title: "Advertising", text: "Ads that reach people shortly after an accident or injury, with one message per case type and creatives your firm approves." },
@@ -130,12 +132,12 @@ const config: PillarPageConfig = {
     "We report cost per lead and cost per signed case, so you can compare us with every other source.",
   ],
   faqs: [
-    { q: "What is personal injury marketing?", a: "It is how a law firm attracts recently injured people and turns them into signed cases, combining advertising, screening, fast intake follow-up and tracking from first contact to signed retainer." },
-    { q: "What is the best marketing for personal injury lawyers?", a: "The best channel depends on your market and intake capacity. Many firms combine search and SEO with social ads, which reach injured people before they start searching. Judge every channel on cost per signed case." },
-    { q: "Do Facebook ads work for personal injury lawyers?", a: "Yes, when the ads, screening and follow-up work together. Our published legal campaigns include 530 leads in 7 days for a Texas personal injury firm and 76 MVA leads in 5 days." },
-    { q: "How much does personal injury marketing cost?", a: "You pay the ad platform directly for ad spend, plus a management fee. In our published Meta ads campaigns, legal leads cost $17.13 to $26.93 each. Your cost depends on your state, case types and intake speed." },
-    { q: "How long does it take to get cases?", a: "Campaigns typically go live 14 to 21 days after the kickoff call. Leads start once the ads are approved and running, and signed cases depend on how fast your team follows up." },
-    { q: "Is personal injury advertising regulated?", a: "Yes. Each state bar sets its own lawyer advertising rules on claims, testimonials, disclaimers and solicitation. Your firm reviews and approves every ad and landing page before launch, and ads never promise case outcomes." },
+    { q: "What is personal injury lawyer marketing?", a: "It is how a personal injury firm reaches recently injured people and turns them into signed cases. It combines advertising, screening questions, fast intake follow-up and tracking from the first contact to the signed retainer. The goal is a steady flow of cases at a cost per signed case the firm can sustain." },
+    { q: "What is the best marketing for personal injury lawyers?", a: "The best channel depends on your market and how fast your intake team responds. Many firms combine search ads or search engine optimization with social ads, which reach injured people before they start searching. Whatever you choose, judge every channel on cost per signed case and not on leads or clicks." },
+    { q: "Do Facebook ads work for personal injury lawyers?", a: "Yes, when the ads, screening and follow-up work together. Our published legal campaigns include 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Each result is shown with the dashboard it came from on our results page." },
+    { q: "How much does personal injury marketing cost?", a: "You pay the ad platform directly for ad spend, plus a management fee that we scope on a strategy call. In our published Meta ads campaigns, legal leads cost $17.13 to $26.93 each. Your own cost depends on your state, your case types and how quickly your team follows up." },
+    { q: "How long does it take to get cases?", a: "Campaigns typically go live 14 to 21 days after the kickoff call. Leads start once the ads are approved and running. How soon those leads become signed cases depends on how fast your intake team calls each one, how well it screens and how your firm handles follow-up." },
+    { q: "Is personal injury advertising regulated?", a: "Yes. Each state bar sets its own lawyer advertising rules on claims, testimonials, disclaimers and solicitation. Your firm reviews and approves every ad and landing page before launch, and our ads never promise case outcomes. See our law firm advertising page for the rules that are common across states." },
   ],
   faqTitle: "PI marketing.",
   finalTitle: "Get a personal injury marketing plan",
@@ -143,7 +145,7 @@ const config: PillarPageConfig = {
   related: [
     { kind: "Service", title: "Personal injury lead generation", text: "Exclusive PI case inquiries from campaigns in your own account.", href: "/personal-injury-lead-generation" },
     { kind: "Service", title: "Law firm marketing", text: "Meta ads, intake and follow-up for law firms across the US.", href: "/law-firm-marketing" },
-    { kind: "Service", title: "Legal lead generation", text: "Lawyer and attorney leads screened before they reach intake.", href: "/legal-lead-generation" },
+    { kind: "Service", title: "Law firm advertising", text: "Ad channels compared, and the rules every ad must follow.", href: "/law-firm-advertising" },
   ],
 };
 

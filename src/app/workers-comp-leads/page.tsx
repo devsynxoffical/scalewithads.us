@@ -10,7 +10,7 @@ const PATH = "/workers-comp-leads";
 export const metadata: Metadata = pageMeta({
   title: "Workers Comp Leads for Attorneys",
   description:
-    "Exclusive workers' compensation leads for attorneys from Facebook and Instagram ads in your own account, screened for work injury, reporting and representation.",
+    "Exclusive workers' compensation leads for attorneys from Meta ads in your own account, screened for work injury, reporting and representation.",
   path: PATH,
 });
 

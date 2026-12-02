@@ -139,7 +139,9 @@ const config: PillarPageConfig = {
   finalTitle: "Get a law firm marketing plan",
   finalBullets: ["The practice areas and markets with the best opportunity", "A realistic cost per lead for your firm", "No obligation, no long-term lock-in"],
   related: [
-    { kind: "Service", title: "Personal injury marketing", text: "The full marketing system for PI firms.", href: "/personal-injury-marketing" },
+    { kind: "Service", title: "Personal injury lawyer marketing", text: "The full marketing system for PI firms.", href: "/personal-injury-marketing" },
+    { kind: "Service", title: "Law firm digital marketing", text: "The 6 online channels and where to start.", href: "/law-firm-digital-marketing" },
+    { kind: "Service", title: "Law firm advertising", text: "Ad channels compared, and the rules every ad must follow.", href: "/law-firm-advertising" },
     { kind: "Service", title: "Legal lead generation", text: "Lawyer and attorney leads screened before intake.", href: "/legal-lead-generation" },
     { kind: "Service", title: "Google Ads for lawyers", text: "Search campaigns for PI firms, in your own account.", href: "/google-ads-for-lawyers" },
     { kind: "Service", title: "Legal intake", text: "Fast follow-up and screening behind every campaign.", href: "/legal-intake" },
