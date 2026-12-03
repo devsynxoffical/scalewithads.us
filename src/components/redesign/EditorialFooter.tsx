@@ -1,7 +1,7 @@
 "use client";
 
 import React from "react";
-import { ArrowUpRight, Sparkles } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { PreferredSourceButton } from "@/components/seo/PreferredSourceButton";
 import Image from "next/image";
@@ -79,76 +79,25 @@ export function EditorialFooter() {
                   Law Firm Marketing
                 </Link>
                 <Link href="/personal-injury-marketing" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Personal Injury Lawyer Marketing
-                </Link>
-                <Link href="/legal-lead-generation" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Legal Lead Generation
-                </Link>
-                <Link href="/legal-intake" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Legal Intake
-                </Link>
-                <Link href="/google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Google Ads for Lawyers
-                </Link>
-                <Link href="/law-firm-digital-marketing" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Law Firm Digital Marketing
-                </Link>
-                <Link href="/law-firm-advertising" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Law Firm Advertising
-                </Link>
-                <Link href="/facebook-ads-vs-google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Facebook vs Google Ads
-                </Link>
-                <Link href="/pay-per-lead-for-attorneys" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Pay Per Lead for Attorneys
-                </Link>
-                <Link href="/cost-per-signed-case-calculator" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Cost Per Case Calculator
-                </Link>
-                <Link href="/exclusive-mva-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Exclusive MVA Leads
-                </Link>
-                <Link href="/car-accident-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Car Accident Leads
-                </Link>
-                <Link href="/truck-accident-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Truck Accident Leads
-                </Link>
-                <Link href="/motorcycle-accident-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Motorcycle Accident Leads
-                </Link>
-                <Link href="/slip-and-fall-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Slip and Fall Leads
-                </Link>
-                <Link href="/personal-injury-lead-generation" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  PI Lead Generation
+                  Personal Injury Marketing
                 </Link>
                 <Link href="/facebook-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Facebook Ads for Lawyers
                 </Link>
-                <Link href="/workers-comp-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Workers Comp Leads
+                <Link href="/google-ads-for-lawyers" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Google Ads for Lawyers
                 </Link>
-                <Link href="/mass-tort-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Mass Tort Leads
+                <Link href="/legal-lead-generation" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Legal Lead Generation
                 </Link>
-                <Link href="/services" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Meta Ads Scale
+                <Link href="/exclusive-mva-leads" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Exclusive MVA Leads
                 </Link>
-                <Link href="/services" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Creative Studio
-                </Link>
-                <Link href="/services" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Sales Funnels
+                <Link href="/cost-per-signed-case-calculator" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  Cost Per Case Calculator
                 </Link>
                 <Link href="/services" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  CRM & AI Nurture
-                </Link>
-                <Link href="/tracking-and-attribution" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Tracking & Attribution
-                </Link>
-                <Link href="/lead-pilot" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  Lead Pilot DFY
+                  All Services
                 </Link>
               </div>
 

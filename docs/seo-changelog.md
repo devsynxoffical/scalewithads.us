@@ -212,3 +212,11 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | Page removed | /meta-ads-coaching (1-on-1 Meta Ads coaching) | Page deleted; 301 to /private-mastermind |
 | Old URL | /privatemastermind/coaching 301 to /meta-ads-coaching | 301 straight to /private-mastermind (no chain) |
 | Links | Mastermind menu, footer, sitemap and llms.txt linked the page | All removed |
+
+## 2026-12-03: Footer shortened, Services menu grouped (owner request)
+
+| Change | Before | After |
+|---|---|---|
+| Footer Services column | 26 links in one long list | 8 links: main services, calculator and All Services |
+| Header Services menu | 4 links | Grouped menu with 3 columns (Marketing, Case Leads, Guides and Tools), 23 links; on mobile it opens with a toggle |
+| Crawlability | Header dropdowns only existed in the page after a hover | Dropdown links are in the page HTML (hidden until opened), so every page keeps its site-wide internal link |
