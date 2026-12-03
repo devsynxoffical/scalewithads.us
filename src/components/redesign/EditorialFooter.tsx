@@ -160,9 +160,6 @@ export function EditorialFooter() {
                 <Link href="/private-mastermind" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Private Mastermind
                 </Link>
-                <Link href="/meta-ads-coaching" className="text-stone-600 hover:text-purple-700 transition-colors">
-                  1-on-1 Coaching
-                </Link>
                 <Link href="/private-mastermind/personal-injury-facebook-ads" className="text-stone-600 hover:text-purple-700 transition-colors">
                   PI Facebook Ads Mastermind
                 </Link>
