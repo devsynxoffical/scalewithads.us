@@ -204,3 +204,11 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | New guide | /blog/law-firm-names | No page | "law firm names"; 5 styles, Model Rule 7.1 points, 8 steps, 5 FAQs. No real firm names listed |
 | Descriptions over 155 | 7 pages | 156 to 160 characters | All 155 or fewer (wording trimmed only) |
 | Internal links | /law-firm-marketing hub, footer, llms.txt | No links to the new pages | Hub, footer on every page and llms.txt link to both new service pages; each guide links to two service pages |
+
+## 2026-12-03: /meta-ads-coaching removed (owner request)
+
+| Change | Before | After |
+|---|---|---|
+| Page removed | /meta-ads-coaching (1-on-1 Meta Ads coaching) | Page deleted; 301 to /private-mastermind |
+| Old URL | /privatemastermind/coaching 301 to /meta-ads-coaching | 301 straight to /private-mastermind (no chain) |
+| Links | Mastermind menu, footer, sitemap and llms.txt linked the page | All removed |

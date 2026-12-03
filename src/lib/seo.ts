@@ -174,7 +174,6 @@ export const SITEMAP_ROUTES: Route[] = [
   { path: "/paid-pilot", changeFrequency: "monthly", priority: 0.7 },
   { path: "/lead-pilot", changeFrequency: "monthly", priority: 0.7 },
   { path: "/tracking-and-attribution", changeFrequency: "monthly", priority: 0.6 },
-  { path: "/meta-ads-coaching", changeFrequency: "monthly", priority: 0.6 },
   { path: "/about", changeFrequency: "yearly", priority: 0.5 },
   { path: "/blog", changeFrequency: "weekly", priority: 0.5 },
 ];
