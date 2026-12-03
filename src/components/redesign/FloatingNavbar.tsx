@@ -1,17 +1,71 @@
 "use client";
 
 import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { Sparkles, ArrowRight, Menu, X, ChevronDown, Crown, Users, BookOpen, Zap, Crosshair, Scale, Layers } from "lucide-react";
+import { motion } from "framer-motion";
+import { ArrowRight, Menu, X, ChevronDown, Crown, BookOpen, Zap, Crosshair, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
+type SubLink = { label: string; href: string; icon?: LucideIcon; desc?: string };
+type SubGroup = { title: string; links: SubLink[] };
+
+/** Services menu, grouped. Rendered in the page HTML (hidden until opened) so every link is crawlable. */
+const SERVICE_GROUPS: SubGroup[] = [
+  {
+    title: "Marketing",
+    links: [
+      { label: "Law Firm Marketing", href: "/law-firm-marketing" },
+      { label: "Law Firm Digital Marketing", href: "/law-firm-digital-marketing" },
+      { label: "Law Firm Advertising", href: "/law-firm-advertising" },
+      { label: "Personal Injury Lawyer Marketing", href: "/personal-injury-marketing" },
+      { label: "Facebook Ads for Lawyers", href: "/facebook-ads-for-lawyers" },
+      { label: "Google Ads for Lawyers", href: "/google-ads-for-lawyers" },
+      { label: "Legal Intake", href: "/legal-intake" },
+      { label: "Tracking & Attribution", href: "/tracking-and-attribution" },
+    ],
+  },
+  {
+    title: "Case Leads",
+    links: [
+      { label: "Legal Lead Generation", href: "/legal-lead-generation" },
+      { label: "PI Lead Generation", href: "/personal-injury-lead-generation" },
+      { label: "Exclusive MVA Leads", href: "/exclusive-mva-leads" },
+      { label: "Car Accident Leads", href: "/car-accident-leads" },
+      { label: "Truck Accident Leads", href: "/truck-accident-leads" },
+      { label: "Motorcycle Accident Leads", href: "/motorcycle-accident-leads" },
+      { label: "Slip and Fall Leads", href: "/slip-and-fall-leads" },
+      { label: "Workers Comp Leads", href: "/workers-comp-leads" },
+      { label: "Mass Tort Leads", href: "/mass-tort-leads" },
+    ],
+  },
+  {
+    title: "Guides & Tools",
+    links: [
+      { label: "Cost Per Case Calculator", href: "/cost-per-signed-case-calculator" },
+      { label: "Facebook vs Google Ads", href: "/facebook-ads-vs-google-ads-for-lawyers" },
+      { label: "Pay Per Lead for Attorneys", href: "/pay-per-lead-for-attorneys" },
+      { label: "PI Lead Companies Compared", href: "/best-personal-injury-lead-generation-companies" },
+      { label: "Lead Pilot DFY", href: "/lead-pilot" },
+      { label: "All Services", href: "/services" },
+    ],
+  },
+];
+
 export function FloatingNavbar() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [mobileSection, setMobileSection] = useState<string | null>(null);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const pathname = usePathname();
 
-  const navItems = [
+  const navItems: {
+    label: string;
+    href: string;
+    rotate: number;
+    hasArcTop?: boolean;
+    hasArcBottom?: boolean;
+    dropdown?: SubLink[];
+    groups?: SubGroup[];
+  }[] = [
     { label: "Home", href: "/", rotate: 0 },
     { label: "Shorts & Videos", href: "/media-library", rotate: -5, hasArcTop: true },
     { label: "Results", href: "/work", rotate: 0 },
@@ -27,17 +81,7 @@ export function FloatingNavbar() {
         { label: "PI Facebook Ads Mastermind", href: "/private-mastermind/personal-injury-facebook-ads", icon: Crosshair, desc: "Sniper Method: hidden Facebook audiences for PI cases" },
       ],
     },
-    {
-      label: "Services",
-      href: "/services",
-      rotate: 3,
-      dropdown: [
-        { label: "Exclusive MVA Leads", href: "/exclusive-mva-leads", icon: Scale, desc: "Car accident leads only your firm gets" },
-        { label: "Facebook Ads for Lawyers", href: "/facebook-ads-for-lawyers", icon: Users, desc: "PI, workers comp and mass tort campaigns" },
-        { label: "PI Lead Generation", href: "/personal-injury-lead-generation", icon: Crosshair, desc: "Done-for-you Meta Ads for PI law firms" },
-        { label: "All Services", href: "/services", icon: Layers, desc: "Meta Ads, creatives, funnels and CRM" },
-      ],
-    },
+    { label: "Services", href: "/services", rotate: 3, groups: SERVICE_GROUPS },
   ];
 
   return (
@@ -70,9 +114,11 @@ export function FloatingNavbar() {
             return (
               <div
                 key={item.label}
-                className="relative"
-                onMouseEnter={() => item.dropdown && setActiveDropdown(item.label)}
+                className={item.groups ? "static" : "relative"}
+                onMouseEnter={() => (item.dropdown || item.groups) && setActiveDropdown(item.label)}
                 onMouseLeave={() => setActiveDropdown(null)}
+                onFocus={() => (item.dropdown || item.groups) && setActiveDropdown(item.label)}
+                onBlur={(e) => !e.currentTarget.contains(e.relatedTarget as Node | null) && setActiveDropdown(null)}
               >
                 {/* Arc Top accent */}
                 {item.hasArcTop && !isActive && (
@@ -113,45 +159,72 @@ export function FloatingNavbar() {
                   >
                     {isActive && <span className="font-mono text-[10px]">°o</span>}
                     <span>{item.label}</span>
-                    {item.dropdown && <ChevronDown className="w-3 h-3 text-stone-500" />}
+                    {(item.dropdown || item.groups) && <ChevronDown className="w-3 h-3 text-stone-500" />}
                   </Link>
                 </motion.div>
 
-                {/* Dropdown Menu Popup */}
-                <AnimatePresence>
-                  {item.dropdown && activeDropdown === item.label && (
-                    <motion.div
-                      initial={{ opacity: 0, y: 10, scale: 0.95 }}
-                      animate={{ opacity: 1, y: 0, scale: 1 }}
-                      exit={{ opacity: 0, y: 10, scale: 0.95 }}
-                      transition={{ duration: 0.15 }}
-                      className="absolute top-full left-0 mt-2 w-64 bg-white rounded-2xl border-2 border-stone-950 shadow-2xl p-2.5 z-50 overflow-hidden"
-                    >
-                      {item.dropdown.map((sub, sIdx) => {
+                {/* Dropdown Menu Popup: always in the HTML, shown on hover or focus */}
+                {item.dropdown && (
+                  <div
+                    className={`absolute top-full left-0 pt-2 z-50 transition-all duration-150 ${
+                      activeDropdown === item.label ? "opacity-100 visible translate-y-0" : "opacity-0 invisible translate-y-2 pointer-events-none"
+                    }`}
+                  >
+                    <div className="w-64 bg-white rounded-2xl border-2 border-stone-950 shadow-2xl p-2.5 overflow-hidden">
+                      {item.dropdown.map((sub) => {
                         const SubIcon = sub.icon;
                         return (
                           <Link
-                            key={sIdx}
+                            key={sub.href}
                             href={sub.href}
                             className="flex items-start gap-3 p-2.5 rounded-xl hover:bg-purple-50 transition-colors group"
                           >
-                            <div className="w-7 h-7 rounded-lg bg-purple-100 border border-purple-200 flex items-center justify-center text-purple-700 group-hover:bg-purple-700 group-hover:text-white transition-colors">
-                              <SubIcon className="w-4 h-4" />
-                            </div>
+                            {SubIcon && (
+                              <div className="w-7 h-7 shrink-0 rounded-lg bg-purple-100 border border-purple-200 flex items-center justify-center text-purple-700 group-hover:bg-purple-700 group-hover:text-white transition-colors">
+                                <SubIcon className="w-4 h-4" />
+                              </div>
+                            )}
                             <div>
                               <p className="text-xs font-extrabold text-stone-950 group-hover:text-purple-700 transition-colors font-hero">
                                 {sub.label}
                               </p>
-                              <p className="text-[10px] text-stone-500 font-medium leading-tight">
-                                {sub.desc}
-                              </p>
+                              {sub.desc && <p className="text-[10px] text-stone-500 font-medium leading-tight">{sub.desc}</p>}
                             </div>
                           </Link>
                         );
                       })}
-                    </motion.div>
-                  )}
-                </AnimatePresence>
+                    </div>
+                  </div>
+                )}
+
+                {/* Services mega menu: grouped columns under the whole bar */}
+                {item.groups && (
+                  <div
+                    className={`absolute top-full left-1/2 -translate-x-1/2 pt-3 z-50 w-[min(760px,calc(100vw-2rem))] transition-all duration-150 ${
+                      activeDropdown === item.label ? "opacity-100 visible" : "opacity-0 invisible pointer-events-none"
+                    }`}
+                  >
+                    <div className="bg-white rounded-3xl border-2 border-stone-950 shadow-2xl p-6 grid grid-cols-3 gap-6">
+                      {item.groups.map((g) => (
+                        <div key={g.title}>
+                          <p className="text-[10px] font-mono font-bold uppercase tracking-widest text-purple-700 mb-3">{g.title}</p>
+                          <ul className="space-y-1">
+                            {g.links.map((l) => (
+                              <li key={l.href}>
+                                <Link
+                                  href={l.href}
+                                  className="block rounded-lg px-2 py-1.5 -mx-2 text-xs font-bold text-stone-800 hover:bg-purple-50 hover:text-purple-700 transition-colors"
+                                >
+                                  {l.label}
+                                </Link>
+                              </li>
+                            ))}
+                          </ul>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                )}
               </div>
             );
           })}
@@ -184,35 +257,52 @@ export function FloatingNavbar() {
       {/* Mobile Drawer Menu */}
       {mobileOpen && (
         <div className="pointer-events-auto fixed inset-0 top-20 bg-stone-950/80 backdrop-blur-md z-40 md:hidden flex justify-center p-4">
-          <div className="w-full max-w-sm bg-white rounded-3xl border-2 border-stone-950 p-6 shadow-2xl flex flex-col justify-between">
+          <div className="w-full max-w-sm max-h-full overflow-y-auto bg-white rounded-3xl border-2 border-stone-950 p-6 shadow-2xl flex flex-col justify-between">
             <div className="flex flex-col gap-3">
-              {navItems.map((item) => (
-                <div key={item.label}>
-                  <Link
-                    href={item.href}
-                    onClick={() => setMobileOpen(false)}
-                    className="px-4 py-3 rounded-2xl bg-stone-100 border border-stone-200 text-stone-950 font-extrabold text-sm flex items-center justify-between"
-                  >
-                    <span>{item.label}</span>
-                    <ArrowRight className="w-4 h-4 text-stone-400" />
-                  </Link>
-
-                  {item.dropdown && (
-                    <div className="pl-4 mt-1 space-y-1">
-                      {item.dropdown.map((sub, sIdx) => (
-                        <Link
-                          key={sIdx}
-                          href={sub.href}
-                          onClick={() => setMobileOpen(false)}
-                          className="block px-3 py-2 text-xs font-bold text-purple-700 hover:underline"
+              {navItems.map((item) => {
+                const subs = item.groups ? item.groups.flatMap((g) => g.links) : item.dropdown;
+                const open = mobileSection === item.label;
+                return (
+                  <div key={item.label}>
+                    <div className="flex items-stretch gap-2">
+                      <Link
+                        href={item.href}
+                        onClick={() => setMobileOpen(false)}
+                        className="flex-1 px-4 py-3 rounded-2xl bg-stone-100 border border-stone-200 text-stone-950 font-extrabold text-sm flex items-center justify-between"
+                      >
+                        <span>{item.label}</span>
+                        <ArrowRight className="w-4 h-4 text-stone-400" />
+                      </Link>
+                      {subs && (
+                        <button
+                          type="button"
+                          onClick={() => setMobileSection(open ? null : item.label)}
+                          aria-expanded={open}
+                          aria-label={`${open ? "Hide" : "Show"} ${item.label} pages`}
+                          className="px-3 rounded-2xl bg-stone-100 border border-stone-200 text-stone-700"
                         >
-                          → {sub.label}
-                        </Link>
-                      ))}
+                          <ChevronDown className={`w-4 h-4 transition-transform ${open ? "rotate-180" : ""}`} />
+                        </button>
+                      )}
                     </div>
-                  )}
-                </div>
-              ))}
+
+                    {subs && open && (
+                      <div className="pl-4 mt-1 space-y-1">
+                        {subs.map((sub) => (
+                          <Link
+                            key={sub.href + sub.label}
+                            href={sub.href}
+                            onClick={() => setMobileOpen(false)}
+                            className="block px-3 py-2 text-xs font-bold text-purple-700 hover:underline"
+                          >
+                            → {sub.label}
+                          </Link>
+                        ))}
+                      </div>
+                    )}
+                  </div>
+                );
+              })}
             </div>
 
             <div className="mt-6 pt-4 border-t border-stone-200">
