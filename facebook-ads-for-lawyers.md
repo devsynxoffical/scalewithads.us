@@ -1,0 +1,156 @@
+---
+title: "Facebook Ads for Lawyers and Law Firms"
+description: "Facebook ads for lawyers and law firms: case-type campaigns, screened leads and fast intake. See real results like 530 leads in 7 days for a PI firm."
+url: https://www.scalewithads.us/facebook-ads-for-lawyers
+---
+
+[Book Call](https://www.scalewithads.us/contact)
+For law firms
+# Facebook Ads for Lawyers That Bring Signed Cases
+Done-for-you Facebook and Instagram ads for law firms, run in your own ad account . We build the ads, landing pages, qualification and follow-up, so your intake team talks to people with real cases, not tire-kickers.
+- Exclusive case inquiries
+- Ads your firm approves
+- Live in 14 to 21 days
+12+ Years Experience
+$50M+ Managed in Meta Ads
+Multi-Industry Experience
+Proven Client Acquisition Framework
+100% Done-For-You
+In short
+Updated November 2026
+## Do Facebook ads work for lawyers?
+Yes, when the ads, screening and intake follow-up work together. Facebook and Instagram reach people shortly after an accident or injury, often before they search for a lawyer. Our published law firm campaigns include 530 leads in 7 days for a Texas personal injury firm, with every inquiry screened before intake.
+Key facts
+Who it is for
+Personal injury, MVA, workers comp and mass tort law firms in the United States.
+Published result
+530 leads in 7 days at $26.93 per lead for a Texas personal injury firm (June 2026).
+Exclusivity
+Leads come from ads in your firm's own ad account and are never shared or resold.
+Pricing model
+Ad spend paid directly to Meta, plus a management fee scoped on the strategy call. No per-lead price.
+Setup time
+Campaigns typically go live 14 to 21 days after the kickoff call.
+Compliance
+Your firm approves every ad and landing page against its state bar's advertising rules. Ads never promise case outcomes.
+Verified results
+## Real law firm campaigns
+Real campaigns, real numbers: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result to see the Meta Ads dashboard it came from.
+Meta Ads dashboard · Jul 27 to Jul 31, 2026
+76
+MVA leads
+$17.13
+Cost per lead
+$1,301.63
+Ad spend
+659
+Link clicks
+“ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Practice areas
+## Facebook ads for every case type
+Each case type gets its own ads, landing page and screening questions, from [car accident leads](https://www.scalewithads.us/car-accident-leads) and [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) to [workers comp leads](https://www.scalewithads.us/workers-comp-leads) and [mass tort leads](https://www.scalewithads.us/mass-tort-leads) .
+[Personal injury Slip and fall, premises and other injury cases. Learn more](https://www.scalewithads.us/personal-injury-lead-generation) [Truck and MVA accidents Motor vehicle accident leads only your firm gets, screened fast. Learn more](https://www.scalewithads.us/exclusive-mva-leads) [Car accidents Recent-accident targeting with fast screening. Learn more](https://www.scalewithads.us/car-accident-leads) [Workers comp Injured workers screened on employment and injury date. Learn more](https://www.scalewithads.us/workers-comp-leads) [Mass tort Claimants screened against your exact case criteria. Learn more](https://www.scalewithads.us/mass-tort-leads) [Hidden audience research The targeting method behind our legal campaigns, step by step. Learn more](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
+Built-in qualification
+## Every inquiry screened before intake
+Each lead answers qualifying questions before it reaches your intake team: accident date, injuries, treatment, fault and whether they already have an attorney. Phone numbers can be verified with a one-time code, so your team spends time on real cases.
+Example qualifying form
+- 1 What happened, and when?
+- 2 Were you injured or financially harmed?
+- 3 Which state did it happen in?
+- 4 Have you already hired a lawyer?
+- 5 What's the best time to call you?
+Questions are set with your firm before launch.
+Interactive calculator
+## What does a signed case really cost?
+Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, so you can see exactly what each signed case costs. For [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) , enter your own numbers below.
+Your numbers
+Price you pay per lead $100 Leads per month 50 Share of leads that sign 7% Sign rate if leads were exclusive and called instantly 12% Starting values are examples only. Move the sliders to match your firm's real numbers.
+What it costs you
+Monthly lead spend
+$5,000
+Signed cases per month
+3.5
+Cost per signed case today
+$1,429
+Cost per signed case at 12% sign rate
+$833
+Sign rate drives the cost of a case more than lead price. Exclusive leads that your intake team calls within minutes are the biggest lever.
+Get a plan for your firm
+Pricing model
+## How you pay
+- No per-lead price: you pay Meta directly for ad spend in your firm's own ad account.
+- Plus our management fee, scoped on the strategy call based on your case types, states and budget.
+- Leads are never shared or resold, and your firm owns the ads, pages and lead data.
+- We report cost per lead and cost per signed case, so you can compare us with any other source.
+Cost per lead from our published campaigns
+Cost per lead from published legal campaigns Campaign Cost per lead Ad spend Dates
+76 MVA leads in 5 days $17.13 $1,301.63 Jul 27 to Jul 31, 2026
+530 leads in 7 days for a Texas personal injury firm $26.93 $14,270 Jun 1 to Jun 7, 2026
+203 MVA leads in 21 days across 5 campaigns $18.69 $3,793.86 Jul 1 to Jul 21, 2026
+Past results from published client dashboards. Costs depend on state, case type, offer and intake speed; they are not a quote or a guarantee.
+## How it works
+01 Step 01
+### Strategy call
+Strategy call on case types, areas and intake capacity.
+02 Step 02
+### Ads & landing pages
+Ads and landing pages built for each case type.
+03 Step 03
+### Screening forms
+Screening forms built for each case type.
+04 Step 04
+### Real-time delivery
+Leads delivered in real time with instant text follow-up.
+05 Step 05
+### Optimize on signed cases
+Weekly optimization based on signed cases.
+Your firm reviews and approves every ad and landing page before launch, so they can be checked against your state bar's attorney advertising rules.
+VERIFIED CLIENT PROOF
+## CLIENT TESTIMONIALS
+Real founders, coaches & agencies sharing their client acquisition scaling results.
+2:04
+✦ Edgar
+### How Edgar Landed High-Ticket Clients Using Our ScaleWithAds Client Acquisition System
+Verified Result Watch Video ↗
+1:12
+✦ Marie Grace Berg
+### Generated 2,000+ High-Ticket Registrations & Sales for Mary Grace Berg Summit
+Verified Result Watch Video ↗
+0:45
+✦ Edgar & Jeremi
+### How Edgar & Jeremi Are Getting High-Ticket Clients Using Our Million Dollar Funnel™ System
+Verified Result Watch Video ↗
+Rules and case types
+## Can lawyers advertise on Facebook?
+Yes. Lawyers and law firms in the United States can advertise on Facebook and Instagram. What changes from state to state is what the ad has to include and how prospects may be contacted, because each state bar sets its own attorney advertising rules.
+A few examples from the official rules: Illinois and California both require an ad to name at least one lawyer or law firm responsible for it. Pennsylvania requires the city or town of the office where the lawyers principally practice. Florida requires many internet ads to be filed with The Florida Bar before they run, and a targeted social ad must begin with the word "advertisement". We cover these in detail for [Florida](https://www.scalewithads.us/law-firm-marketing/florida) , [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il) , [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca) and [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa) .
+Facebook ads for personal injury lawyers work best when each case type has its own campaign. A car crash ad, a workplace injury ad and a mass tort ad speak to different people and need different screening questions. If you want to see how we find audiences for accident cases, watch the [personal injury Facebook ads mastermind](https://www.scalewithads.us/private-mastermind/personal-injury-facebook-ads) .
+Attorney Facebook ads are only half of the system. The other half is what happens after the click: screening, an instant reply and a fast call. That is covered on our [legal intake](https://www.scalewithads.us/legal-intake) page, and search campaigns are covered under [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) .
+- Name the responsible lawyer or firm in every ad
+- Never promise or predict a case outcome
+- Use disclaimers with past results and testimonials
+- Check your state's filing and labeling rules before launch
+- Run one campaign per case type
+- Screen every lead before intake calls
+Facebook Ads for Lawyers FAQ
+## Questions about Facebook ads for lawyers.
+Yes. Facebook and Instagram reach people shortly after an accident or injury, often before they search for a lawyer. With strong screening and fast intake, they can produce signed cases at a predictable cost.
+Yes. Lawyers in the US can advertise on Facebook, but ads must follow their state bar's advertising rules, which can cover claims, testimonials and disclaimers. Campaigns should be reviewed with those rules in mind.
+Choose a case type, build an ad and a landing page for it, add screening questions, connect leads to your intake team in real time and track which leads become signed cases.
+Costs vary by case type, market and competition. Personal injury and MVA campaigns usually have higher lead costs than general practice, but they also bring much higher case values.
+Personal injury, motor vehicle accident, workers comp, mass tort, family law and immigration firms often see strong results because their clients make decisions quickly after an event.
+Yes. Campaigns run in your own ad account, so leads come only to you and are not resold.
+## Get a Facebook ads plan for your firm
+- Practice areas and states with the best opportunity
+- What a realistic cost per lead looks like for your firm
+- No obligation, no long-term lock-in
+Keep exploring
+## Related guides & services
+[Service Exclusive MVA leads Car, motorcycle and truck accident leads only your firm gets. View the service](https://www.scalewithads.us/exclusive-mva-leads) [Service Personal injury lead generation The full done-for-you lead system for PI firms. View the service](https://www.scalewithads.us/personal-injury-lead-generation) [Guide How to find hidden Facebook interests The targeting workflow behind our legal campaigns. Read the guide](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
++ +
+✦ READY TO BUILD A PREDICTABLE CLIENT ACQUISITION SYSTEM?
+[LET'S WORK TOGETHER!](https://www.scalewithads.us/contact)
++ +
+
+---
+Book a free strategy call: https://www.scalewithads.us/contact

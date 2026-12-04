@@ -1,5 +1,9 @@
+# Content signals: search=yes (search results), ai-input=yes (AI answers that cite pages), ai-train=yes (model training).
+# MCP server card: https://www.scalewithads.us/.well-known/mcp/server-card.json
+
 User-Agent: *
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 User-Agent: GPTBot
 User-Agent: OAI-SearchBot
@@ -13,5 +17,6 @@ User-Agent: Google-Extended
 User-Agent: Applebot-Extended
 User-Agent: Bingbot
 Allow: /
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 
 Sitemap: https://www.scalewithads.us/sitemap.xml

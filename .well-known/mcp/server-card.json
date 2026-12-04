@@ -1,0 +1,65 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+  "version": "1.0",
+  "protocolVersion": "2025-06-18",
+  "name": "scalewithads",
+  "serverInfo": {
+    "name": "scalewithads",
+    "title": "Scale With Ads",
+    "version": "1.0.0"
+  },
+  "description": "Read-only access to scalewithads.us, a Meta ads agency for law firms: business facts, page list, site search and every page as Markdown.",
+  "websiteUrl": "https://www.scalewithads.us",
+  "documentationUrl": "https://www.scalewithads.us/llms.txt",
+  "iconUrl": "https://www.scalewithads.us/icon.png",
+  "endpoint": "https://www.scalewithads.us/mcp",
+  "transport": {
+    "type": "streamable-http",
+    "endpoint": "https://www.scalewithads.us/mcp"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://www.scalewithads.us/mcp"
+    }
+  ],
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    }
+  },
+  "authentication": {
+    "required": false,
+    "schemes": []
+  },
+  "tools": [
+    {
+      "name": "get_business_info",
+      "description": "Facts about Scale With Ads: who it serves, services, pricing model, setup time, published results and how to book a call.",
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "list_pages",
+      "description": "List every public page with its URL, title and description.",
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "read_page",
+      "description": "Read one page as clean Markdown.",
+      "annotations": {
+        "readOnlyHint": true
+      }
+    },
+    {
+      "name": "search_site",
+      "description": "Search page titles and descriptions.",
+      "annotations": {
+        "readOnlyHint": true
+      }
+    }
+  ]
+}
