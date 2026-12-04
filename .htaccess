@@ -72,12 +72,12 @@ AddCharset utf-8 .md .txt
   <FilesMatch "\.(html|md)$">
     Header set Cache-Control "no-cache, must-revalidate"
     Header merge Vary "Accept"
-    Header add Link "</llms.txt>; rel=\"describedby\"; type=\"text/plain\""
-    Header add Link "</.well-known/mcp/server-card.json>; rel=\"mcp-server-card\"; type=\"application/json\""
+    Header add Link '</llms.txt>; rel="describedby"; type="text/plain"'
+    Header add Link '</.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"'
   </FilesMatch>
   # Home page: point agents at its Markdown copy
   <Files "index.html">
-    Header add Link "</index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header add Link '</index.md>; rel="alternate"; type="text/markdown"'
   </Files>
   # Markdown copies are for agents; the HTML page is the one to index
   <FilesMatch "\.md$">
