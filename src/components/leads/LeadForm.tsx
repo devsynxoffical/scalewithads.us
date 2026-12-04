@@ -5,6 +5,10 @@ import Link from "next/link";
 import { ArrowRight, CalendarCheck, CheckCircle2, Loader2, Lock, MessageCircle } from "lucide-react";
 
 const BUDGETS = ["Under $3,000 / month", "$3,000 to $10,000 / month", "$10,000 to $30,000 / month", "$30,000+ / month", "Not sure yet"];
+/** Declarative WebMCP attributes (not yet in React's types, so they are passed as plain attributes). */
+const webmcp = (toolname: string, tooldescription: string) => ({ toolname, tooldescription }) as Record<string, string>;
+const param = (toolparamdescription: string) => ({ toolparamdescription }) as Record<string, string>;
+
 const WHATSAPP = "https://wa.me/918287782334?text=" + encodeURIComponent("Hi, I'd like to talk about getting leads from Meta Ads.");
 
 type Props = {
@@ -77,6 +81,8 @@ export function LeadForm({
 
   return (
     <form
+      // WebMCP: lets an in-browser AI agent fill this form for the visitor (the visitor still submits).
+      {...webmcp("request_strategy_call", "Request a free strategy call with Scale With Ads. Fill in the visitor's name, email and phone; company, monthly ad budget and a short message are optional.")}
       onSubmit={onSubmit}
       className={`rounded-3xl border-2 border-stone-950 bg-white p-6 sm:p-8 text-left shadow-[0_25px_60px_rgba(147,51,234,0.22)] ${className}`}
       aria-label={title}
@@ -87,23 +93,23 @@ export function LeadForm({
       <div className="mt-6 grid gap-3 sm:grid-cols-2">
         <label className="block">
           <span className="sr-only">Full name</span>
-          <input name="name" required autoComplete="name" placeholder="Full name *" className={input} />
+          <input name="name" {...param("Full name of the person asking for the call")} required autoComplete="name" placeholder="Full name *" className={input} />
         </label>
         <label className="block">
           <span className="sr-only">{companyLabel}</span>
-          <input name="company" autoComplete="organization" placeholder={companyLabel} className={input} />
+          <input name="company" {...param("Law firm or company name (optional)")} autoComplete="organization" placeholder={companyLabel} className={input} />
         </label>
         <label className="block">
           <span className="sr-only">Email</span>
-          <input name="email" type="email" required autoComplete="email" placeholder="Email *" className={input} />
+          <input name="email" {...param("Email address for the reply")} type="email" required autoComplete="email" placeholder="Email *" className={input} />
         </label>
         <label className="block">
           <span className="sr-only">Phone</span>
-          <input name="phone" type="tel" required autoComplete="tel" placeholder="Phone *" className={input} />
+          <input name="phone" {...param("Phone number for the call")} type="tel" required autoComplete="tel" placeholder="Phone *" className={input} />
         </label>
         <label className="block sm:col-span-2">
           <span className="sr-only">Monthly ad budget</span>
-          <select name="budget" defaultValue="" className={`${input} appearance-none`}>
+          <select name="budget" {...param("Monthly ad budget, one of the listed options (optional)")} defaultValue="" className={`${input} appearance-none`}>
             <option value="" disabled>Monthly ad budget</option>
             {BUDGETS.map((b) => (
               <option key={b} value={b}>{b}</option>
@@ -112,7 +118,7 @@ export function LeadForm({
         </label>
         <label className="block sm:col-span-2">
           <span className="sr-only">Anything we should know?</span>
-          <textarea name="message" rows={3} placeholder="Your market, case types or services (optional)" className={`${input} resize-none`} />
+          <textarea name="message" {...param("Market, case types or services of interest (optional)")} rows={3} placeholder="Your market, case types or services (optional)" className={`${input} resize-none`} />
         </label>
         {/* Honeypot: hidden from people, often filled by bots. */}
         <input name="website" tabIndex={-1} autoComplete="off" aria-hidden className="hidden" />

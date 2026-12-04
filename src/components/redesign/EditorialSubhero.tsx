@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import { useMounted } from "@/lib/useMounted";
 import { motion } from "framer-motion";
 import { Star, ShieldCheck, Sparkles, Trophy, ArrowUpRight } from "lucide-react";
 
@@ -15,7 +16,9 @@ export function EditorialSubhero() {
     };
   }).filter((item) => !excludedLogos.has(item.id));
 
-  const repeatedLogos = [...logos, ...logos];
+  // The second copy only exists for the endless scroll, so it is added in the browser.
+  const mounted = useMounted();
+  const repeatedLogos = mounted ? [...logos, ...logos] : logos;
 
   // Lunvoro-Style Colorful Circle Borders
   const ringStyles = [
@@ -173,7 +176,7 @@ export function EditorialSubhero() {
     },
   ];
 
-  const repeatedClients = [...clients, ...clients];
+  const repeatedClients = mounted ? [...clients, ...clients] : clients;
 
   return (
     <section className="py-20 sm:py-24 px-4 sm:px-8 bg-[#FDFBF7] text-stone-900 border-t border-b border-stone-200 overflow-hidden select-none">

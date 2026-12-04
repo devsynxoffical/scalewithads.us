@@ -3,7 +3,7 @@
 // Then the contents of ./out are pushed to the `hostinger` branch, which Hostinger
 // deploys into public_html (hPanel → Advanced → GIT).
 import { execSync } from "node:child_process";
-import { cpSync, existsSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, renameSync, rmSync, writeFileSync } from "node:fs";
 
 const API = "src/app/api";
 const PARKED = ".hostinger-api-parked";
@@ -48,6 +48,16 @@ ${redirects}
 # Lead form endpoint
 RewriteRule ^api/lead/?$ api/lead.php [L]
 
+# Public read-only MCP server for AI agents
+RewriteRule ^mcp/?$ api/mcp.php [L]
+
+# Markdown for AI agents: same URL, Accept: text/markdown
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteRule ^$ index.md [L]
+RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
+RewriteCond %{REQUEST_FILENAME}.md -f
+RewriteRule ^(.+?)/?$ $1.md [L]
+
 # Remove trailing slashes: /services/ -> /services
 RewriteCond %{REQUEST_URI} !^/$
 RewriteRule ^(.+)/$ /$1 [R=301,L]
@@ -57,9 +67,26 @@ RewriteCond %{REQUEST_FILENAME}.html -f
 RewriteRule ^(.+)$ $1.html [L]
 </IfModule>
 
+AddType text/markdown .md
+AddCharset utf-8 .md .txt
+
 <IfModule mod_headers.c>
-  <FilesMatch "\\.html$">
+  <FilesMatch "\\.(html|md)$">
     Header set Cache-Control "no-cache, must-revalidate"
+    Header merge Vary "Accept"
+    Header add Link "</llms.txt>; rel=\\"describedby\\"; type=\\"text/plain\\""
+    Header add Link "</.well-known/mcp/server-card.json>; rel=\\"mcp-server-card\\"; type=\\"application/json\\""
+  </FilesMatch>
+  # Home page: point agents at its Markdown copy
+  <Files "index.html">
+    Header add Link "</index.md>; rel=\\"alternate\\"; type=\\"text/markdown\\""
+  </Files>
+  # Markdown copies are for agents; the HTML page is the one to index
+  <FilesMatch "\\.md$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
+  <FilesMatch "^(server-card\\.json|pages\\.json|facts\\.json)$">
+    Header set Access-Control-Allow-Origin "*"
   </FilesMatch>
 </IfModule>
 <IfModule mod_expires.c>
@@ -74,28 +101,81 @@ RewriteRule ^(.+)$ $1.html [L]
 `,
 );
 
-// llms-full.txt: clean text of every sitemap page, for AI crawlers that read whole-site text.
+// Agent files, all generated from the built pages:
+//   <page>.md           Markdown copy of every sitemap page (served for Accept: text/markdown)
+//   llms-full.txt       all pages in one file
+//   agent/pages.json    page index used by the MCP server and the WebMCP tools
+//   agent/facts.json    business facts (src/lib/agent-facts.json)
+//   .well-known/mcp/server-card.json
 {
   const decode = (t) => t.replace(/&amp;/g, "&").replace(/&#x27;|&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&nbsp;/g, " ");
+  const toMarkdown = (main) => {
+    main = main
+      .replace(/<(script|style|svg|nav|footer|form|iframe|noscript|button)[\s\S]*?<\/\1>/g, " ")
+      .replace(/<a [^>]*href="(\/[^"]*|https?:[^"]*)"[^>]*>([\s\S]*?)<\/a>/g, (m, href, inner) => {
+        const label = inner.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+        if (!label) return " ";
+        return ` [${label}](${href.startsWith("/") ? `https://${SITE}${href}` : href}) `;
+      })
+      .replace(/<h1[^>]*>/g, "\n\n# ").replace(/<h2[^>]*>/g, "\n\n## ").replace(/<h3[^>]*>/g, "\n\n### ")
+      .replace(/<li[^>]*>/g, "\n- ").replace(/<\/(p|div|section|tr|dd|dt|ul|ol|h[1-6]|summary|details)>/g, "\n")
+      .replace(/<[^>]+>/g, " ");
+    return decode(main).split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter((l, i, a) => l && l !== a[i - 1]).join("\n");
+  };
   const locs = [...readFileSync("out/sitemap.xml", "utf8").matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]);
-  const parts = [`# Scale With Ads: full site text\n\nSource: https://${SITE}. One section per page, in sitemap order. Generated at build time from the published pages.\n`];
+  const full = [`# Scale With Ads: full site text\n\nSource: https://${SITE}. One section per page, in sitemap order. Generated at build time from the published pages.\n`];
+  const index = [];
   for (const loc of locs) {
     const path = loc.replace(`https://${SITE}`, "") || "/";
     const file = path === "/" ? "out/index.html" : `out${path}.html`;
     if (!existsSync(file)) continue;
     const html = readFileSync(file, "utf8");
     const title = decode((html.match(/<title>([^<]*)<\/title>/) || [])[1] || path);
-    let main = (html.match(/<main[\s\S]*?<\/main>/) || [""])[0];
-    main = main
-      .replace(/<(script|style|svg|nav|footer|form|iframe|noscript)[\s\S]*?<\/\1>/g, " ")
-      .replace(/<h1[^>]*>/g, "\n\n# ").replace(/<h2[^>]*>/g, "\n\n## ").replace(/<h3[^>]*>/g, "\n\n### ")
-      .replace(/<li[^>]*>/g, "\n- ").replace(/<\/(p|div|section|tr|dd|dt|ul|ol|h[1-6])>/g, "\n")
-      .replace(/<[^>]+>/g, " ");
-    const text = decode(main).split("\n").map((l) => l.replace(/\s+/g, " ").trim()).filter((l, i, a) => l && l !== a[i - 1]).join("\n");
-    parts.push(`\n---\n\nURL: ${loc}\nTitle: ${title}\n\n${text}\n`);
+    const description = decode((html.match(/<meta name="description" content="([^"]*)"/) || [])[1] || "");
+    const text = toMarkdown((html.match(/<main[\s\S]*?<\/main>/) || [""])[0]);
+    const mdPath = path === "/" ? "/index.md" : `${path}.md`;
+    writeFileSync(`out${mdPath}`, `---\ntitle: ${JSON.stringify(title)}\ndescription: ${JSON.stringify(description)}\nurl: ${loc}\n---\n\n${text}\n\n---\nBook a free strategy call: https://${SITE}/contact\n`);
+    full.push(`\n---\n\nURL: ${loc}\nTitle: ${title}\n\n${text}\n`);
+    index.push({ path, url: loc, title, description, markdown: mdPath });
   }
-  writeFileSync("out/llms-full.txt", parts.join(""));
-  console.log(`llms-full.txt: ${parts.length - 1} pages`);
+  writeFileSync("out/llms-full.txt", full.join(""));
+  mkdirSync("out/agent", { recursive: true });
+  writeFileSync("out/agent/pages.json", JSON.stringify(index));
+  cpSync("src/lib/agent-facts.json", "out/agent/facts.json");
+  console.log(`llms-full.txt and Markdown copies: ${index.length} pages`);
+
+  mkdirSync("out/.well-known/mcp", { recursive: true });
+  const ro = { readOnlyHint: true };
+  const card = {
+    $schema: "https://static.modelcontextprotocol.io/schemas/mcp-server-card/v1.json",
+    version: "1.0",
+    protocolVersion: "2025-06-18",
+    name: "scalewithads",
+    serverInfo: { name: "scalewithads", title: "Scale With Ads", version: "1.0.0" },
+    description: "Read-only access to scalewithads.us, a Meta ads agency for law firms: business facts, page list, site search and every page as Markdown.",
+    websiteUrl: `https://${SITE}`,
+    documentationUrl: `https://${SITE}/llms.txt`,
+    iconUrl: `https://${SITE}/icon.png`,
+    endpoint: `https://${SITE}/mcp`,
+    transport: { type: "streamable-http", endpoint: `https://${SITE}/mcp` },
+    remotes: [{ type: "streamable-http", url: `https://${SITE}/mcp` }],
+    capabilities: { tools: { listChanged: false } },
+    authentication: { required: false, schemes: [] },
+    tools: [
+      { name: "get_business_info", description: "Facts about Scale With Ads: who it serves, services, pricing model, setup time, published results and how to book a call.", annotations: ro },
+      { name: "list_pages", description: "List every public page with its URL, title and description.", annotations: ro },
+      { name: "read_page", description: "Read one page as clean Markdown.", annotations: ro },
+      { name: "search_site", description: "Search page titles and descriptions.", annotations: ro },
+    ],
+  };
+  writeFileSync("out/.well-known/mcp/server-card.json", JSON.stringify(card, null, 2));
+
+  // robots.txt: Content-Signal (contentsignals.org) in every group.
+  // Matches the existing policy: search engines and AI crawlers, including training crawlers, are all allowed.
+  const SIGNAL = "Content-Signal: search=yes, ai-input=yes, ai-train=yes";
+  let robots = readFileSync("out/robots.txt", "utf8").replace(/^(Allow: \/)$/gm, `$1\n${SIGNAL}`);
+  robots = `# Content signals: search=yes (search results), ai-input=yes (AI answers that cite pages), ai-train=yes (model training).\n# MCP server card: https://${SITE}/.well-known/mcp/server-card.json\n\n${robots}`;
+  writeFileSync("out/robots.txt", robots);
 }
 
 // Server-only files that must never be overwritten by a deploy.

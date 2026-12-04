@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import Link from "next/link";
 import { caseStudyByFile } from "@/lib/caseStudies";
+import { useMounted } from "@/lib/useMounted";
 import {
   ArrowRight,
   TrendingUp,
@@ -23,6 +24,8 @@ type ResultsSectionProps = {
 
 export function ResultsSection({ eyebrow, title, subtitle, hideFeaturedProof = false }: ResultsSectionProps = {}) {
   const [selectedImg, setSelectedImg] = useState<string | null>(null);
+  // Dashboard marquee rows are decorative and load in the browser only.
+  const mounted = useMounted();
 
   // All 59 proof images from /public/workproof/
   const proofFiles = [
@@ -203,9 +206,9 @@ export function ResultsSection({ eyebrow, title, subtitle, hideFeaturedProof = f
             <motion.div
               animate={{ x: ["0%", "-50%"] }}
               transition={{ ease: "linear", duration: 45, repeat: Infinity }}
-              className="flex items-center gap-4 w-max"
+              className="flex items-center gap-4 w-max min-h-[170px] sm:min-h-[200px]"
             >
-              {[...row1, ...row1].map((file, idx) => (
+              {(mounted ? [...row1, ...row1] : []).map((file, idx) => (
                 <div
                   key={idx}
                   onClick={() => setSelectedImg(file)}
@@ -231,9 +234,9 @@ export function ResultsSection({ eyebrow, title, subtitle, hideFeaturedProof = f
             <motion.div
               animate={{ x: ["-50%", "0%"] }}
               transition={{ ease: "linear", duration: 50, repeat: Infinity }}
-              className="flex items-center gap-4 w-max"
+              className="flex items-center gap-4 w-max min-h-[170px] sm:min-h-[200px]"
             >
-              {[...row2, ...row2].map((file, idx) => (
+              {(mounted ? [...row2, ...row2] : []).map((file, idx) => (
                 <div
                   key={idx}
                   onClick={() => setSelectedImg(file)}
@@ -259,9 +262,9 @@ export function ResultsSection({ eyebrow, title, subtitle, hideFeaturedProof = f
             <motion.div
               animate={{ x: ["0%", "-50%"] }}
               transition={{ ease: "linear", duration: 40, repeat: Infinity }}
-              className="flex items-center gap-4 w-max"
+              className="flex items-center gap-4 w-max min-h-[170px] sm:min-h-[200px]"
             >
-              {[...row3, ...row3].map((file, idx) => (
+              {(mounted ? [...row3, ...row3] : []).map((file, idx) => (
                 <div
                   key={idx}
                   onClick={() => setSelectedImg(file)}
