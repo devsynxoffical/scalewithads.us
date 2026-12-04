@@ -18,7 +18,8 @@ export function pageMeta({ title, description, path }: { title: string; descript
   return {
     title,
     description,
-    alternates: { canonical: path },
+    // The same page as Markdown, for AI agents (generated at build time; see scripts/build-hostinger.mjs).
+    alternates: { canonical: path, types: { "text/markdown": path === "/" ? "/index.md" : `${path}.md` } },
     openGraph: {
       title,
       description,
@@ -77,11 +78,16 @@ export const SITE_JSONLD = {
         "Workers compensation lead generation",
       ],
       sameAs: ["https://www.facebook.com/groups/milliondollarmedia"],
+      // Published on every page as the WhatsApp contact number.
+      telephone: "+91-82877-82334",
+      areaServed: { "@type": "Country", name: "United States" },
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales",
+        telephone: "+91-82877-82334",
         url: `${SITE_URL}/contact`,
         availableLanguage: ["English"],
+        areaServed: "US",
       },
     },
     {

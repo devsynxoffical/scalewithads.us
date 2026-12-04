@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SmoothScroll } from "../components/providers/SmoothScroll";
 import { ScrollToTop } from "../components/ScrollToTop";
 import { WhatsAppButton } from "../components/redesign/WhatsAppButton";
+import { WebMcpTools } from "@/components/seo/WebMcpTools";
 import { OG_IMAGE, SITE_JSONLD, SITE_URL } from "@/lib/seo";
 import { JsonLd } from "../components/seo/JsonLd";
 import { Analytics } from "../components/analytics/Analytics";
@@ -62,6 +63,7 @@ export default function RootLayout({
           {children}
         </SmoothScroll>
         <WhatsAppButton />
+        <WebMcpTools />
         <Analytics />
       </body>
     </html>

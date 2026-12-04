@@ -220,3 +220,15 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | Footer Services column | 26 links in one long list | 8 links: main services, calculator and All Services |
 | Header Services menu | 4 links | Grouped menu with 3 columns (Marketing, Case Leads, Guides and Tools), 23 links; on mobile it opens with a toggle |
 | Crawlability | Header dropdowns only existed in the page after a hover | Dropdown links are in the page HTML (hidden until opened), so every page keeps its site-wide internal link |
+
+## 2026-12-04: Agent readiness (technical, no page copy changed)
+
+| Change | Where | How to validate |
+|---|---|---|
+| Markdown copy of every page (`/path.md`, `/index.md`), served on the same URL for `Accept: text/markdown`; `<link rel="alternate" type="text/markdown">` in each head; .md files are noindex | All pages | `curl -H "Accept: text/markdown" https://www.scalewithads.us/` |
+| Link headers on HTML: llms.txt (describedby), MCP server card, Markdown alternate on the homepage | All pages | `curl -I https://www.scalewithads.us/` |
+| Read-only MCP server at /mcp (4 tools: get_business_info, list_pages, read_page, search_site) and server card at /.well-known/mcp/server-card.json | Site | POST initialize to /mcp |
+| WebMCP: the same 4 tools registered with navigator.modelContext; lead form marked with toolname request_strategy_call (no auto-submit) | All pages, lead forms | Browser with WebMCP |
+| Content-Signal line in robots.txt (search=yes, ai-input=yes, ai-train=yes) | robots.txt | Fetch robots.txt |
+| Organization schema: telephone (published WhatsApp number) and areaServed US. No address added: none is published | Sitewide JSON-LD | Rich Results Test |
+| Homepage HTML trimmed from 573 KB to 395 KB: the second copy of each logo and result marquee now loads in the browser only | / | Page size |
