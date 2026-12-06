@@ -14,10 +14,11 @@ export const site = {
   description:
     "Scale With Ads™ installs a done-for-you client acquisition system for businesses already generating $10K+/month: offer positioning, Meta Ads, short-form creatives, landing pages, CRM, AI follow-up and qualification. Double your revenue in 90 days, backed in writing.",
   socials: [
-    { label: "Facebook", href: "https://facebook.com" },
-    { label: "Instagram", href: "https://instagram.com" },
-    { label: "YouTube", href: "https://youtube.com" },
-    { label: "TikTok", href: "https://tiktok.com" },
+    { label: "Facebook", href: "https://www.facebook.com/profile.php?id=61583993610114" },
+    { label: "LinkedIn", href: "https://www.linkedin.com/company/scale-with-ads/" },
+    { label: "Instagram", href: "https://www.instagram.com/scalewithads/" },
+    { label: "YouTube", href: "https://www.youtube.com/@scalewithadsus" },
+    { label: "Facebook Community", href: "https://www.facebook.com/groups/scalewithmetaads" },
   ],
 } as const;
 
