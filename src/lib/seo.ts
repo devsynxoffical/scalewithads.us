@@ -77,7 +77,14 @@ export const SITE_JSONLD = {
         "Mass tort lead generation",
         "Workers compensation lead generation",
       ],
-      sameAs: ["https://www.facebook.com/groups/milliondollarmedia"],
+      // Official Scale With Ads profiles (owner supplied, 6 Dec 2026).
+      sameAs: [
+        "https://www.facebook.com/profile.php?id=61583993610114",
+        "https://www.linkedin.com/company/scale-with-ads/",
+        "https://www.instagram.com/scalewithads/",
+        "https://www.youtube.com/@scalewithadsus",
+        "https://www.facebook.com/groups/scalewithmetaads",
+      ],
       // Published on every page as the WhatsApp contact number.
       telephone: "+91-82877-82334",
       areaServed: { "@type": "Country", name: "United States" },

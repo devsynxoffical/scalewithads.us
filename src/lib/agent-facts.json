@@ -3,8 +3,20 @@
   "url": "https://www.scalewithads.us",
   "summary": "Scale With Ads is a Meta ads agency that runs Facebook and Instagram campaigns for law firms, mainly personal injury firms in the United States. Campaigns run in the firm's own ad account, leads are screened before intake and never shared.",
   "who_we_serve": "Personal injury and other law firms in the United States, plus agencies that advertise for attorneys.",
-  "case_types": ["Personal injury", "Motor vehicle accidents (car, truck, motorcycle, rideshare)", "Workers compensation", "Mass tort", "Slip and fall"],
-  "services": ["Facebook and Instagram ads for law firms", "Google Ads for lawyers", "Landing pages and screening forms", "Intake follow-up by text and email", "Tracking to signed cases"],
+  "case_types": [
+    "Personal injury",
+    "Motor vehicle accidents (car, truck, motorcycle, rideshare)",
+    "Workers compensation",
+    "Mass tort",
+    "Slip and fall"
+  ],
+  "services": [
+    "Facebook and Instagram ads for law firms",
+    "Google Ads for lawyers",
+    "Landing pages and screening forms",
+    "Intake follow-up by text and email",
+    "Tracking to signed cases"
+  ],
   "pricing_model": "The firm pays Meta directly for ad spend from its own ad account, plus a management fee scoped on the strategy call. Leads are not sold per lead and never shared. No public price list.",
   "setup_time": "Campaigns typically go live 14 to 21 days after the kickoff call.",
   "compliance": "The firm approves every ad and landing page against its state bar's advertising rules. Ads never promise case outcomes.",
@@ -13,8 +25,17 @@
     "203 MVA leads in 21 days at $18.69 per lead ($3,793.86 spent, Jul 1 to Jul 21, 2026)",
     "530 leads in 7 days at $26.93 per lead for a Texas personal injury firm ($14,270 spent, Jun 1 to Jun 7, 2026)"
   ],
-  "no_published_results_for": ["Workers comp", "Mass tort", "Truck accident only", "Slip and fall", "Google Ads"],
-  "leadership": ["Vaishali Kapoor, Founder", "Gaurav Kapoor, Co-Founder"],
+  "no_published_results_for": [
+    "Workers comp",
+    "Mass tort",
+    "Truck accident only",
+    "Slip and fall",
+    "Google Ads"
+  ],
+  "leadership": [
+    "Vaishali Kapoor, Founder",
+    "Gaurav Kapoor, Co-Founder"
+  ],
   "contact": {
     "book_a_call": "https://www.scalewithads.us/contact",
     "whatsapp": "+91 82877 82334"
@@ -23,5 +44,12 @@
     "llms_txt": "https://www.scalewithads.us/llms.txt",
     "full_text": "https://www.scalewithads.us/llms-full.txt",
     "about": "https://www.scalewithads.us/about"
+  },
+  "social_profiles": {
+    "facebook": "https://www.facebook.com/profile.php?id=61583993610114",
+    "linkedin": "https://www.linkedin.com/company/scale-with-ads/",
+    "instagram": "https://www.instagram.com/scalewithads/",
+    "youtube": "https://www.youtube.com/@scalewithadsus",
+    "facebook_community": "https://www.facebook.com/groups/scalewithmetaads"
   }
 }

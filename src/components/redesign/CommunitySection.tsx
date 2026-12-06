@@ -96,7 +96,7 @@ export function CommunitySection() {
 
           <div className="flex flex-col sm:flex-row items-center gap-4">
             <a
-              href="https://www.facebook.com/groups/milliondollarmedia"
+              href="https://www.facebook.com/groups/scalewithmetaads"
               target="_blank"
               rel="noopener noreferrer"
               className="px-8 py-4 rounded-full bg-purple-600 hover:bg-purple-500 text-white font-black text-sm uppercase tracking-wider transition-all shadow-lg hover:shadow-xl flex items-center gap-3 active:scale-95 group"

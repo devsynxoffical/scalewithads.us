@@ -232,3 +232,12 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | Content-Signal line in robots.txt (search=yes, ai-input=yes, ai-train=yes) | robots.txt | Fetch robots.txt |
 | Organization schema: telephone (published WhatsApp number) and areaServed US. No address added: none is published | Sitewide JSON-LD | Rich Results Test |
 | Homepage HTML trimmed from 573 KB to 395 KB: the second copy of each logo and result marquee now loads in the browser only | / | Page size |
+
+## 2026-12-06: Official social profiles (owner supplied)
+
+| Change | Where | Before | After |
+|---|---|---|---|
+| Organization sameAs | Sitewide JSON-LD | One Facebook group link | Facebook page, LinkedIn, Instagram, YouTube and the Scale With Ads Facebook community |
+| Footer Community column | Every page | FB Group (old group) and WhatsApp | FB Group (Scale With Ads community), Facebook, LinkedIn, Instagram, YouTube and WhatsApp |
+| Community join button | Homepage community section | Old Facebook group | Scale With Ads Facebook community |
+| llms.txt and agent facts | AI files | No profiles | "Official profiles" list |

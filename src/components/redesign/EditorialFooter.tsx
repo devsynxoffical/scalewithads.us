@@ -129,12 +129,48 @@ export function EditorialFooter() {
                   COMMUNITY
                 </p>
                 <a
-                  href="https://www.facebook.com/groups/milliondollarmedia"
+                  href="https://www.facebook.com/groups/scalewithmetaads"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
                 >
                   <span>FB Group</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
+                </a>
+                <a
+                  href="https://www.facebook.com/profile.php?id=61583993610114"
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
+                >
+                  <span>Facebook</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
+                </a>
+                <a
+                  href="https://www.linkedin.com/company/scale-with-ads/"
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
+                >
+                  <span>LinkedIn</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
+                </a>
+                <a
+                  href="https://www.instagram.com/scalewithads/"
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
+                >
+                  <span>Instagram</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
+                </a>
+                <a
+                  href="https://www.youtube.com/@scalewithadsus"
+                  target="_blank"
+                  rel="noopener noreferrer me"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
+                >
+                  <span>YouTube</span>
                   <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
                 </a>
                 <a
