@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { Sparkles } from "lucide-react";
+import { useMounted } from "@/lib/useMounted";
 
 const RANDOM_PHOTOS = [
   {
@@ -95,6 +96,8 @@ const RANDOM_PHOTOS = [
  */
 export default function UFSquareMarquee({ hideCallout = false }: { hideCallout?: boolean } = {}) {
   const [isSystemActive, setIsSystemActive] = useState(true);
+  // The second, decorative copy of the marquee loads in the browser only.
+  const mounted = useMounted();
 
   return (
     <section className="relative w-full overflow-hidden bg-[#FDFBF7] text-stone-900 border-y border-stone-200 py-16 sm:py-24 select-none">
@@ -111,7 +114,7 @@ export default function UFSquareMarquee({ hideCallout = false }: { hideCallout?:
           className="marquee-track-left flex w-max hover:[animation-play-state:paused]"
           style={{ "--marquee-duration": "48s" } as React.CSSProperties}
         >
-          {[0, 1].map((copy) => (
+          {(mounted ? [0, 1] : [0]).map((copy) => (
             <div
               key={copy}
               className="flex shrink-0 items-center gap-6 py-4 pr-6 sm:gap-8 sm:pr-8 md:gap-10 md:pr-10"
