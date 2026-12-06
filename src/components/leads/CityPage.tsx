@@ -45,6 +45,15 @@ const CHIP = "inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-
 const P = "mt-5 text-[16px] sm:text-lg text-stone-600 leading-relaxed";
 
 /** Law firm marketing page for one state or city: answer, state bar rules, local market facts with sources, case types, proof, pricing and FAQ. */
+/** Every location page, so each city links to the others. */
+const CITY_LINKS: [string, string][] = [
+  ["Florida", "/law-firm-marketing/florida"],
+  ["Miami", "/law-firm-marketing/miami-fl"],
+  ["Chicago", "/law-firm-marketing/chicago-il"],
+  ["Los Angeles", "/law-firm-marketing/los-angeles-ca"],
+  ["Philadelphia", "/law-firm-marketing/philadelphia-pa"],
+];
+
 export function CityPage({ c }: { c: CityPageConfig }) {
   const area = c.placeType === "City"
     ? { "@type": "City", name: c.place, containedInPlace: { "@type": "State", name: c.state } }
@@ -192,6 +201,16 @@ export function CityPage({ c }: { c: CityPageConfig }) {
                 <li key={l.href}>
                   <Link href={l.href} className="flex items-center gap-2 rounded-xl border border-stone-200 bg-[#FAF8F4] px-4 py-3 text-sm font-bold text-stone-800 hover:border-purple-400 hover:text-purple-700">
                     <CheckCircle2 className="w-4 h-4 text-purple-700" /> {l.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <h3 className="mt-8 text-lg font-black text-stone-950 uppercase font-hero">Law firm marketing in other areas</h3>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {CITY_LINKS.filter(([, href]) => href !== c.path).map(([label, href]) => (
+                <li key={href}>
+                  <Link href={href} className="inline-block rounded-full border border-stone-200 bg-white px-4 py-2 text-sm font-bold text-stone-800 hover:border-purple-400 hover:text-purple-700">
+                    {label}
                   </Link>
                 </li>
               ))}

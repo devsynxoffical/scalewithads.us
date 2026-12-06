@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ArrowRight, BarChart2, CheckCircle2, ChevronDown, Filter, GraduationCap, Layers, Play, Sparkles, Target, TrendingUp, Users } from "lucide-react";
-import { faqJsonLd, pageMeta } from "@/lib/seo";
+import { faqJsonLd, pageMeta, webPageJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FloatingNavbar } from "@/components/redesign/FloatingNavbar";
 import { ClientTestimonialsSection } from "@/components/redesign/ClientTestimonialsSection";
@@ -125,6 +125,8 @@ export default function PrivateMastermindPage() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans selection:bg-purple-200 selection:text-purple-950">
       <JsonLd data={faqJsonLd(FAQS)} />
+      <JsonLd data={webPageJsonLd({ type: "CollectionPage", path: "/private-mastermind", name: "Private Mastermind" })} />
+      <JsonLd data={breadcrumbJsonLd([["Private Mastermind", "/private-mastermind"]])} />
       <FloatingNavbar />
 
       {/* Hero Header Section */}

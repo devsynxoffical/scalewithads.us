@@ -8,9 +8,9 @@ import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 const PATH = "/mass-tort-leads";
 
 export const metadata: Metadata = pageMeta({
-  title: "Mass Tort Leads and Mass Tort Marketing",
+  title: "Mass Tort Leads: Screened to Your Case Criteria",
   description:
-    "Mass tort leads screened against your case criteria, with phone verification and fast intake follow-up. Learn what mass tort lead generation involves.",
+    "Mass tort leads built around your criteria: product or exposure, dates and diagnosis screened before intake. We do not publish mass tort results yet.",
   path: PATH,
 });
 
@@ -55,7 +55,7 @@ const config: LegalLeadPageConfig = {
   qualifyTitle: ["Claimants checked against", "your criteria"],
   qualifyIntro: (
     <>
-      Each claimant answers questions about product use, dates, diagnosis and existing representation. Phone numbers are verified, and qualified claimants are sent to intake in real time. It is the same screening approach we use for <Link href="/personal-injury-lead-generation" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation</Link> and <Link href="/workers-comp-leads" className="font-bold text-purple-700 underline underline-offset-4">workers comp leads</Link>.
+      Each claimant answers questions about product use, dates, diagnosis and existing representation. Phone numbers are verified, and qualified claimants are sent to <Link href="/legal-intake" className="font-bold text-purple-700 underline underline-offset-4">intake</Link> in real time. It is the same screening approach we use for <Link href="/personal-injury-lead-generation" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation</Link> and <Link href="/workers-comp-leads" className="font-bold text-purple-700 underline underline-offset-4">workers comp leads</Link>.
     </>
   ),
   questions: [

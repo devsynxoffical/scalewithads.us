@@ -241,3 +241,17 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | Footer Community column | Every page | FB Group (old group) and WhatsApp | FB Group (Scale With Ads community), Facebook, LinkedIn, Instagram, YouTube and WhatsApp |
 | Community join button | Homepage community section | Old Facebook group | Scale With Ads Facebook community |
 | llms.txt and agent facts | AI files | No profiles | "Official profiles" list |
+
+## 2026-12-06: Claude SEO audit fixes (technical, schema, links, titles)
+
+| Change | Where | Before | After |
+|---|---|---|---|
+| One keyword H1 on the homepage | / | Visible H1 "Double Your Revenue Within The Next 90 Days" (no keyword) | H1 "Facebook Ads Agency for Personal Injury Law Firms"; offer headline kept as styled text, looks the same |
+| Duplicate Link header | All HTML pages | Link header could be sent twice after a rewrite | One combined `Header set Link` |
+| WebPage type schema plus breadcrumbs | /contact (ContactPage), /about (AboutPage), /services (WebPage), /work and /private-mastermind (CollectionPage) | No page level node | Node linked to the site and organization ids |
+| Titles and descriptions | /facebook-ads-for-lawyers, /google-ads-for-lawyers, /legal-lead-generation, /mass-tort-leads | Older titles | Keyword first titles, factual descriptions |
+| New sections | /google-ads-for-lawyers | No cost question or LSA comparison | "Is Google Ads worth it for law firms?" and "Google search ads vs Local Services Ads" with table |
+| New sections | /legal-lead-generation | No cost per case or fit section | "Cost per lead vs cost per signed case" table with calculator link; "Who this is not for" |
+| Contextual links to unindexed pages | /facebook-ads-for-lawyers, /google-ads-for-lawyers, /legal-lead-generation, /mass-tort-leads | No in-text link | Links to /tracking-and-attribution, /legal-intake, /best-personal-injury-lead-generation-companies |
+| City cross-links | 5 law firm marketing city pages | Each city isolated | "Law firm marketing in other areas" links |
+| Reading time | Blog | FAQ text not counted | FAQ text counted |

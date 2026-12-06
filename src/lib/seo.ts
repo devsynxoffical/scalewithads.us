@@ -205,3 +205,19 @@ export function breadcrumbJsonLd(items: [string, string][]) {
     })),
   };
 }
+
+/** Page-level node (WebPage, ContactPage, CollectionPage...) tied to the WebSite and Organization graph. */
+export function webPageJsonLd({ type = "WebPage", path, name, about }: { type?: string; path: string; name: string; about?: string }) {
+  const url = `${SITE_URL}${path === "/" ? "" : path}`;
+  return {
+    "@context": "https://schema.org",
+    "@type": type,
+    "@id": `${url}#webpage`,
+    url,
+    name,
+    isPartOf: { "@id": `${SITE_URL}/#website` },
+    publisher: { "@id": `${SITE_URL}/#organization` },
+    ...(about ? { about: { "@id": about } } : {}),
+    inLanguage: "en-US",
+  };
+}

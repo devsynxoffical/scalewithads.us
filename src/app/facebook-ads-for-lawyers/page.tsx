@@ -8,9 +8,9 @@ import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 const PATH = "/facebook-ads-for-lawyers";
 
 export const metadata: Metadata = pageMeta({
-  title: "Facebook Ads for Lawyers and Law Firms",
+  title: "Facebook Ads for Lawyers: Screened Case Leads",
   description:
-    "Facebook ads for lawyers and law firms: case-type campaigns, screened leads and fast intake. See real results like 530 leads in 7 days for a PI firm.",
+    "Done-for-you Facebook ads for lawyers, run in your own ad account. See dated dashboards, real cost per lead and how every inquiry is screened.",
   path: PATH,
 });
 
@@ -92,7 +92,7 @@ const config: LegalLeadPageConfig = {
   showCostTable: true,
   calcIntro: (
     <>
-      Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, so you can see exactly what each signed case costs. For{" "}
+      Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, and our <Link href="/tracking-and-attribution" className="font-bold text-purple-700 underline underline-offset-4">tracking and attribution</Link> setup ties each signed case back to the ad that produced it. For{" "}
       <Link href="/personal-injury-lead-generation" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation</Link>, enter your own numbers below.
     </>
   ),

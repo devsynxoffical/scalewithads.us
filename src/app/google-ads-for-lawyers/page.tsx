@@ -8,9 +8,9 @@ const PATH = "/google-ads-for-lawyers";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Google Ads for Lawyers and PI Firms | Scale With Ads",
+  title: "Google Ads for Lawyers: PPC Built Around Signed Cases",
   description:
-    "Google Ads and PPC for lawyers: search campaigns for personal injury firms, built around intent keywords, screening, fast intake and cost per signed case.",
+    "Google Ads management for law firms in your own account: case-type campaigns, negative keywords, call tracking and reporting on signed cases.",
   path: PATH,
 });
 
@@ -56,6 +56,40 @@ const config: PillarPageConfig = {
           ["How you pay", "Per click", "Per impression or result"],
           ["Main risk", "Expensive clicks on broad or irrelevant searches", "Unqualified leads without screening"],
           ["What makes it work", "Tight keywords, negatives and case-type landing pages", "Audience research, creative and fast follow-up"],
+        ],
+      },
+    },
+    {
+      id: "worth-it",
+      eyebrow: "Is it worth it?",
+      title: ["Is Google Ads worth it", "for law firms?"],
+      paras: [
+        "Google Ads is worth it for a law firm when the value of a signed case is high, intake answers every lead within minutes, and the budget is big enough to collect data for several weeks. It is usually not worth it when calls go to voicemail, when one landing page serves every practice area, or when the account bids on broad terms such as \"lawyer\" with no negative keywords.",
+        <>The only fair test is cost per signed case: what you spent on a campaign, divided by the cases it signed. Work it out with your own numbers in the <Link href="/cost-per-signed-case-calculator" className={A}>cost per signed case calculator</Link>.</>,
+      ],
+      list: [
+        "Worth testing: high case values, fast intake, a budget you can hold for 6 to 8 weeks",
+        "Fix first: missed calls, no call tracking, one generic landing page",
+        "Judge it on signed cases, not on clicks or cost per lead",
+      ],
+    },
+    {
+      id: "lsa",
+      eyebrow: "Search ads vs Local Services Ads",
+      title: ["Google search ads vs", "Local Services Ads for lawyers"],
+      paras: [
+        "Google sells two kinds of ads to law firms. Search ads are the text ads you build around keywords and pay for per click. Local Services Ads appear above them for eligible practice areas, show a Google Screened badge after the firm passes Google's checks, and are charged per lead instead of per click. Many firms run both and compare them on the same number: cost per signed case.",
+        "We build and manage search campaigns. If your firm is eligible for Local Services Ads, they can run alongside search, and we track both in the same report so you can see which one signs cases.",
+      ],
+      table: {
+        caption: "Google search ads compared with Local Services Ads for law firms",
+        head: ["", "Google search ads", "Local Services Ads"],
+        rows: [
+          ["How you pay", "Per click", "Per lead"],
+          ["Where they show", "Search results, under any Local Services Ads", "Top of results, for eligible practice areas"],
+          ["What you control", "Keywords, negatives, ads, landing pages, bids", "Profile, budget, service areas, practice areas"],
+          ["Badge", "None", "Google Screened, after Google's checks"],
+          ["Main lever", "Keyword and landing page quality", "Reviews, responsiveness and profile quality"],
         ],
       },
     },
@@ -131,7 +165,7 @@ const config: PillarPageConfig = {
       title: ["Your account,", "your data"],
       paras: [
         "Your firm owns the Google Ads account, the keyword history, the landing pages and the leads. If we ever stop working together, everything stays with you and the account history keeps its value.",
-        <>For the bigger picture of how search fits with social ads and intake, see <Link href="/law-firm-marketing" className={A}>law firm marketing</Link> and <Link href="/personal-injury-marketing" className={A}>personal injury marketing</Link>.</>,
+        <>For the bigger picture of how search fits with social ads and intake, see <Link href="/law-firm-marketing" className={A}>law firm marketing</Link> and <Link href="/personal-injury-marketing" className={A}>personal injury marketing</Link>. To see how each call and form is tied to a keyword, read <Link href="/tracking-and-attribution" className={A}>tracking and attribution</Link>.</>,
       ],
       cards: [
         { icon: MousePointerClick, title: "Your ad spend", text: "Paid directly to Google from your own account, with no markup on clicks." },
