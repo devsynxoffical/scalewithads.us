@@ -359,7 +359,7 @@ Join the private ScaleWithAds™ Community for Agency Owners, High-Ticket Coache
 Daily Strategy Drops
 Live Campaign Data
 Free to join. Updated daily with real results, strategies and what's working right now across 30+ niches.
-[Join the Community - It's Free](https://www.facebook.com/groups/milliondollarmedia) Facebook Group · Free Access
+[Join the Community - It's Free](https://www.facebook.com/groups/scalewithmetaads) Facebook Group · Free Access
 Answers & Clarification
 ## Frequently Asked questions.
 Our system is built specifically for agency owners, coaches, consultants, high-ticket service providers, and B2B founders already generating $10,000+/month looking to scale predictably.
