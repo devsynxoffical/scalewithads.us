@@ -31,7 +31,8 @@ export function AdGenieHero() {
           className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-purple-100 border border-purple-200 text-purple-900 font-extrabold text-xs tracking-widest uppercase mb-6 shadow-sm"
         >
           <Sparkles className="w-4 h-4 text-purple-700" />
-          <span>SCALEWITHADS™ CLIENT ACQUISITION SYSTEM</span>
+          {/* The page H1 names the service the page targets; the offer headline below keeps its look. */}
+          <h1>Facebook Ads Agency for Personal Injury Law Firms</h1>
         </motion.div>
 
         {/* 1. TOP SUB-TEXT (Above Giant Headline) */}
@@ -48,7 +49,7 @@ export function AdGenieHero() {
 
         {/* 2. CENTER GIANT HEADLINE WITH MOVING ANIMATED GRADIENT */}
         <div className="overflow-hidden py-4 my-2 max-w-6xl">
-          <motion.h1
+          <motion.p
             initial={{ opacity: 0, y: 60, skewX: -8, filter: "blur(10px)" }}
             animate={{
               opacity: 1,
@@ -68,7 +69,7 @@ export function AdGenieHero() {
           >
             Double Your Revenue <br />
             Within The Next 90 Days
-          </motion.h1>
+          </motion.p>
         </div>
 
         {/* 3. BOTTOM SUB-TEXT (Below Giant Headline) */}

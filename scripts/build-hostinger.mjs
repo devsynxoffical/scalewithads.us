@@ -74,8 +74,8 @@ AddCharset utf-8 .md .txt
   <FilesMatch "\\.(html|md)$">
     Header set Cache-Control "no-cache, must-revalidate"
     Header merge Vary "Accept"
-    Header add Link '</llms.txt>; rel="describedby"; type="text/plain"'
-    Header add Link '</.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"'
+    # One combined header with "set", so a rewrite that re-applies this block cannot duplicate it.
+    Header set Link '</llms.txt>; rel="describedby"; type="text/plain", </.well-known/mcp/server-card.json>; rel="mcp-server-card"; type="application/json"'
   </FilesMatch>
   # Home page: point agents at its Markdown copy
   <Files "index.html">

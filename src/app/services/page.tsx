@@ -9,7 +9,7 @@ import { EditorialFooter } from "@/components/redesign/EditorialFooter";
 import { RelatedResources } from "@/components/seo/RelatedResources";
 import { FaqSection } from "@/components/redesign/FaqSection";
 import { JsonLd } from "@/components/seo/JsonLd";
-import { SITE_URL, faqJsonLd } from "@/lib/seo";
+import { SITE_URL, faqJsonLd, webPageJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 import Link from "next/link";
 import { motion } from "framer-motion";
 import { AnswerBlock } from "@/components/leads/LegalBlocks";
@@ -154,6 +154,8 @@ export default function ServicesPage() {
 
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans selection:bg-purple-200 selection:text-purple-950">
+      <JsonLd data={webPageJsonLd({ path: "/services", name: "Meta Ads Agency Services" })} />
+      <JsonLd data={breadcrumbJsonLd([["Services", "/services"]])} />
       <FloatingNavbar />
 
       {/* Services Hero */}

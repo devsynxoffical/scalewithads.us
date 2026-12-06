@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { SITE_URL, faqJsonLd, pageMeta } from "@/lib/seo";
+import { SITE_URL, faqJsonLd, pageMeta, webPageJsonLd, breadcrumbJsonLd } from "@/lib/seo";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FaqSection } from "@/components/redesign/FaqSection";
 import { AnswerBlock } from "@/components/leads/LegalBlocks";
@@ -42,7 +42,8 @@ const ABOUT_FAQS = [
 export default function AboutPage() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans">
-      <JsonLd data={{ "@context": "https://schema.org", "@type": "AboutPage", name: "About Scale With Ads", url: `${SITE_URL}/about`, mainEntity: { "@id": `${SITE_URL}/#organization` } }} />
+      <JsonLd data={{ ...webPageJsonLd({ type: "AboutPage", path: "/about", name: "About Scale With Ads" }), mainEntity: { "@id": `${SITE_URL}/#organization` } }} />
+      <JsonLd data={breadcrumbJsonLd([["About", "/about"]])} />
       <JsonLd data={faqJsonLd(ABOUT_FAQS)} />
       <FloatingNavbar />
       

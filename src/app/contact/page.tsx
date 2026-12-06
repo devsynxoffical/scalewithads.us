@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
-import { pageMeta } from "@/lib/seo";
+import { pageMeta, webPageJsonLd, breadcrumbJsonLd } from "@/lib/seo";
+import { JsonLd } from "@/components/seo/JsonLd";
 import React from "react";
 import { FloatingNavbar } from "@/components/redesign/FloatingNavbar";
 import { ResultsSection } from "@/components/redesign/ResultsSection";
@@ -26,6 +27,8 @@ const highlights = [
 export default function ContactPage() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans">
+      <JsonLd data={webPageJsonLd({ type: "ContactPage", path: "/contact", name: "Book a Free Meta Ads Strategy Call", about: "https://www.scalewithads.us/#organization" })} />
+      <JsonLd data={breadcrumbJsonLd([["Contact", "/contact"]])} />
       <FloatingNavbar />
 
       {/* Book a Call: Hero + Google Calendar booking */}

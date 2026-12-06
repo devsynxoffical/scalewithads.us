@@ -774,7 +774,9 @@ export function getPost(slug: string): Post | undefined {
 export function readingMinutes(post: Post): number {
   const words = post.body
     .map((b) => ("text" in b ? b.text : "items" in b ? b.items.join(" ") : "rows" in b ? b.rows.flat().join(" ") : ""))
+    .concat(post.faqs.map((f) => `${f.q} ${f.a}`))
     .join(" ")
     .split(/\s+/).length;
-  return Math.max(1, Math.round(words / 220));
+  // Body plus the visible FAQ section, at an average reading speed of 200 words a minute.
+  return Math.max(1, Math.round(words / 200));
 }

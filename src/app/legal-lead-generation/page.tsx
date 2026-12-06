@@ -8,9 +8,9 @@ const PATH = "/legal-lead-generation";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Legal Lead Generation for Law Firms | Scale With Ads",
+  title: "Legal Lead Generation: Exclusive, Screened Attorney Leads",
   description:
-    "Legal lead generation for law firms: exclusive attorney leads from your own Meta ads, screened, verified and delivered to intake in real time.",
+    "Legal lead generation from Facebook and Instagram campaigns in your own ad account. Leads are exclusive, screened and tracked to signed cases.",
   path: PATH,
 });
 
@@ -92,7 +92,7 @@ const config: PillarPageConfig = {
       eyebrow: "How it works",
       title: ["From ad to", "your intake team"],
       paras: [
-        <>The process is the same for every case type. For the cost side, read <Link href="/blog/how-much-do-mva-leads-cost" className={A}>how much MVA leads cost</Link>, and for the bigger picture see <Link href="/law-firm-marketing" className={A}>law firm marketing</Link>.</>,
+        <>The process is the same for every case type. For the cost side, read <Link href="/blog/how-much-do-mva-leads-cost" className={A}>how much MVA leads cost</Link>, and for the bigger picture see <Link href="/law-firm-marketing" className={A}>law firm marketing</Link>. What happens after a lead arrives is covered in <Link href="/legal-intake" className={A}>legal intake</Link>.</>,
       ],
       steps: [
         { title: "Case criteria", text: "We agree on the case types, states and qualifying rules with your firm." },
@@ -120,11 +120,44 @@ const config: PillarPageConfig = {
       ],
     },
     {
+      id: "cost-per-case",
+      eyebrow: "Cost per signed case",
+      title: ["Cost per lead vs", "cost per signed case"],
+      paras: [
+        "Cost per lead is what most providers quote, because it is easy to measure. It tells you what a form fill or a call costs. It does not tell you what a client costs, because some leads never answer, some do not qualify and some sign with another firm.",
+        <>Cost per signed case is total spend divided by the cases you sign from it. That is the number to compare across vendors and channels. Put your own numbers into the <Link href="/cost-per-signed-case-calculator" className={A}>cost per signed case calculator</Link>, and if you are weighing a vendor price, read <Link href="/pay-per-lead-for-attorneys" className={A}>pay per lead for attorneys</Link> first.</>,
+      ],
+      table: {
+        caption: "Cost per lead and cost per signed case compared",
+        head: ["", "Cost per lead", "Cost per signed case"],
+        rows: [
+          ["What it measures", "Price of one inquiry", "Price of one new client"],
+          ["What it ignores", "Contact rate, screening and sign rate", "Nothing between ad and retainer"],
+          ["Who controls it", "Mostly the lead source", "The lead source and your intake team together"],
+          ["Best use", "Spotting a campaign that stops working", "Deciding where to spend next month"],
+        ],
+      },
+    },
+    {
+      id: "not-for",
+      eyebrow: "Fit",
+      title: ["Who this is", "not for"],
+      paras: [
+        "Running campaigns in your own ad account works best for firms that can answer new leads quickly and want to own their lead source. It is not the right fit for every firm.",
+      ],
+      list: [
+        "Firms that cannot call new leads back the same day",
+        "Firms that only want to buy a fixed number of leads with no ad spend",
+        "Firms with no way to record which leads sign, even in a spreadsheet",
+        "Case types or states where your firm cannot take the case",
+      ],
+    },
+    {
       id: "checklist",
       eyebrow: "Before you buy",
       title: ["Questions to ask any", "legal lead provider"],
       paras: [
-        <>Use these questions with every provider, including us. Our full comparison is in <Link href="/blog/how-to-choose-a-legal-lead-generation-company" className={A}>how to choose a legal lead generation company</Link>.</>,
+        <>Use these questions with every provider, including us. Our full comparison is in <Link href="/blog/how-to-choose-a-legal-lead-generation-company" className={A}>how to choose a legal lead generation company</Link>, and the main providers are compared side by side in <Link href="/best-personal-injury-lead-generation-companies" className={A}>best personal injury lead generation companies</Link>.</>,
       ],
       list: [
         "Is each lead sent to my firm only, or to several firms?",

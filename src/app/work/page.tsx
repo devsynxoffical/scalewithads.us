@@ -9,7 +9,7 @@ import { ResultsByIndustry } from "@/components/work/ResultsByIndustry";
 import { LeadForm } from "@/components/leads/LeadForm";
 import { AnswerBlock } from "@/components/leads/LegalBlocks";
 import { INDUSTRIES, WORK_RESULTS } from "@/lib/workResults";
-import { breadcrumbJsonLd } from "@/lib/seo";
+import { breadcrumbJsonLd, webPageJsonLd } from "@/lib/seo";
 
 const VERIFY = [
   { icon: Camera, title: "Real dashboards", text: "Every result is a screenshot of the client's Meta Ads Manager or CRM dashboard, not a mock-up." },
@@ -22,6 +22,7 @@ export default function WorkPage() {
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans selection:bg-purple-200 selection:text-purple-950">
       <JsonLd data={breadcrumbJsonLd([["Results", "/work"]])} />
+      <JsonLd data={webPageJsonLd({ type: "CollectionPage", path: "/work", name: "Meta Ads Results and Client Case Studies" })} />
       <FloatingNavbar />
 
       {/* Hero */}
