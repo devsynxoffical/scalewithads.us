@@ -1,6 +1,6 @@
 ---
-title: "Facebook Ads for Lawyers and Law Firms"
-description: "Facebook ads for lawyers and law firms: case-type campaigns, screened leads and fast intake. See real results like 530 leads in 7 days for a PI firm."
+title: "Facebook Ads for Lawyers: Screened Case Leads"
+description: "Done-for-you Facebook ads for lawyers, run in your own ad account. See dated dashboards, real cost per lead and how every inquiry is screened."
 url: https://www.scalewithads.us/facebook-ads-for-lawyers
 ---
 
@@ -62,7 +62,7 @@ Example qualifying form
 Questions are set with your firm before launch.
 Interactive calculator
 ## What does a signed case really cost?
-Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, so you can see exactly what each signed case costs. For [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) , enter your own numbers below.
+Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, and our [tracking and attribution](https://www.scalewithads.us/tracking-and-attribution) setup ties each signed case back to the ad that produced it. For [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) , enter your own numbers below.
 Your numbers
 Price you pay per lead $100 Leads per month 50 Share of leads that sign 7% Sign rate if leads were exclusive and called instantly 12% Starting values are examples only. Move the sliders to match your firm's real numbers.
 What it costs you

@@ -1,6 +1,6 @@
 ---
-title: "Google Ads for Lawyers and PI Firms | Scale With Ads"
-description: "Google Ads and PPC for lawyers: search campaigns for personal injury firms, built around intent keywords, screening, fast intake and cost per signed case."
+title: "Google Ads for Lawyers: PPC Built Around Signed Cases"
+description: "Google Ads management for law firms in your own account: case-type campaigns, negative keywords, call tracking and reporting on signed cases."
 url: https://www.scalewithads.us/google-ads-for-lawyers
 ---
 
@@ -29,6 +29,36 @@ Intent High, the person is already looking Lower at first, built with screening 
 How you pay Per click Per impression or result
 Main risk Expensive clicks on broad or irrelevant searches Unqualified leads without screening
 What makes it work Tight keywords, negatives and case-type landing pages Audience research, creative and fast follow-up
+Is it worth it?
+## Is Google Ads worth it for law firms?
+Google Ads is worth it for a law firm when the value of a signed case is high, intake answers every lead within minutes, and the budget is big enough to collect data for several weeks. It is usually not worth it when calls go to voicemail, when one landing page serves every practice area, or when the account bids on broad terms such as "lawyer" with no negative keywords.
+The only fair test is cost per signed case: what you spent on a campaign, divided by the cases it signed. Work it out with your own numbers in the [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) .
+- Worth testing: high case values, fast intake, a budget you can hold for 6 to 8 weeks
+- Fix first: missed calls, no call tracking, one generic landing page
+- Judge it on signed cases, not on clicks or cost per lead
+Verified results
+## Our published legal results
+These published results come from our Meta ads campaigns for law firms, not from Google Ads. We have not published Google Ads results yet. Click a result to see the dashboard.
+Meta Ads dashboard · Jul 27 to Jul 31, 2026
+76
+MVA leads
+$17.13
+Cost per lead
+$1,301.63
+Ad spend
+659
+Link clicks
+“ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Search ads vs Local Services Ads
+## Google search ads vs Local Services Ads for lawyers
+Google sells two kinds of ads to law firms. Search ads are the text ads you build around keywords and pay for per click. Local Services Ads appear above them for eligible practice areas, show a Google Screened badge after the firm passes Google's checks, and are charged per lead instead of per click. Many firms run both and compare them on the same number: cost per signed case.
+We build and manage search campaigns. If your firm is eligible for Local Services Ads, they can run alongside search, and we track both in the same report so you can see which one signs cases.
+Google search ads compared with Local Services Ads for law firms Google search ads Local Services Ads
+How you pay Per click Per lead
+Where they show Search results, under any Local Services Ads Top of results, for eligible practice areas
+What you control Keywords, negatives, ads, landing pages, bids Profile, budget, service areas, practice areas
+Badge None Google Screened, after Google's checks
+Main lever Keyword and landing page quality Reviews, responsiveness and profile quality
 Campaign structure
 ## How we structure PPC for law firms
 Legal search terms are some of the most competitive in advertising, so structure matters more than budget. We split campaigns by case type and location and spend most of the effort on what not to pay for.
@@ -44,19 +74,6 @@ Ads shown only in the areas your firm serves and can take cases from.
 Each click lands on a page about that case type, with a short screening form.
 ### Call tracking
 Calls and form leads are tracked to the keyword and campaign that produced them.
-Verified results
-## Our published legal results
-These published results come from our Meta ads campaigns for law firms, not from Google Ads. We have not published Google Ads results yet. Click a result to see the dashboard.
-Meta Ads dashboard · Jul 27 to Jul 31, 2026
-76
-MVA leads
-$17.13
-Cost per lead
-$1,301.63
-Ad spend
-659
-Link clicks
-“ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
 Personal injury PPC
 ## Personal injury PPC done carefully
 Personal injury PPC can burn budget fast when it is run on broad keywords and sent to a generic home page. We start narrow: a small set of high-intent searches in the areas you serve, a landing page for each case type, and screening questions on every form. We widen only what produces qualified leads.
@@ -101,7 +118,7 @@ Most wasted spend in legal PPC comes from a few avoidable mistakes. Check your o
 Ownership
 ## Your account, your data
 Your firm owns the Google Ads account, the keyword history, the landing pages and the leads. If we ever stop working together, everything stays with you and the account history keeps its value.
-For the bigger picture of how search fits with social ads and intake, see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) and [personal injury marketing](https://www.scalewithads.us/personal-injury-marketing) .
+For the bigger picture of how search fits with social ads and intake, see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) and [personal injury marketing](https://www.scalewithads.us/personal-injury-marketing) . To see how each call and form is tied to a keyword, read [tracking and attribution](https://www.scalewithads.us/tracking-and-attribution) .
 ### Your ad spend
 Paid directly to Google from your own account, with no markup on clicks.
 ### Your keyword data

@@ -81,6 +81,11 @@ Long Beach, Pasadena, Glendale, Burbank, Santa Monica, Torrance, Inglewood, Pomo
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+### Law firm marketing in other areas
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Los Angeles law firm marketing FAQ
 ## Questions from Los Angeles firms.
 Yes. California lawyers can advertise on Facebook, but ads must follow the California Rules of Professional Conduct, including the ban on false or misleading communications and the requirement to name at least one responsible lawyer or firm.

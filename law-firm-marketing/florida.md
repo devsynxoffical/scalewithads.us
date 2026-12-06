@@ -105,6 +105,11 @@ Miami-Dade County, Broward County, Palm Beach County, Orlando, Tampa, Jacksonvil
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
+### Law firm marketing in other areas
+- [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Florida law firm marketing FAQ
 ## Questions from Florida firms.
 Yes. Florida lawyers can advertise on Facebook, but targeted social ads must begin with the word "advertisement", must not mislead or guarantee results, and internet ads other than law firm websites generally must be filed with The Florida Bar before they run.

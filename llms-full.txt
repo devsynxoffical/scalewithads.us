@@ -8,9 +8,9 @@ URL: https://www.scalewithads.us
 Title: Facebook Ads Agency for Personal Injury Law Firms
 
 [Book Call](https://www.scalewithads.us/contact)
-SCALEWITHADS™ CLIENT ACQUISITION SYSTEM
+# Facebook Ads Agency for Personal Injury Law Firms
 We Will Install Our Proprietary ScaleWithAds™ Client Acquisition System Into Your Business.
-# Double Your Revenue Within The Next 90 Days
+Double Your Revenue Within The Next 90 Days
 Or We'll Continue Working For You At No Management Fee Until We Do.
 Done-For-You Client Acquisition From Meta Ads To The Booked Call.
 Backed By A Written Agreement 100% Asset Ownership Zero Risk Guarantee
@@ -373,24 +373,6 @@ We work across 30+ verticals including digital marketing agencies, B2B services,
 We perform a audit of your current client acquisition bottlenecks, review your offer, and outline a customized 90-day growth roadmap for your business.
 Traditional agencies only run ads and hand off raw leads. We build a complete client acquisition ecosystem including qualification, CRM, AI follow-ups, and a 90-day written guarantee.
 Offer positioning, messaging strategy, Meta ads management, ad creatives, sales funnels, CRM setup, AI follow-up automations, SMS/email sequences, lead qualification, and calendar booking.
-Funnel Build
-Client Offer Architecture LIVE RECORDING
-Strategy Session
-Live Growth Breakdown LIVE RECORDING
-ROAS Verified
-Real-Time Tracking Core LIVE RECORDING
-Scaling Audit
-Backend Conversion Review LIVE RECORDING
-Deep-Dive
-Offer & Angle Mapping LIVE RECORDING
-Client Onboarding
-High-Ticket Pipeline Setup LIVE RECORDING
-Traffic Scale
-Paid Acquisition Proof LIVE RECORDING
-Growth Workshop
-Unit Economics Audit LIVE RECORDING
-Pipeline Review
-Closing Optimization LIVE RECORDING
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session
@@ -1036,24 +1018,6 @@ Want us to run your ads?
 If you would rather have experts handle your Facebook ads, audience research and campaign optimization, our team can help, so you can focus on growing your law firm or agency. See [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
 - Personal injury and MVA campaigns
 - For law firms and agencies
-Funnel Build
-Client Offer Architecture LIVE RECORDING
-Strategy Session
-Live Growth Breakdown LIVE RECORDING
-ROAS Verified
-Real-Time Tracking Core LIVE RECORDING
-Scaling Audit
-Backend Conversion Review LIVE RECORDING
-Deep-Dive
-Offer & Angle Mapping LIVE RECORDING
-Client Onboarding
-High-Ticket Pipeline Setup LIVE RECORDING
-Traffic Scale
-Paid Acquisition Proof LIVE RECORDING
-Growth Workshop
-Unit Economics Audit LIVE RECORDING
-Pipeline Review
-Closing Optimization LIVE RECORDING
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session
@@ -1745,7 +1709,7 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/facebook-ads-for-lawyers
-Title: Facebook Ads for Lawyers and Law Firms
+Title: Facebook Ads for Lawyers: Screened Case Leads
 
 [Book Call](https://www.scalewithads.us/contact)
 For law firms
@@ -1805,7 +1769,7 @@ Example qualifying form
 Questions are set with your firm before launch.
 Interactive calculator
 ## What does a signed case really cost?
-Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, so you can see exactly what each signed case costs. For [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) , enter your own numbers below.
+Cost per lead is only the first number. What matters is cost per signed case, which depends on screening, speed to contact and intake quality. We report both, and our [tracking and attribution](https://www.scalewithads.us/tracking-and-attribution) setup ties each signed case back to the ad that produced it. For [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) , enter your own numbers below.
 Your numbers
 Price you pay per lead $100 Leads per month 50 Share of leads that sign 7% Sign rate if leads were exclusive and called instantly 12% Starting values are examples only. Move the sliders to match your firm's real numbers.
 What it costs you
@@ -2203,7 +2167,7 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/mass-tort-leads
-Title: Mass Tort Leads and Mass Tort Marketing
+Title: Mass Tort Leads: Screened to Your Case Criteria
 
 [Book Call](https://www.scalewithads.us/contact)
 For mass tort law firms
@@ -2252,7 +2216,7 @@ Ads, pages and claimant data stay in your firm's accounts.
 Track spend from ad click to signed retainer, by tort and by ad.
 Built-in qualification
 ## Claimants checked against your criteria
-Each claimant answers questions about product use, dates, diagnosis and existing representation. Phone numbers are verified, and qualified claimants are sent to intake in real time. It is the same screening approach we use for [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) and [workers comp leads](https://www.scalewithads.us/workers-comp-leads) .
+Each claimant answers questions about product use, dates, diagnosis and existing representation. Phone numbers are verified, and qualified claimants are sent to [intake](https://www.scalewithads.us/legal-intake) in real time. It is the same screening approach we use for [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) and [workers comp leads](https://www.scalewithads.us/workers-comp-leads) .
 Example qualifying form
 - 1 Did you use or were you exposed to the product, and when?
 - 2 Were you diagnosed with a qualifying condition?
@@ -2688,6 +2652,11 @@ Miami-Dade County, Broward County, Palm Beach County, Orlando, Tampa, Jacksonvil
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
+### Law firm marketing in other areas
+- [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Florida law firm marketing FAQ
 ## Questions from Florida firms.
 Yes. Florida lawyers can advertise on Facebook, but targeted social ads must begin with the word "advertisement", must not mislead or guarantee results, and internet ads other than law firm websites generally must be filed with The Florida Bar before they run.
@@ -2809,6 +2778,11 @@ Hialeah, Miami Beach, Coral Gables, Doral, Homestead, Kendall, Miami Gardens, No
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+### Law firm marketing in other areas
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Miami law firm marketing FAQ
 ## Questions from Miami firms.
 Yes. Spanish-language ads follow the same Florida Bar rules as English ones, including starting with the word for advertisement, naming the responsible firm and avoiding predictions of results. Your firm files and approves each version.
@@ -2930,6 +2904,11 @@ the Loop, North Side, South Side, West Side, Evanston, Oak Park, Cicero, Napervi
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+### Law firm marketing in other areas
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Chicago law firm marketing FAQ
 ## Questions from Chicago firms.
 Yes. Illinois lawyers can advertise on Facebook, but ads must not be false or misleading and must include the name and office address of at least one responsible lawyer or law firm.
@@ -3027,6 +3006,11 @@ Long Beach, Pasadena, Glendale, Burbank, Santa Monica, Torrance, Inglewood, Pomo
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+### Law firm marketing in other areas
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Los Angeles law firm marketing FAQ
 ## Questions from Los Angeles firms.
 Yes. California lawyers can advertise on Facebook, but ads must follow the California Rules of Professional Conduct, including the ban on false or misleading communications and the requirement to name at least one responsible lawyer or firm.
@@ -3133,6 +3117,11 @@ Center City, North Philadelphia, South Philadelphia, West Philadelphia, Northeas
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+### Law firm marketing in other areas
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 Philadelphia law firm marketing FAQ
 ## Questions from Philadelphia firms.
 Yes. Pennsylvania lawyers can advertise on Facebook, but ads must follow Rules 7.1 to 7.3, including the ban on misleading claims and the requirement to disclose the office location and a responsible lawyer or firm.
@@ -3151,7 +3140,7 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/legal-lead-generation
-Title: Legal Lead Generation for Law Firms | Scale With Ads
+Title: Legal Lead Generation: Exclusive, Screened Attorney Leads
 
 [Book Call](https://www.scalewithads.us/contact)
 Lead generation for law firms
@@ -3206,7 +3195,7 @@ Each case type runs as its own campaign, with its own ads, landing page, questio
 [Personal injury leads Exclusive PI case inquiries for injury firms. Learn more](https://www.scalewithads.us/personal-injury-lead-generation) [MVA leads Motor vehicle accident leads for PI attorneys. Learn more](https://www.scalewithads.us/exclusive-mva-leads) [Car accident leads Auto accident leads screened for fault and injury. Learn more](https://www.scalewithads.us/car-accident-leads) [Workers comp leads Injured workers screened on employment and injury date. Learn more](https://www.scalewithads.us/workers-comp-leads) [Mass tort leads Claimants screened against your exact case criteria. Learn more](https://www.scalewithads.us/mass-tort-leads) [Facebook ads for lawyers The ads that generate these leads, explained. Learn more](https://www.scalewithads.us/facebook-ads-for-lawyers)
 How it works
 ## From ad to your intake team
-The process is the same for every case type. For the cost side, read [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) , and for the bigger picture see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) .
+The process is the same for every case type. For the cost side, read [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) , and for the bigger picture see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) . What happens after a lead arrives is covered in [legal intake](https://www.scalewithads.us/legal-intake) .
 - 01
 ### Case criteria
 We agree on the case types, states and qualifying rules with your firm.
@@ -3234,9 +3223,25 @@ Lawyer lead generation in your own ad account costs ad spend plus a fee instead 
 - Pay per call: you pay for phone calls of a minimum length
 - Pay per signed case: highest price, lowest risk
 - Own campaigns: ad spend plus a fee, leads are yours alone
+Cost per signed case
+## Cost per lead vs cost per signed case
+Cost per lead is what most providers quote, because it is easy to measure. It tells you what a form fill or a call costs. It does not tell you what a client costs, because some leads never answer, some do not qualify and some sign with another firm.
+Cost per signed case is total spend divided by the cases you sign from it. That is the number to compare across vendors and channels. Put your own numbers into the [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) , and if you are weighing a vendor price, read [pay per lead for attorneys](https://www.scalewithads.us/pay-per-lead-for-attorneys) first.
+Cost per lead and cost per signed case compared Cost per lead Cost per signed case
+What it measures Price of one inquiry Price of one new client
+What it ignores Contact rate, screening and sign rate Nothing between ad and retainer
+Who controls it Mostly the lead source The lead source and your intake team together
+Best use Spotting a campaign that stops working Deciding where to spend next month
+Fit
+## Who this is not for
+Running campaigns in your own ad account works best for firms that can answer new leads quickly and want to own their lead source. It is not the right fit for every firm.
+- Firms that cannot call new leads back the same day
+- Firms that only want to buy a fixed number of leads with no ad spend
+- Firms with no way to record which leads sign, even in a spreadsheet
+- Case types or states where your firm cannot take the case
 Before you buy
 ## Questions to ask any legal lead provider
-Use these questions with every provider, including us. Our full comparison is in [how to choose a legal lead generation company](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) .
+Use these questions with every provider, including us. Our full comparison is in [how to choose a legal lead generation company](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) , and the main providers are compared side by side in [best personal injury lead generation companies](https://www.scalewithads.us/best-personal-injury-lead-generation-companies) .
 - Is each lead sent to my firm only, or to several firms?
 - What questions does every lead answer before delivery?
 - How are phone numbers verified?
@@ -4408,7 +4413,7 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/google-ads-for-lawyers
-Title: Google Ads for Lawyers and PI Firms | Scale With Ads
+Title: Google Ads for Lawyers: PPC Built Around Signed Cases
 
 [Book Call](https://www.scalewithads.us/contact)
 PPC for law firms
@@ -4435,6 +4440,36 @@ Intent High, the person is already looking Lower at first, built with screening 
 How you pay Per click Per impression or result
 Main risk Expensive clicks on broad or irrelevant searches Unqualified leads without screening
 What makes it work Tight keywords, negatives and case-type landing pages Audience research, creative and fast follow-up
+Is it worth it?
+## Is Google Ads worth it for law firms?
+Google Ads is worth it for a law firm when the value of a signed case is high, intake answers every lead within minutes, and the budget is big enough to collect data for several weeks. It is usually not worth it when calls go to voicemail, when one landing page serves every practice area, or when the account bids on broad terms such as "lawyer" with no negative keywords.
+The only fair test is cost per signed case: what you spent on a campaign, divided by the cases it signed. Work it out with your own numbers in the [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) .
+- Worth testing: high case values, fast intake, a budget you can hold for 6 to 8 weeks
+- Fix first: missed calls, no call tracking, one generic landing page
+- Judge it on signed cases, not on clicks or cost per lead
+Verified results
+## Our published legal results
+These published results come from our Meta ads campaigns for law firms, not from Google Ads. We have not published Google Ads results yet. Click a result to see the dashboard.
+Meta Ads dashboard · Jul 27 to Jul 31, 2026
+76
+MVA leads
+$17.13
+Cost per lead
+$1,301.63
+Ad spend
+659
+Link clicks
+“ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Search ads vs Local Services Ads
+## Google search ads vs Local Services Ads for lawyers
+Google sells two kinds of ads to law firms. Search ads are the text ads you build around keywords and pay for per click. Local Services Ads appear above them for eligible practice areas, show a Google Screened badge after the firm passes Google's checks, and are charged per lead instead of per click. Many firms run both and compare them on the same number: cost per signed case.
+We build and manage search campaigns. If your firm is eligible for Local Services Ads, they can run alongside search, and we track both in the same report so you can see which one signs cases.
+Google search ads compared with Local Services Ads for law firms Google search ads Local Services Ads
+How you pay Per click Per lead
+Where they show Search results, under any Local Services Ads Top of results, for eligible practice areas
+What you control Keywords, negatives, ads, landing pages, bids Profile, budget, service areas, practice areas
+Badge None Google Screened, after Google's checks
+Main lever Keyword and landing page quality Reviews, responsiveness and profile quality
 Campaign structure
 ## How we structure PPC for law firms
 Legal search terms are some of the most competitive in advertising, so structure matters more than budget. We split campaigns by case type and location and spend most of the effort on what not to pay for.
@@ -4450,19 +4485,6 @@ Ads shown only in the areas your firm serves and can take cases from.
 Each click lands on a page about that case type, with a short screening form.
 ### Call tracking
 Calls and form leads are tracked to the keyword and campaign that produced them.
-Verified results
-## Our published legal results
-These published results come from our Meta ads campaigns for law firms, not from Google Ads. We have not published Google Ads results yet. Click a result to see the dashboard.
-Meta Ads dashboard · Jul 27 to Jul 31, 2026
-76
-MVA leads
-$17.13
-Cost per lead
-$1,301.63
-Ad spend
-659
-Link clicks
-“ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
 Personal injury PPC
 ## Personal injury PPC done carefully
 Personal injury PPC can burn budget fast when it is run on broad keywords and sent to a generic home page. We start narrow: a small set of high-intent searches in the areas you serve, a landing page for each case type, and screening questions on every form. We widen only what produces qualified leads.
@@ -4507,7 +4529,7 @@ Most wasted spend in legal PPC comes from a few avoidable mistakes. Check your o
 Ownership
 ## Your account, your data
 Your firm owns the Google Ads account, the keyword history, the landing pages and the leads. If we ever stop working together, everything stays with you and the account history keeps its value.
-For the bigger picture of how search fits with social ads and intake, see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) and [personal injury marketing](https://www.scalewithads.us/personal-injury-marketing) .
+For the bigger picture of how search fits with social ads and intake, see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) and [personal injury marketing](https://www.scalewithads.us/personal-injury-marketing) . To see how each call and form is tied to a keyword, read [tracking and attribution](https://www.scalewithads.us/tracking-and-attribution) .
 ### Your ad spend
 Paid directly to Google from your own account, with no markup on clicks.
 ### Your keyword data
@@ -5129,60 +5151,60 @@ Growth Playbook
 Practical guides on Facebook targeting, low-ticket funnels and VSL scripts, written from the campaigns our team runs.
 14 in-depth guides Meta Ads Targeting Funnels Creative Legal Marketing Legal Intake
 Featured guide
-[Meta Ads Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests) November 16, 2026 4 min read
+[Meta Ads Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests) November 16, 2026 6 min read
 ## [How to Find Hidden Facebook Interests Your Competitors Aren't Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
 A practical workflow for finding hidden Facebook interests in Ads Manager, building tighter interest stacks and testing them without wasting budget.
 By Scale With Ads™ Team [Read article](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
 ## More guides
-[Funnels](https://www.scalewithads.us/blog/low-ticket-offer-funnel) November 16, 2026 3 min read
+[Funnels](https://www.scalewithads.us/blog/low-ticket-offer-funnel) November 16, 2026 4 min read
 ### [Low-Ticket Offer Funnel: How It Works, With an $847K Example](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
 How a low-ticket offer funnel works, from ad to order bump, upsell and high-ticket backend, plus the numbers from our $847K Meta Ads case study.
 [Read article](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
-[Creative](https://www.scalewithads.us/blog/vsl-script-structure) November 16, 2026 3 min read
+[Creative](https://www.scalewithads.us/blog/vsl-script-structure) November 16, 2026 4 min read
 ### [VSL Script Structure: An 8-Part Framework for High-Ticket Offers](https://www.scalewithads.us/blog/vsl-script-structure)
 The 8-part VSL script structure we use for high-ticket offers, with a fill-in template and tips for shorter VSLs that run as Meta ads.
 [Read article](https://www.scalewithads.us/blog/vsl-script-structure)
-[Legal Marketing](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) November 23, 2026 3 min read
+[Legal Marketing](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) November 23, 2026 4 min read
 ### [How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
 How much MVA leads cost under each pricing model, what drives the price, our published cost per lead, and how to find your cost per signed case.
 [Read article](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
-[Legal Marketing](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) November 23, 2026 2 min read
+[Legal Marketing](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) November 23, 2026 3 min read
 ### [How to Get Workers' Comp Leads: A Practical Guide for Attorneys](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)
 Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
 [Read article](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)
-[Legal Marketing](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) November 24, 2026 2 min read
+[Legal Marketing](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) November 24, 2026 3 min read
 ### [How to Choose a Legal Lead Generation Company: 8 Criteria](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company)
 8 criteria for choosing a legal lead generation company, a comparison of the 4 lead source types, the red flags to avoid and the questions to ask a vendor.
 [Read article](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company)
-[Legal Marketing](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) November 25, 2026 2 min read
+[Legal Marketing](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) November 25, 2026 4 min read
 ### [How Much Do Personal Injury Leads Cost? Pricing Models Compared](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost)
 What personal injury leads cost under each pricing model, our published cost per lead, and how to work out cost per signed case for your firm.
 [Read article](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost)
-[Legal Marketing](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) November 29, 2026 3 min read
+[Legal Marketing](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) November 29, 2026 5 min read
 ### [Can Lawyers Advertise on Facebook? Rules in 4 States Explained](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook)
 Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois and Pennsylvania require in an attorney ad, with links to official rules.
 [Read article](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook)
-[Legal Marketing](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) November 30, 2026 4 min read
+[Legal Marketing](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) November 30, 2026 6 min read
 ### [How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.
 [Read article](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
-[Legal Marketing](https://www.scalewithads.us/blog/what-is-a-mass-tort) December 2, 2026 4 min read
+[Legal Marketing](https://www.scalewithads.us/blog/what-is-a-mass-tort) December 2, 2026 5 min read
 ### [Mass Tort: What It Is and How It Works for Law Firms](https://www.scalewithads.us/blog/what-is-a-mass-tort)
 Mass tort explained in plain English: what it is, how it differs from a class action, how the cases move through court and how law firms find claimants.
 [Read article](https://www.scalewithads.us/blog/what-is-a-mass-tort)
-[Legal Intake](https://www.scalewithads.us/blog/intake-specialist) December 2, 2026 4 min read
+[Legal Intake](https://www.scalewithads.us/blog/intake-specialist) December 2, 2026 5 min read
 ### [Intake Specialist: Role, Skills and Duties at a Law Firm](https://www.scalewithads.us/blog/intake-specialist)
 What a law firm intake specialist does, the skills the job needs, a first call checklist and how to measure intake so more leads become signed cases.
 [Read article](https://www.scalewithads.us/blog/intake-specialist)
-[Legal Marketing](https://www.scalewithads.us/blog/law-firm-branding) December 2, 2026 3 min read
+[Legal Marketing](https://www.scalewithads.us/blog/law-firm-branding) December 2, 2026 5 min read
 ### [Law Firm Branding: A Practical Guide for Small Firms](https://www.scalewithads.us/blog/law-firm-branding)
 Law firm branding in plain terms: what a brand is, the 7 parts to decide, a step by step process and how branding makes your advertising work harder.
 [Read article](https://www.scalewithads.us/blog/law-firm-branding)
-[Legal Marketing](https://www.scalewithads.us/blog/best-law-firm-websites) December 2, 2026 4 min read
+[Legal Marketing](https://www.scalewithads.us/blog/best-law-firm-websites) December 2, 2026 6 min read
 ### [Best Law Firm Websites: 12 Things They Have in Common](https://www.scalewithads.us/blog/best-law-firm-websites)
 What the best law firm websites have in common: 12 features that turn visitors into inquiries, a page by page checklist and the mistakes to avoid.
 [Read article](https://www.scalewithads.us/blog/best-law-firm-websites)
-[Legal Marketing](https://www.scalewithads.us/blog/law-firm-names) December 2, 2026 4 min read
+[Legal Marketing](https://www.scalewithads.us/blog/law-firm-names) December 2, 2026 6 min read
 ### [Law Firm Names: Rules, Ideas and How to Choose One](https://www.scalewithads.us/blog/law-firm-names)
 How to choose a law firm name: the 5 common naming styles, the ethics rules a name must follow, an 8 step process and the mistakes to avoid.
 [Read article](https://www.scalewithads.us/blog/law-firm-names)
@@ -5204,7 +5226,7 @@ Title: How to Find Hidden Facebook Interests (Step-by-Step)
 Meta Ads Targeting
 # How to Find Hidden Facebook Interests Your Competitors Aren't Targeting
 A practical workflow for finding hidden Facebook interests in Ads Manager, building tighter interest stacks and testing them without wasting budget.
-Scale With Ads™ Team November 16, 2026 Updated November 26, 2026 4 min read
+Scale With Ads™ Team November 16, 2026 Updated November 26, 2026 6 min read
 Meta Ads Targeting
 In this guide
 - 01 What counts as a hidden Facebook interest?
@@ -5289,7 +5311,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5300,7 +5322,7 @@ Title: Low-Ticket Offer Funnel: Structure & $847K Example
 Funnels
 # Low-Ticket Offer Funnel: How It Works, With an $847K Example
 How a low-ticket offer funnel works, from ad to order bump, upsell and high-ticket backend, plus the numbers from our $847K Meta Ads case study.
-Scale With Ads™ Team November 16, 2026 Updated November 18, 2026 3 min read
+Scale With Ads™ Team November 16, 2026 Updated November 18, 2026 4 min read
 Funnels
 In this guide
 - 01 What is a low-ticket offer?
@@ -5371,7 +5393,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5382,7 +5404,7 @@ Title: VSL Script Structure: 8-Part Framework & Template
 Creative
 # VSL Script Structure: An 8-Part Framework for High-Ticket Offers
 The 8-part VSL script structure we use for high-ticket offers, with a fill-in template and tips for shorter VSLs that run as Meta ads.
-Scale With Ads™ Team November 16, 2026 Updated November 18, 2026 3 min read
+Scale With Ads™ Team November 16, 2026 Updated November 18, 2026 4 min read
 Creative
 In this guide
 - 01 The 8-part VSL script structure
@@ -5452,7 +5474,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5463,7 +5485,7 @@ Title: How Much Do MVA Leads Cost? Pricing & Real Numbers
 Legal Marketing
 # How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers
 How much MVA leads cost under each pricing model, what drives the price, our published cost per lead, and how to find your cost per signed case.
-Scale With Ads™ Team November 23, 2026 Updated November 30, 2026 3 min read
+Scale With Ads™ Team November 23, 2026 Updated November 30, 2026 4 min read
 Legal Marketing
 In this guide
 - 01 How much do MVA leads cost?
@@ -5541,7 +5563,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5552,7 +5574,7 @@ Title: How to Get Workers' Comp Leads: Guide for Attorneys
 Legal Marketing
 # How to Get Workers' Comp Leads: A Practical Guide for Attorneys
 Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
-Scale With Ads™ Team November 23, 2026 Updated November 29, 2026 2 min read
+Scale With Ads™ Team November 23, 2026 Updated November 29, 2026 3 min read
 Legal Marketing
 In this guide
 - 01 Where workers' comp leads come from
@@ -5619,7 +5641,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5630,7 +5652,7 @@ Title: How to Choose a Legal Lead Generation Company
 Legal Marketing
 # How to Choose a Legal Lead Generation Company: 8 Criteria
 8 criteria for choosing a legal lead generation company, a comparison of the 4 lead source types, the red flags to avoid and the questions to ask a vendor.
-Scale With Ads™ Team November 24, 2026 Updated November 29, 2026 2 min read
+Scale With Ads™ Team November 24, 2026 Updated November 29, 2026 3 min read
 Legal Marketing
 In this guide
 - 01 How do you choose a legal lead generation company?
@@ -5704,7 +5726,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5715,7 +5737,7 @@ Title: How Much Do Personal Injury Leads Cost?
 Legal Marketing
 # How Much Do Personal Injury Leads Cost? Pricing Models Compared
 What personal injury leads cost under each pricing model, our published cost per lead, and how to work out cost per signed case for your firm.
-Scale With Ads™ Team November 25, 2026 2 min read
+Scale With Ads™ Team November 25, 2026 4 min read
 Legal Marketing
 In this guide
 - 01 How much do personal injury leads cost?
@@ -5796,7 +5818,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5807,7 +5829,7 @@ Title: Can Lawyers Advertise on Facebook? State Rules
 Legal Marketing
 # Can Lawyers Advertise on Facebook? Rules in 4 States Explained
 Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois and Pennsylvania require in an attorney ad, with links to official rules.
-Scale With Ads™ Team November 29, 2026 3 min read
+Scale With Ads™ Team November 29, 2026 5 min read
 Legal Marketing
 In this guide
 - 01 Can lawyers advertise on Facebook?
@@ -5891,7 +5913,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -5902,7 +5924,7 @@ Title: How to Run Facebook Ads for Personal Injury Lawyers
 Legal Marketing
 # How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.
-Scale With Ads™ Team November 30, 2026 4 min read
+Scale With Ads™ Team November 30, 2026 6 min read
 Legal Marketing
 In this guide
 - 01 How do you run Facebook ads for personal injury lawyers?
@@ -6000,7 +6022,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -6011,7 +6033,7 @@ Title: Mass Tort: What It Is and How It Works
 Legal Marketing
 # Mass Tort: What It Is and How It Works for Law Firms
 Mass tort explained in plain English: what it is, how it differs from a class action, how the cases move through court and how law firms find claimants.
-Scale With Ads™ Team December 2, 2026 4 min read
+Scale With Ads™ Team December 2, 2026 5 min read
 Legal Marketing
 In this guide
 - 01 What is a mass tort?
@@ -6104,7 +6126,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -6115,7 +6137,7 @@ Title: Intake Specialist: Role, Skills and Duties
 Legal Intake
 # Intake Specialist: Role, Skills and Duties at a Law Firm
 What a law firm intake specialist does, the skills the job needs, a first call checklist and how to measure intake so more leads become signed cases.
-Scale With Ads™ Team December 2, 2026 4 min read
+Scale With Ads™ Team December 2, 2026 5 min read
 Legal Intake
 In this guide
 - 01 What is an intake specialist?
@@ -6216,7 +6238,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -6227,7 +6249,7 @@ Title: Law Firm Branding: A Practical Guide
 Legal Marketing
 # Law Firm Branding: A Practical Guide for Small Firms
 Law firm branding in plain terms: what a brand is, the 7 parts to decide, a step by step process and how branding makes your advertising work harder.
-Scale With Ads™ Team December 2, 2026 3 min read
+Scale With Ads™ Team December 2, 2026 5 min read
 Legal Marketing
 In this guide
 - 01 What is law firm branding?
@@ -6322,7 +6344,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -6333,7 +6355,7 @@ Title: Best Law Firm Websites: 12 Things They Share
 Legal Marketing
 # Best Law Firm Websites: 12 Things They Have in Common
 What the best law firm websites have in common: 12 features that turn visitors into inquiries, a page by page checklist and the mistakes to avoid.
-Scale With Ads™ Team December 2, 2026 4 min read
+Scale With Ads™ Team December 2, 2026 6 min read
 Legal Marketing
 In this guide
 - 01 What do the best law firm websites have in common?
@@ -6437,7 +6459,7 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 4 min read](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Law Firm Names: Rules, Ideas and How to Choose One 6 min read](https://www.scalewithads.us/blog/law-firm-names)
 
 ---
 
@@ -6448,7 +6470,7 @@ Title: Law Firm Names: Rules, Ideas and How to Choose
 Legal Marketing
 # Law Firm Names: Rules, Ideas and How to Choose One
 How to choose a law firm name: the 5 common naming styles, the ethics rules a name must follow, an 8 step process and the mistakes to avoid.
-Scale With Ads™ Team December 2, 2026 4 min read
+Scale With Ads™ Team December 2, 2026 6 min read
 Legal Marketing
 In this guide
 - 01 How do you choose a law firm name?
@@ -6543,4 +6565,4 @@ In this guide
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
 ## Keep reading
-[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 4 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 3 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 3 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 3 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 2 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 2 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 2 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 3 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 4 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 4 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 4 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 3 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 4 min read](https://www.scalewithads.us/blog/best-law-firm-websites)
+[Meta Ads Targeting How to Find Hidden Facebook Interests Your Competitors Aren't Targeting 6 min read](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Funnels Low-Ticket Offer Funnel: How It Works, With an $847K Example 4 min read](https://www.scalewithads.us/blog/low-ticket-offer-funnel) [Creative VSL Script Structure: An 8-Part Framework for High-Ticket Offers 4 min read](https://www.scalewithads.us/blog/vsl-script-structure) [Legal Marketing How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers 4 min read](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) [Legal Marketing How to Get Workers' Comp Leads: A Practical Guide for Attorneys 3 min read](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) [Legal Marketing How to Choose a Legal Lead Generation Company: 8 Criteria 3 min read](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) [Legal Marketing How Much Do Personal Injury Leads Cost? Pricing Models Compared 4 min read](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) [Legal Marketing Can Lawyers Advertise on Facebook? Rules in 4 States Explained 5 min read](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) [Legal Marketing How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps 6 min read](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) [Legal Marketing Mass Tort: What It Is and How It Works for Law Firms 5 min read](https://www.scalewithads.us/blog/what-is-a-mass-tort) [Legal Intake Intake Specialist: Role, Skills and Duties at a Law Firm 5 min read](https://www.scalewithads.us/blog/intake-specialist) [Legal Marketing Law Firm Branding: A Practical Guide for Small Firms 5 min read](https://www.scalewithads.us/blog/law-firm-branding) [Legal Marketing Best Law Firm Websites: 12 Things They Have in Common 6 min read](https://www.scalewithads.us/blog/best-law-firm-websites)

@@ -5,9 +5,9 @@ url: https://www.scalewithads.us
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
-SCALEWITHADS™ CLIENT ACQUISITION SYSTEM
+# Facebook Ads Agency for Personal Injury Law Firms
 We Will Install Our Proprietary ScaleWithAds™ Client Acquisition System Into Your Business.
-# Double Your Revenue Within The Next 90 Days
+Double Your Revenue Within The Next 90 Days
 Or We'll Continue Working For You At No Management Fee Until We Do.
 Done-For-You Client Acquisition From Meta Ads To The Booked Call.
 Backed By A Written Agreement 100% Asset Ownership Zero Risk Guarantee
@@ -370,24 +370,6 @@ We work across 30+ verticals including digital marketing agencies, B2B services,
 We perform a audit of your current client acquisition bottlenecks, review your offer, and outline a customized 90-day growth roadmap for your business.
 Traditional agencies only run ads and hand off raw leads. We build a complete client acquisition ecosystem including qualification, CRM, AI follow-ups, and a 90-day written guarantee.
 Offer positioning, messaging strategy, Meta ads management, ad creatives, sales funnels, CRM setup, AI follow-up automations, SMS/email sequences, lead qualification, and calendar booking.
-Funnel Build
-Client Offer Architecture LIVE RECORDING
-Strategy Session
-Live Growth Breakdown LIVE RECORDING
-ROAS Verified
-Real-Time Tracking Core LIVE RECORDING
-Scaling Audit
-Backend Conversion Review LIVE RECORDING
-Deep-Dive
-Offer & Angle Mapping LIVE RECORDING
-Client Onboarding
-High-Ticket Pipeline Setup LIVE RECORDING
-Traffic Scale
-Paid Acquisition Proof LIVE RECORDING
-Growth Workshop
-Unit Economics Audit LIVE RECORDING
-Pipeline Review
-Closing Optimization LIVE RECORDING
 Funnel Build
 Client Offer Architecture LIVE RECORDING
 Strategy Session

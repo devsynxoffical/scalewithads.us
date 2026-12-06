@@ -1,6 +1,6 @@
 ---
-title: "Legal Lead Generation for Law Firms | Scale With Ads"
-description: "Legal lead generation for law firms: exclusive attorney leads from your own Meta ads, screened, verified and delivered to intake in real time."
+title: "Legal Lead Generation: Exclusive, Screened Attorney Leads"
+description: "Legal lead generation from Facebook and Instagram campaigns in your own ad account. Leads are exclusive, screened and tracked to signed cases."
 url: https://www.scalewithads.us/legal-lead-generation
 ---
 
@@ -57,7 +57,7 @@ Each case type runs as its own campaign, with its own ads, landing page, questio
 [Personal injury leads Exclusive PI case inquiries for injury firms. Learn more](https://www.scalewithads.us/personal-injury-lead-generation) [MVA leads Motor vehicle accident leads for PI attorneys. Learn more](https://www.scalewithads.us/exclusive-mva-leads) [Car accident leads Auto accident leads screened for fault and injury. Learn more](https://www.scalewithads.us/car-accident-leads) [Workers comp leads Injured workers screened on employment and injury date. Learn more](https://www.scalewithads.us/workers-comp-leads) [Mass tort leads Claimants screened against your exact case criteria. Learn more](https://www.scalewithads.us/mass-tort-leads) [Facebook ads for lawyers The ads that generate these leads, explained. Learn more](https://www.scalewithads.us/facebook-ads-for-lawyers)
 How it works
 ## From ad to your intake team
-The process is the same for every case type. For the cost side, read [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) , and for the bigger picture see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) .
+The process is the same for every case type. For the cost side, read [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) , and for the bigger picture see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) . What happens after a lead arrives is covered in [legal intake](https://www.scalewithads.us/legal-intake) .
 - 01
 ### Case criteria
 We agree on the case types, states and qualifying rules with your firm.
@@ -85,9 +85,25 @@ Lawyer lead generation in your own ad account costs ad spend plus a fee instead 
 - Pay per call: you pay for phone calls of a minimum length
 - Pay per signed case: highest price, lowest risk
 - Own campaigns: ad spend plus a fee, leads are yours alone
+Cost per signed case
+## Cost per lead vs cost per signed case
+Cost per lead is what most providers quote, because it is easy to measure. It tells you what a form fill or a call costs. It does not tell you what a client costs, because some leads never answer, some do not qualify and some sign with another firm.
+Cost per signed case is total spend divided by the cases you sign from it. That is the number to compare across vendors and channels. Put your own numbers into the [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) , and if you are weighing a vendor price, read [pay per lead for attorneys](https://www.scalewithads.us/pay-per-lead-for-attorneys) first.
+Cost per lead and cost per signed case compared Cost per lead Cost per signed case
+What it measures Price of one inquiry Price of one new client
+What it ignores Contact rate, screening and sign rate Nothing between ad and retainer
+Who controls it Mostly the lead source The lead source and your intake team together
+Best use Spotting a campaign that stops working Deciding where to spend next month
+Fit
+## Who this is not for
+Running campaigns in your own ad account works best for firms that can answer new leads quickly and want to own their lead source. It is not the right fit for every firm.
+- Firms that cannot call new leads back the same day
+- Firms that only want to buy a fixed number of leads with no ad spend
+- Firms with no way to record which leads sign, even in a spreadsheet
+- Case types or states where your firm cannot take the case
 Before you buy
 ## Questions to ask any legal lead provider
-Use these questions with every provider, including us. Our full comparison is in [how to choose a legal lead generation company](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) .
+Use these questions with every provider, including us. Our full comparison is in [how to choose a legal lead generation company](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) , and the main providers are compared side by side in [best personal injury lead generation companies](https://www.scalewithads.us/best-personal-injury-lead-generation-companies) .
 - Is each lead sent to my firm only, or to several firms?
 - What questions does every lead answer before delivery?
 - How are phone numbers verified?

@@ -105,6 +105,11 @@ Hialeah, Miami Beach, Coral Gables, Doral, Homestead, Kendall, Miami Gardens, No
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+### Law firm marketing in other areas
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Miami law firm marketing FAQ
 ## Questions from Miami firms.
 Yes. Spanish-language ads follow the same Florida Bar rules as English ones, including starting with the word for advertisement, naming the responsible firm and avoiding predictions of results. Your firm files and approves each version.

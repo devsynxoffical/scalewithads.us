@@ -1,6 +1,6 @@
 ---
-title: "Mass Tort Leads and Mass Tort Marketing"
-description: "Mass tort leads screened against your case criteria, with phone verification and fast intake follow-up. Learn what mass tort lead generation involves."
+title: "Mass Tort Leads: Screened to Your Case Criteria"
+description: "Mass tort leads built around your criteria: product or exposure, dates and diagnosis screened before intake. We do not publish mass tort results yet."
 url: https://www.scalewithads.us/mass-tort-leads
 ---
 
@@ -51,7 +51,7 @@ Ads, pages and claimant data stay in your firm's accounts.
 Track spend from ad click to signed retainer, by tort and by ad.
 Built-in qualification
 ## Claimants checked against your criteria
-Each claimant answers questions about product use, dates, diagnosis and existing representation. Phone numbers are verified, and qualified claimants are sent to intake in real time. It is the same screening approach we use for [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) and [workers comp leads](https://www.scalewithads.us/workers-comp-leads) .
+Each claimant answers questions about product use, dates, diagnosis and existing representation. Phone numbers are verified, and qualified claimants are sent to [intake](https://www.scalewithads.us/legal-intake) in real time. It is the same screening approach we use for [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) and [workers comp leads](https://www.scalewithads.us/workers-comp-leads) .
 Example qualifying form
 - 1 Did you use or were you exposed to the product, and when?
 - 2 Were you diagnosed with a qualifying condition?
