@@ -96,6 +96,9 @@ export function EditorialFooter() {
                 <Link href="/cost-per-signed-case-calculator" className="text-stone-600 hover:text-purple-700 transition-colors">
                   Cost Per Case Calculator
                 </Link>
+                <Link href="/law-firms" className="text-stone-600 hover:text-purple-700 transition-colors">
+                  All Law Firm Pages
+                </Link>
                 <Link href="/services" className="text-stone-600 hover:text-purple-700 transition-colors">
                   All Services
                 </Link>

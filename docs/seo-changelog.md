@@ -255,3 +255,14 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | Contextual links to unindexed pages | /facebook-ads-for-lawyers, /google-ads-for-lawyers, /legal-lead-generation, /mass-tort-leads | No in-text link | Links to /tracking-and-attribution, /legal-intake, /best-personal-injury-lead-generation-companies |
 | City cross-links | 5 law firm marketing city pages | Each city isolated | "Law firm marketing in other areas" links |
 | Reading time | Blog | FAQ text not counted | FAQ text counted |
+
+## 2026-12-07: Layout bugs fixed, law firms hub page (owner request)
+
+| Change | Where | Before | After |
+|---|---|---|---|
+| Sticky sections broken (body overflow-x hidden made the body a scroll container) | Team, process steps, training header, all sticky blocks | Sections scrolled away; team section showed a blank screen | body overflow-x clip; sticky blocks pin again |
+| Services menu closed before the pointer reached it | Header on every page | Menu vanished when moving down from the pill | 250 ms close delay, Escape closes, menu closes on click |
+| Team cards cut off on phones | Homepage team section | Final spread wider than the screen | Tighter fan below 768 px |
+| Training cards lagged while scrolling | Homepage training library | CSS transition fought the scroll animation | Transition removed |
+| Legal leads band removed | Homepage | "Lead generation for law firms" cards and market links | Removed; content moved to /law-firms |
+| New hub page | /law-firms | No page | "Meta Ads Agency for Law Firms": answer block, facts at a glance, 33 linked pages in 4 groups (services, case leads, markets, guides and tools), order of work, vendor vs agency table, 3 published results, 6 FAQs, lead form. CollectionPage, ItemList, FAQPage, BreadcrumbList schema. Linked from the Services menu, footer, sitemap and llms.txt |
