@@ -129,12 +129,6 @@ Real revenue dashboards, verified Meta Ads ROI, and client case studies.
 50+ LIVE VERIFIED REVENUE DASHBOARDS
 UPDATED LIVE
 [BOOK YOUR FREE STRATEGY CALL](https://www.scalewithads.us/contact)
-For law firms
-## Lead generation for law firms
-Exclusive case inquiries from Meta Ads run in your firm's own ad account, including 530 leads in 7 days for a Texas personal injury firm.
-[Exclusive MVA leads Motor vehicle accident leads only your firm gets. Learn more](https://www.scalewithads.us/exclusive-mva-leads) [Car accident leads Auto accident inquiries screened for fault and injury. Learn more](https://www.scalewithads.us/car-accident-leads) [Workers comp leads Injured workers screened for work injury and claim status. Learn more](https://www.scalewithads.us/workers-comp-leads) [Mass tort leads Claimants screened against your tort criteria. Learn more](https://www.scalewithads.us/mass-tort-leads) [Personal injury lead generation The full done-for-you system for PI firms. Learn more](https://www.scalewithads.us/personal-injury-lead-generation) [Facebook ads for lawyers Meta Ads for every practice area. Learn more](https://www.scalewithads.us/facebook-ads-for-lawyers)
-Markets we serve
-[Law firm marketing](https://www.scalewithads.us/law-firm-marketing) [Florida](https://www.scalewithads.us/law-firm-marketing/florida) [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl) [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il) [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca) [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 ✦ SYSTEM TRAINING LIBRARY
 ## System Training & Upgrades ✦
 Short, practical training videos that teach you the exact plays, scripts and upgrades behind your client acquisition system.
