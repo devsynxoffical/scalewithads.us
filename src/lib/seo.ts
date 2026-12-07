@@ -172,6 +172,7 @@ export const SITEMAP_ROUTES: Route[] = [
   { path: "/law-firm-marketing/los-angeles-ca", changeFrequency: "monthly", priority: 0.7 },
   { path: "/law-firm-marketing/philadelphia-pa", changeFrequency: "monthly", priority: 0.7 },
   { path: "/legal-lead-generation", changeFrequency: "monthly", priority: 0.9 },
+  { path: "/law-firms", changeFrequency: "monthly", priority: 0.9 },
   { path: "/legal-intake", changeFrequency: "monthly", priority: 0.8 },
   { path: "/truck-accident-leads", changeFrequency: "monthly", priority: 0.8 },
   { path: "/motorcycle-accident-leads", changeFrequency: "monthly", priority: 0.8 },

@@ -58,7 +58,7 @@ function StraighteningCard({
           opacity,
           transformStyle: "preserve-3d",
         }}
-        className="rounded-3xl border-2 border-stone-950 bg-white p-6 sm:p-8 shadow-2xl transition-all duration-200"
+        className="rounded-3xl border-2 border-stone-950 bg-white p-6 sm:p-8 shadow-2xl"
       >
         <div className="flex flex-col justify-between gap-6">
           {/* Top Badge & Header */}

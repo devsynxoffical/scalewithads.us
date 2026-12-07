@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useRef } from "react";
+import React, { useEffect, useRef } from "react";
 import { motion, useScroll, useTransform } from "framer-motion";
 
 export function MeetTheTeamSection() {
@@ -10,6 +10,22 @@ export function MeetTheTeamSection() {
     target: containerRef,
     offset: ["start start", "end end"],
   });
+
+  // Final horizontal spread: full on desktop, a tighter fan on phones so no card leaves the screen.
+  const spread = useRef(1);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 767px)");
+    const apply = () => {
+      spread.current = mq.matches ? 0.27 : 1;
+    };
+    apply();
+    mq.addEventListener("change", apply);
+    return () => mq.removeEventListener("change", apply);
+  }, []);
+  const spreadX = (end: number) => (v: number) => {
+    const t = Math.min(1, Math.max(0, (v - 0.78) / 0.22));
+    return `${t * end * spread.current}%`;
+  };
 
   const teamMembers = [
     {
@@ -66,7 +82,7 @@ export function MeetTheTeamSection() {
 
   // Card 1 (Vaishali Kapoor) - Always visible in center from start
   const card1Y = useTransform(scrollYProgress, [0, 0.78, 1], ["0%", "0%", "0%"]);
-  const card1X = useTransform(scrollYProgress, [0, 0.78, 1], ["0%", "0%", "-148%"]);
+  const card1X = useTransform(scrollYProgress, spreadX(-148));
   const card1Rotate = useTransform(scrollYProgress, [0, 0.78, 1], [0, 0, 0]);
 
   // Card 2 (Gaurav Kapoor) - Fully hidden until 0.10, slides UP and lands on Card 1
@@ -80,7 +96,7 @@ export function MeetTheTeamSection() {
     [0, 0.10, 0.14, 1],
     [0, 0, 1, 1]
   );
-  const card2X = useTransform(scrollYProgress, [0, 0.78, 1], ["0%", "0%", "-74%"]);
+  const card2X = useTransform(scrollYProgress, spreadX(-74));
   const card2Rotate = useTransform(scrollYProgress, [0, 0.10, 0.25, 0.78, 1], [0, 5, 2, 2, 0]);
 
   // Card 3 (Ali Jawed) - Fully hidden until 0.28, slides UP and lands on Card 2
@@ -94,7 +110,7 @@ export function MeetTheTeamSection() {
     [0, 0.28, 0.32, 1],
     [0, 0, 1, 1]
   );
-  const card3X = useTransform(scrollYProgress, [0, 0.78, 1], ["0%", "0%", "0%"]);
+  const card3X = useTransform(scrollYProgress, spreadX(0));
   const card3Rotate = useTransform(scrollYProgress, [0, 0.28, 0.43, 0.78, 1], [0, -4, -1.5, -1.5, 0]);
 
   // Card 4 (Taqi Jafar) - Fully hidden until 0.46, slides UP and lands on Card 3
@@ -108,7 +124,7 @@ export function MeetTheTeamSection() {
     [0, 0.46, 0.50, 1],
     [0, 0, 1, 1]
   );
-  const card4X = useTransform(scrollYProgress, [0, 0.78, 1], ["0%", "0%", "74%"]);
+  const card4X = useTransform(scrollYProgress, spreadX(74));
   const card4Rotate = useTransform(scrollYProgress, [0, 0.46, 0.61, 0.78, 1], [0, 4, 1.5, 1.5, 0]);
 
   // Card 5 (Syed Hassan Ali Shah) - Fully hidden until 0.63, slides UP and lands on Card 4
@@ -122,7 +138,7 @@ export function MeetTheTeamSection() {
     [0, 0.63, 0.67, 1],
     [0, 0, 1, 1]
   );
-  const card5X = useTransform(scrollYProgress, [0, 0.78, 1], ["0%", "0%", "148%"]);
+  const card5X = useTransform(scrollYProgress, spreadX(148));
   const card5Rotate = useTransform(scrollYProgress, [0, 0.63, 0.76, 0.78, 1], [0, -3, -2, -2, 0]);
 
   const cardTransforms = [

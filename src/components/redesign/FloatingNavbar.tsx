@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 import { ArrowRight, Menu, X, ChevronDown, Crown, BookOpen, Zap, Crosshair, type LucideIcon } from "lucide-react";
 import Link from "next/link";
@@ -14,6 +14,7 @@ const SERVICE_GROUPS: SubGroup[] = [
   {
     title: "Marketing",
     links: [
+      { label: "All Law Firm Pages", href: "/law-firms" },
       { label: "Law Firm Marketing", href: "/law-firm-marketing" },
       { label: "Law Firm Digital Marketing", href: "/law-firm-digital-marketing" },
       { label: "Law Firm Advertising", href: "/law-firm-advertising" },
@@ -56,6 +57,25 @@ export function FloatingNavbar() {
   const [mobileSection, setMobileSection] = useState<string | null>(null);
   const [activeDropdown, setActiveDropdown] = useState<string | null>(null);
   const pathname = usePathname();
+  // Close menus after a short delay, so the pointer can cross the gap between a pill and its menu.
+  const closeTimer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  const cancelClose = () => {
+    if (closeTimer.current) clearTimeout(closeTimer.current);
+    closeTimer.current = null;
+  };
+  const openMenu = (label: string) => {
+    cancelClose();
+    setActiveDropdown(label);
+  };
+  const scheduleClose = () => {
+    cancelClose();
+    closeTimer.current = setTimeout(() => setActiveDropdown(null), 250);
+  };
+  const closeNow = () => {
+    cancelClose();
+    setActiveDropdown(null);
+  };
+  useEffect(() => cancelClose, []);
 
   const navItems: {
     label: string;
@@ -115,9 +135,11 @@ export function FloatingNavbar() {
               <div
                 key={item.label}
                 className={item.groups ? "static" : "relative"}
-                onMouseEnter={() => (item.dropdown || item.groups) && setActiveDropdown(item.label)}
-                onMouseLeave={() => setActiveDropdown(null)}
-                onFocus={() => (item.dropdown || item.groups) && setActiveDropdown(item.label)}
+                onMouseEnter={() => ((item.dropdown || item.groups) ? openMenu(item.label) : closeNow())}
+                onMouseLeave={scheduleClose}
+                onKeyDown={(e) => e.key === "Escape" && closeNow()}
+                onClick={closeNow}
+                onFocus={() => (item.dropdown || item.groups) && openMenu(item.label)}
                 onBlur={(e) => !e.currentTarget.contains(e.relatedTarget as Node | null) && setActiveDropdown(null)}
               >
                 {/* Arc Top accent */}
