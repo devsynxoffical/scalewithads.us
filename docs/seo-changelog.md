@@ -277,3 +277,18 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | New country page (English) | /law-firm-marketing/germany | law firm marketing germany | BRAO 43b, BORA 6 and 7, RVG fee rules. BRAK 2026 and Destatis 2025 figures |
 | New country page, general (no personal injury claims) | /law-firm-marketing/uae | law firm marketing uae | Media Regulation Decree-Law 55 of 2023, TDRA, DIFC Courts code of conduct. Each firm checks its own conduct rules; onshore legal profession rules not summarised (sources not reachable) |
 | Shared | All 5 | | Results labelled as US campaigns; pricing without per-lead price; "Law firm marketing in other countries" cross-links; /law-firms hub International group; sitemap; llms.txt |
+
+## 2026-12-09: SEO Fix Plan of 9 Dec (owner asked to implement all of it now)
+
+Search Console baseline (1 Nov to 9 Dec 2026): 5 clicks, 2,813 impressions, average position 56.7.
+
+| Change | Page | Target keyword | Before | After |
+|---|---|---|---|---|
+| Title and description | /law-firm-marketing | law firm marketing, lawyer marketing agency | "Law Firm Marketing Agency for PI Firms" | "Law Firm Marketing Agency for Personal Injury Firms" |
+| Title and description | /personal-injury-marketing | personal injury marketing agency | "Personal Injury Lawyer Marketing" | "Personal Injury Marketing Agency for Lawyers" |
+| 3 FAQs from the brief (40 to 60 words, FAQPage schema) | /mass-tort-leads | mass tort leads | No cost, exclusivity or states FAQ | "How much do mass tort leads cost?", "Are the mass tort leads exclusive?", "Which states do you cover?" No cost figures invented |
+| Car accident and MVA section | /personal-injury-lead-generation | personal injury leads | Car and MVA only mentioned in passing | Section with the published MVA results and links to /car-accident-leads, /exclusive-mva-leads and the MVA cost article |
+
+Checked, no change needed: every roofing query in Search Console comes from old roofing URLs that already 301 to Roofing Systems; the sitemap holds 58 URLs, all 200, read by Google today with 0 errors; no broken internal links; every money page has 59 or more internal links.
+
+Not followed from the plan, to avoid keyword cannibalisation: "facebook ads for lawyers" and "facebook ads for law firms" stay on /facebook-ads-for-lawyers, not the home page; "law firm advertising" stays on /law-firm-advertising; "car accident leads" stays on /car-accident-leads. /mass-tort-leads already existed, so it was extended, not rebuilt.
