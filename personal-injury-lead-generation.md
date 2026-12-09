@@ -84,6 +84,15 @@ Each lead answers these questions on the form, so your intake team knows the cas
 - Who was at fault, in their own words
 - Whether they already have a lawyer
 - A verified phone number and the best time to call
+Car accident and MVA leads
+## Car accident and MVA leads
+Motor vehicle accident (MVA) cases run as their own campaign, separate from slip and fall or workplace injuries. The ad speaks to people hurt in a crash, and the form asks when the accident happened, what injuries they have, whether they have seen a doctor and whether they already have a lawyer.
+Our published MVA results come from campaigns in each firm's own ad account: 76 MVA leads in 5 days and 203 MVA leads in 21 days. Past results do not guarantee future results.
+For the full detail, see [car accident leads](https://www.scalewithads.us/car-accident-leads) , [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) and [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) .
+- A separate campaign for car, truck and motorcycle accidents
+- Questions on accident date, injuries, treatment and representation
+- Phone verified before intake
+- Reported from lead to signed case
 Pricing model
 ## How you pay
 - No per-lead price: you pay Meta directly for ad spend in your firm's own ad account.

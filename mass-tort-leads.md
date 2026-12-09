@@ -132,6 +132,9 @@ A mass tort lead is a person who may qualify for a specific mass tort, such as a
 1. Define the case criteria with the firm. 2. Run ads to people who may qualify. 3. Screen each claimant on product use, dates, diagnosis and representation. 4. Verify the phone number. 5. Send qualified claimants to intake in real time.
 It is the process of finding people who may qualify for a specific mass tort and screening them against the case criteria before they reach a law firm's intake team.
 No. In a class action, one lawsuit represents the whole group. In a mass tort, each claimant has an individual case, although the cases are often handled together.
+There is no per-lead price. Your firm pays Meta directly for ad spend in its own ad account, plus our management fee, scoped on the strategy call around your tort, target states and budget. We have not published mass tort cost figures yet, and we report cost per lead and cost per signed retainer for every campaign.
+Yes. Claimants come from ads in your firm's own ad account and go only to your firm. They are never shared or resold to other firms, and your firm owns the ads, landing pages and claimant data, so the campaign keeps working for you if we stop working together.
+Campaigns can run in any US state where your firm takes cases. Target states are agreed with your team in the criteria workshop, and the state each claimant lives in is checked in the screening questionnaire, so claimants from states outside your list are filtered out before they reach intake.
 Claimants answer questions on product use, exposure dates, diagnosis and representation. Only those who match your criteria are sent to intake.
 ## Get mass tort claimants screened to your criteria
 - A campaign plan for your tort and target states

@@ -1405,6 +1405,15 @@ Each lead answers these questions on the form, so your intake team knows the cas
 - Who was at fault, in their own words
 - Whether they already have a lawyer
 - A verified phone number and the best time to call
+Car accident and MVA leads
+## Car accident and MVA leads
+Motor vehicle accident (MVA) cases run as their own campaign, separate from slip and fall or workplace injuries. The ad speaks to people hurt in a crash, and the form asks when the accident happened, what injuries they have, whether they have seen a doctor and whether they already have a lawyer.
+Our published MVA results come from campaigns in each firm's own ad account: 76 MVA leads in 5 days and 203 MVA leads in 21 days. Past results do not guarantee future results.
+For the full detail, see [car accident leads](https://www.scalewithads.us/car-accident-leads) , [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) and [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) .
+- A separate campaign for car, truck and motorcycle accidents
+- Questions on accident date, injuries, treatment and representation
+- Phone verified before intake
+- Reported from lead to signed case
 Pricing model
 ## How you pay
 - No per-lead price: you pay Meta directly for ad spend in your firm's own ad account.
@@ -2291,6 +2300,9 @@ A mass tort lead is a person who may qualify for a specific mass tort, such as a
 1. Define the case criteria with the firm. 2. Run ads to people who may qualify. 3. Screen each claimant on product use, dates, diagnosis and representation. 4. Verify the phone number. 5. Send qualified claimants to intake in real time.
 It is the process of finding people who may qualify for a specific mass tort and screening them against the case criteria before they reach a law firm's intake team.
 No. In a class action, one lawsuit represents the whole group. In a mass tort, each claimant has an individual case, although the cases are often handled together.
+There is no per-lead price. Your firm pays Meta directly for ad spend in its own ad account, plus our management fee, scoped on the strategy call around your tort, target states and budget. We have not published mass tort cost figures yet, and we report cost per lead and cost per signed retainer for every campaign.
+Yes. Claimants come from ads in your firm's own ad account and go only to your firm. They are never shared or resold to other firms, and your firm owns the ads, landing pages and claimant data, so the campaign keeps working for you if we stop working together.
+Campaigns can run in any US state where your firm takes cases. Target states are agreed with your team in the criteria workshop, and the state each claimant lives in is checked in the screening questionnaire, so claimants from states outside your list are filtered out before they reach intake.
 Claimants answer questions on product use, exposure dates, diagnosis and representation. Only those who match your criteria are sent to intake.
 ## Get mass tort claimants screened to your criteria
 - A campaign plan for your tort and target states
@@ -2307,7 +2319,7 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/personal-injury-marketing
-Title: Personal Injury Lawyer Marketing | Scale With Ads
+Title: Personal Injury Marketing Agency for Lawyers | Scale With Ads
 
 [Book Call](https://www.scalewithads.us/contact)
 For personal injury law firms
@@ -2425,7 +2437,7 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing
-Title: Law Firm Marketing Agency for PI Firms | Scale With Ads
+Title: Law Firm Marketing Agency for Personal Injury Firms | Scale With Ads
 
 [Book Call](https://www.scalewithads.us/contact)
 Law firm marketing agency

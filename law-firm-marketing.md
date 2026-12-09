@@ -1,6 +1,6 @@
 ---
-title: "Law Firm Marketing Agency for PI Firms | Scale With Ads"
-description: "Law firm marketing built around signed cases: Meta ads, screened leads, intake follow-up and honest reporting for personal injury and other law firms."
+title: "Law Firm Marketing Agency for Personal Injury Firms | Scale With Ads"
+description: "A law firm marketing agency for personal injury lawyers: Meta ads in your own ad account, screened leads, fast intake follow-up and reporting on signed cases."
 url: https://www.scalewithads.us/law-firm-marketing
 ---
 
