@@ -266,3 +266,14 @@ Pages changed in the last 7 days were left alone: /services (26 Nov, due 3 Dec) 
 | Training cards lagged while scrolling | Homepage training library | CSS transition fought the scroll animation | Transition removed |
 | Legal leads band removed | Homepage | "Lead generation for law firms" cards and market links | Removed; content moved to /law-firms |
 | New hub page | /law-firms | No page | "Meta Ads Agency for Law Firms": answer block, facts at a glance, 33 linked pages in 4 groups (services, case leads, markets, guides and tools), order of work, vendor vs agency table, 3 published results, 6 FAQs, lead form. CollectionPage, ItemList, FAQPage, BreadcrumbList schema. Linked from the Services menu, footer, sitemap and llms.txt |
+
+## 2026-12-09: International phase 1, five country pages (owner request)
+
+| Change | Page | Target keyword | Notes |
+|---|---|---|---|
+| New country page | /law-firm-marketing/uk | law firm marketing uk | SRA Code 8.8 and 8.9, December 2024 warning notice, LASPO referral fee ban (management fee, no per-lead price), SRA badge, CAP Code. SRA, DfT and OIC figures |
+| New country page | /law-firm-marketing/australia | law firm marketing australia | ASCR rule 36, NSW and Queensland personal injury advertising limits, Australian Consumer Law. National Profile of Solicitors 2024 figures |
+| New country page | /law-firm-marketing/canada | law firm marketing canada | FLSC Model Code, LSO and LSBC marketing rules. FLSC 2025 and Transport Canada 2023 figures |
+| New country page (English) | /law-firm-marketing/germany | law firm marketing germany | BRAO 43b, BORA 6 and 7, RVG fee rules. BRAK 2026 and Destatis 2025 figures |
+| New country page, general (no personal injury claims) | /law-firm-marketing/uae | law firm marketing uae | Media Regulation Decree-Law 55 of 2023, TDRA, DIFC Courts code of conduct. Each firm checks its own conduct rules; onshore legal profession rules not summarised (sources not reachable) |
+| Shared | All 5 | | Results labelled as US campaigns; pricing without per-lead price; "Law firm marketing in other countries" cross-links; /law-firms hub International group; sitemap; llms.txt |
