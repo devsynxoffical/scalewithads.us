@@ -12,7 +12,7 @@ export const INTL_SIBLINGS = { title: "Law firm marketing in other countries", l
 
 /** Pricing points for country pages: same model as the US, no per-lead fees. */
 export const INTL_PRICING = [
-  "No per-lead price: your firm pays Meta directly for ad spend in its own ad account, in your own currency.",
+  "No per-lead price: your firm pays Meta directly for ad spend in its own ad account, billed in the currency your firm sets.",
   "Plus our management fee, scoped on the strategy call based on your practice areas, regions and budget.",
   "Leads are never shared or resold, and your firm owns the ads, pages and lead data.",
   "We report cost per lead and cost per signed client, so you can compare us with any other source.",
