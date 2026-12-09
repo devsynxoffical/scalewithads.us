@@ -20,7 +20,7 @@ export type CityPageConfig = {
   /** Place name shown in headings, e.g. "Los Angeles" or "Texas". */
   place: string;
   /** Schema type for areaServed. */
-  placeType: "City" | "State";
+  placeType: "City" | "State" | "Country";
   /** State name for a city page; omitted on state pages. */
   state?: string;
   /** Breadcrumb trail after Home, e.g. [["Law Firm Marketing", "/law-firm-marketing"], ["Texas", "/law-firm-marketing/texas"], ["Dallas", path]]. */
@@ -38,6 +38,20 @@ export type CityPageConfig = {
   nearby: { title: string; intro: string; places: string[] };
   links: { label: string; href: string }[];
   faqs: Faq[];
+  /** Name of the regulator for the closing text, e.g. "the SRA". Defaults to "your state bar". */
+  regulator?: string;
+  /** Replaces the US state bar note under the lead forms. */
+  formNote?: string;
+  /** Replaces the default pricing points. */
+  pricing?: string[];
+  /** Hide the US cost per lead table (international pages). */
+  hideCostTable?: boolean;
+  /** Heading for the published results block. */
+  proofTitle?: string;
+  /** Heading for the case type cards. */
+  caseTitle?: [string, string];
+  /** Sibling location links, replaces the US city list. */
+  siblings?: { title: string; links: [string, string][] };
 };
 
 const H2 = "text-3xl sm:text-5xl font-black text-stone-950 tracking-tight uppercase font-hero leading-[1.05]";
@@ -56,8 +70,10 @@ const CITY_LINKS: [string, string][] = [
 
 export function CityPage({ c }: { c: CityPageConfig }) {
   const area = c.placeType === "City"
-    ? { "@type": "City", name: c.place, containedInPlace: { "@type": "State", name: c.state } }
-    : { "@type": "State", name: c.place };
+    ? { "@type": "City", name: c.place, containedInPlace: { "@type": c.state ? "State" : "Country", name: c.state } }
+    : { "@type": c.placeType, name: c.place };
+  const formNote = c.formNote ?? LEGAL_FORM_NOTE;
+  const siblings = c.siblings ?? { title: "Law firm marketing in other areas", links: CITY_LINKS };
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans selection:bg-purple-200 selection:text-purple-950">
       <JsonLd
@@ -93,7 +109,7 @@ export function CityPage({ c }: { c: CityPageConfig }) {
             <p className="mt-6 text-[16px] sm:text-lg font-medium text-stone-700 max-w-2xl mx-auto lg:mx-0 leading-relaxed">{c.intro}</p>
           </div>
           <LeadForm industry={`Law firm marketing (${c.place})`} title={`Get a plan for your ${c.place} firm`} companyLabel="Law firm" submitLabel="Get my campaign plan"
-            subtitle={`Tell us about your firm. We'll reply within one business day with a campaign plan for your market. ${LEGAL_FORM_NOTE}`} />
+            subtitle={`Tell us about your firm. We'll reply within one business day with a campaign plan for your market. ${formNote}`} />
         </div>
       </section>
 
@@ -158,7 +174,7 @@ export function CityPage({ c }: { c: CityPageConfig }) {
         <div className="max-w-6xl mx-auto">
           <div className="max-w-3xl">
             <span className={CHIP}>Case types</span>
-            <h2 className={`mt-5 ${H2}`}>Case types that convert in <span className="animate-purple-gradient font-hero">{c.place}</span></h2>
+            <h2 className={`mt-5 ${H2}`}>{c.caseTitle ? c.caseTitle[0] : "Case types that convert in"} <span className="animate-purple-gradient font-hero">{c.caseTitle ? c.caseTitle[1] : c.place}</span></h2>
             <p className={P}>{c.caseIntro}</p>
           </div>
           <div className="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -173,7 +189,7 @@ export function CityPage({ c }: { c: CityPageConfig }) {
         </div>
       </section>
 
-      <LegalProofSection title="Real legal campaign results (national)" subtitle={c.proofIntro} />
+      <LegalProofSection title={c.proofTitle ?? "Real legal campaign results (national)"} subtitle={c.proofIntro} />
 
       {/* Approach */}
       <section className="py-20 sm:py-24 px-4 md:px-8 bg-white border-y border-stone-200">
@@ -184,7 +200,7 @@ export function CityPage({ c }: { c: CityPageConfig }) {
         </div>
       </section>
 
-      <PricingBlock items={LEGAL_PRICING} showCostTable />
+      <PricingBlock items={c.pricing ?? LEGAL_PRICING} showCostTable={!c.hideCostTable} />
 
       {/* Nearby */}
       <section className="py-16 sm:py-20 px-4 md:px-8 bg-white border-y border-stone-200">
@@ -205,9 +221,9 @@ export function CityPage({ c }: { c: CityPageConfig }) {
                 </li>
               ))}
             </ul>
-            <h3 className="mt-8 text-lg font-black text-stone-950 uppercase font-hero">Law firm marketing in other areas</h3>
+            <h3 className="mt-8 text-lg font-black text-stone-950 uppercase font-hero">{siblings.title}</h3>
             <ul className="mt-3 flex flex-wrap gap-2">
-              {CITY_LINKS.filter(([, href]) => href !== c.path).map(([label, href]) => (
+              {siblings.links.filter(([, href]) => href !== c.path).map(([label, href]) => (
                 <li key={href}>
                   <Link href={href} className="inline-block rounded-full border border-stone-200 bg-white px-4 py-2 text-sm font-bold text-stone-800 hover:border-purple-400 hover:text-purple-700">
                     {label}
@@ -227,10 +243,10 @@ export function CityPage({ c }: { c: CityPageConfig }) {
           <div>
             <ShieldCheck className="w-10 h-10 text-purple-300" />
             <h2 className="mt-5 text-3xl sm:text-5xl font-black tracking-tight uppercase font-hero leading-[1.05]">Get a campaign plan for {c.place}</h2>
-            <p className="mt-5 text-[16px] sm:text-lg text-purple-100 leading-relaxed">We review your case types, your market and what your state bar allows before we write a single ad. Past results do not guarantee future results.</p>
+            <p className="mt-5 text-[16px] sm:text-lg text-purple-100 leading-relaxed">We review your case types, your market and what {c.regulator ?? "your state bar"} allows before we write a single ad. Past results do not guarantee future results.</p>
           </div>
           <LeadForm industry={`Law firm marketing (${c.place})`} title="Request your campaign plan" companyLabel="Law firm" submitLabel="Send my request"
-            subtitle={`Tell us about your firm. We reply within one business day with a plan for your market. ${LEGAL_FORM_NOTE}`} />
+            subtitle={`Tell us about your firm. We reply within one business day with a plan for your market. ${formNote}`} />
         </div>
       </section>
 

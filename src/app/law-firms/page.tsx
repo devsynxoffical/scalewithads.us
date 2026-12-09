@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ArrowRight, ArrowUpRight, BookOpen, Briefcase, CheckCircle2, MapPin, Scale, ShieldCheck } from "lucide-react";
+import { ArrowRight, ArrowUpRight, BookOpen, Briefcase, CheckCircle2, Globe, MapPin, Scale, ShieldCheck } from "lucide-react";
 import { FloatingNavbar } from "@/components/redesign/FloatingNavbar";
 import { FaqSection } from "@/components/redesign/FaqSection";
 import { EditorialFooter } from "@/components/redesign/EditorialFooter";
@@ -73,6 +73,20 @@ const GROUPS: Group[] = [
       { title: "Chicago", text: "Law firm marketing in Chicago, IL.", href: "/law-firm-marketing/chicago-il" },
       { title: "Los Angeles", text: "Law firm marketing in Los Angeles, CA.", href: "/law-firm-marketing/los-angeles-ca" },
       { title: "Philadelphia", text: "Law firm marketing in Philadelphia, PA.", href: "/law-firm-marketing/philadelphia-pa" },
+    ],
+  },
+  {
+    id: "international",
+    icon: Globe,
+    eyebrow: "International",
+    title: "Law firm marketing outside the US",
+    intro: "The US is our main market. These pages cover the advertising rules and markets for firms in other countries.",
+    items: [
+      { title: "United Kingdom", text: "SRA publicity rules, the referral fee ban and how Meta ads fit.", href: "/law-firm-marketing/uk" },
+      { title: "Australia", text: "Uniform Law, Queensland limits and state by state differences.", href: "/law-firm-marketing/australia" },
+      { title: "Canada", text: "Law society marketing rules and provincial differences.", href: "/law-firm-marketing/canada" },
+      { title: "Germany", text: "BRAO and BORA advertising rules for German firms.", href: "/law-firm-marketing/germany" },
+      { title: "UAE", text: "Advertising for law firms in Dubai and across the UAE.", href: "/law-firm-marketing/uae" },
     ],
   },
   {
@@ -206,7 +220,7 @@ export default function LawFirmsHubPage() {
                 </Link>
               </div>
               <nav aria-label="On this page" className="mt-10 flex flex-wrap gap-x-5 gap-y-2 text-sm font-semibold text-stone-600">
-                {[["#at-a-glance", "At a glance"], ["#services", "Services"], ["#case-leads", "Case leads"], ["#markets", "Markets"], ["#guides", "Guides and tools"], ["#results", "Results"], ["#faq", "FAQ"]].map(([h, l]) => (
+                {[["#at-a-glance", "At a glance"], ["#services", "Services"], ["#case-leads", "Case leads"], ["#markets", "Markets"], ["#international", "International"], ["#guides", "Guides and tools"], ["#results", "Results"], ["#faq", "FAQ"]].map(([h, l]) => (
                   <a key={h} href={h} className="hover:text-purple-700">{l}</a>
                 ))}
               </nav>
