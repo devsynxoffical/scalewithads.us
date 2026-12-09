@@ -294,6 +294,24 @@ export default function PersonalInjuryLeadGenerationPage() {
         ]}
       />
 
+      <GuideBlock
+        g={{
+          eyebrow: "Car accident and MVA leads",
+          title: ["Car accident and", "MVA leads"],
+          paras: [
+            "Motor vehicle accident (MVA) cases run as their own campaign, separate from slip and fall or workplace injuries. The ad speaks to people hurt in a crash, and the form asks when the accident happened, what injuries they have, whether they have seen a doctor and whether they already have a lawyer.",
+            "Our published MVA results come from campaigns in each firm's own ad account: 76 MVA leads in 5 days and 203 MVA leads in 21 days. Past results do not guarantee future results.",
+            <>For the full detail, see <Link href="/car-accident-leads" className="font-bold text-purple-700 underline underline-offset-4">car accident leads</Link>, <Link href="/exclusive-mva-leads" className="font-bold text-purple-700 underline underline-offset-4">exclusive MVA leads</Link> and <Link href="/blog/how-much-do-mva-leads-cost" className="font-bold text-purple-700 underline underline-offset-4">how much MVA leads cost</Link>.</>,
+          ],
+          list: [
+            "A separate campaign for car, truck and motorcycle accidents",
+            "Questions on accident date, injuries, treatment and representation",
+            "Phone verified before intake",
+            "Reported from lead to signed case",
+          ],
+        }}
+      />
+
       <PricingBlock items={LEGAL_PRICING} showCostTable />
 
       {/* 4. Exclusive vs shared */}

@@ -8,9 +8,9 @@ const PATH = "/personal-injury-marketing";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Personal Injury Lawyer Marketing | Scale With Ads",
+  title: "Personal Injury Marketing Agency for Lawyers | Scale With Ads",
   description:
-    "Personal injury lawyer marketing built on Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with real results.",
+    "A personal injury marketing agency for lawyers: Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with published results.",
   path: PATH,
 });
 
