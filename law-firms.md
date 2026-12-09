@@ -59,6 +59,14 @@ Local pages for the states and cities we write about in detail.
 - [Chicago Law firm marketing in Chicago, IL. Read](https://www.scalewithads.us/law-firm-marketing/chicago-il)
 - [Los Angeles Law firm marketing in Los Angeles, CA. Read](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [Philadelphia Law firm marketing in Philadelphia, PA. Read](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+International
+## Law firm marketing outside the US
+The US is our main market. These pages cover the advertising rules and markets for firms in other countries.
+- [United Kingdom SRA publicity rules, the referral fee ban and how Meta ads fit. Read](https://www.scalewithads.us/law-firm-marketing/uk)
+- [Australia Uniform Law, Queensland limits and state by state differences. Read](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Canada Law society marketing rules and provincial differences. Read](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Germany BRAO and BORA advertising rules for German firms. Read](https://www.scalewithads.us/law-firm-marketing/germany)
+- [UAE Advertising for law firms in Dubai and across the UAE. Read](https://www.scalewithads.us/law-firm-marketing/uae)
 Guides and tools
 ## Guides, comparisons and tools
 Free resources for comparing lead sources and planning budgets.
