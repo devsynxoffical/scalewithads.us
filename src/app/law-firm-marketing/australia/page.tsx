@@ -10,7 +10,6 @@ const NSW_ADS = "https://www.lawsociety.com.au/practising-law-in-NSW/ethics-and-
 const QLD_PIPA = "https://www.legislation.qld.gov.au/view/whole/html/inforce/current/act-2002-024";
 const QLS_PI = "https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/rules-resources/what-are-the-rules-about-advertising-for-personal-injury-work";
 const QLS_GENERAL = "https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/rules-resources/what-are-the-rules-about-solicitors-advertising-generally";
-const QLS_NWNF = "https://www.qls.com.au/practising-law-in-qld/ethics/australian-solicitors-conduct-rules/rules-resources/can-i-advertise-no-win-no-fee";
 const PROFILE = "https://www.lawsociety.com.au/sites/default/files/2025-06/2024%20National%20Profile%20of%20Solicitors%20-%20Final.pdf";
 const NSW_STATS = "https://www.lawsociety.com.au/sites/default/files/2026-07/202606%20Practising%20Solicitor%20Statistics%20-%20Jun%202026.pdf";
 
