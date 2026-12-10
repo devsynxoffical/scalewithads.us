@@ -177,6 +177,12 @@ export function EditorialFooter() {
                   <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
                 </a>
                 <a
+                  href="mailto:hello@scalewithads.us"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors break-all"
+                >
+                  <span>hello@scalewithads.us</span>
+                </a>
+                <a
                   href="https://wa.me/918287782334?text=Hi%2C%20I%20would%20like%20to%20learn%20more%20about%20ScaleWithAds"
                   target="_blank"
                   rel="noopener noreferrer"
