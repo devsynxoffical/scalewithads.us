@@ -126,8 +126,9 @@ export function LeadForm({
 
       {state === "error" && (
         <p role="alert" className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
-          {error} You can also <Link href="/contact" className="underline">book a call</Link> or{" "}
-          <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="underline">message us on WhatsApp</a>.
+          {error} You can also <Link href="/contact" className="underline">book a call</Link>,{" "}
+          <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="underline">message us on WhatsApp</a>, or email{" "}
+          <a href="mailto:hello@scalewithads.us" className="underline">hello@scalewithads.us</a>.
         </p>
       )}
 

@@ -87,11 +87,13 @@ export const SITE_JSONLD = {
       ],
       // Published on every page as the WhatsApp contact number.
       telephone: "+91-82877-82334",
+      email: "hello@scalewithads.us",
       areaServed: { "@type": "Country", name: "United States" },
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales",
         telephone: "+91-82877-82334",
+        email: "hello@scalewithads.us",
         url: `${SITE_URL}/contact`,
         availableLanguage: ["English"],
         areaServed: "US",

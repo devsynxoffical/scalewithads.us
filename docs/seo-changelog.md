@@ -292,3 +292,10 @@ Search Console baseline (1 Nov to 9 Dec 2026): 5 clicks, 2,813 impressions, aver
 Checked, no change needed: every roofing query in Search Console comes from old roofing URLs that already 301 to Roofing Systems; the sitemap holds 58 URLs, all 200, read by Google today with 0 errors; no broken internal links; every money page has 59 or more internal links.
 
 Not followed from the plan, to avoid keyword cannibalisation: "facebook ads for lawyers" and "facebook ads for law firms" stay on /facebook-ads-for-lawyers, not the home page; "law firm advertising" stays on /law-firm-advertising; "car accident leads" stays on /car-accident-leads. /mass-tort-leads already existed, so it was extended, not rebuilt.
+
+## 2026-12-10: Business email added, form leads emailed (owner request)
+
+| Change | Where | Before | After |
+|---|---|---|---|
+| Business email hello@scalewithads.us | Footer on every page, contact page, form error message, Organization schema (email and contactPoint), AI guide file and agent facts | No email published (old unused config had a wrong .com address) | Email shown and linked everywhere |
+| Form submissions emailed | Every lead form (contact page and all service pages) | Server had no mail settings, so leads were only saved to a private log | Every lead is emailed to hello@scalewithads.us (reply goes straight to the lead), and still saved to the log |

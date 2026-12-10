@@ -3,7 +3,7 @@ export const site = {
   legalName: "Million Dollar Media",
   url: "https://scalewithads.com",
   bookCallUrl: "/contact",
-  email: "hello@scalewithads.com",
+  email: "hello@scalewithads.us",
   phone: "+1 (800) 555-0148",
   founded: 2013,
   location: {
