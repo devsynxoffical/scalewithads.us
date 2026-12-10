@@ -299,3 +299,9 @@ Not followed from the plan, to avoid keyword cannibalisation: "facebook ads for 
 |---|---|---|---|
 | Business email hello@scalewithads.us | Footer on every page, contact page, form error message, Organization schema (email and contactPoint), AI guide file and agent facts | No email published (old unused config had a wrong .com address) | Email shown and linked everywhere |
 | Form submissions emailed | Every lead form (contact page and all service pages) | Server had no mail settings, so leads were only saved to a private log | Every lead is emailed to hello@scalewithads.us (reply goes straight to the lead), and still saved to the log |
+
+## 2026-12-10: Google Analytics 4 installed (owner supplied)
+
+| Change | Where | Before | After |
+|---|---|---|---|
+| GA4 tag G-BM6JX1VG9F (property 568937958) | Every page | Tag code present but no ID, so GA4 never loaded | GA4 loads on every page; existing events (generate_lead, book_call_click, whatsapp_click, booking_calendar_interact) now reach GA4, plus new email_click |

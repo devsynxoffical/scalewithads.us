@@ -6,15 +6,17 @@ import { useEffect } from "react";
 /**
  * GA4 + lead-intent events.
  *
- * GA4 loads only when NEXT_PUBLIC_GA_ID is set (e.g. "G-XXXXXXX" in Vercel env vars).
+ * GA4 property 568937958 (scalewithads.us), measurement ID G-BM6JX1VG9F (owner supplied 10 Dec 2026).
+ * NEXT_PUBLIC_GA_ID overrides it if set.
  * Events are always pushed to window.dataLayer, so Google Tag Manager can use them too.
  *
  * Events (mark book_call_click and booking_calendar_interact as key events in GA4):
  * - book_call_click            click on any link to the booking page (/contact)
  * - whatsapp_click             click on a wa.me link
+ * - email_click                click on the hello@scalewithads.us link
  * - booking_calendar_interact  visitor clicks into the Google booking calendar iframe
  */
-const GA_ID = process.env.NEXT_PUBLIC_GA_ID;
+const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-BM6JX1VG9F";
 
 type DL = { dataLayer?: unknown[]; gtag?: (...args: unknown[]) => void };
 
@@ -38,6 +40,7 @@ export function Analytics() {
       };
       if (/^\/contact(\b|[?#]|$)/.test(href) || /scalewithads\.us\/contact/.test(href)) track("book_call_click", params);
       else if (/wa\.me\//.test(href)) track("whatsapp_click", params);
+      else if (/^mailto:/.test(href)) track("email_click", params);
     };
 
     // Clicking into a cross-origin iframe blurs the window and focuses the iframe.
