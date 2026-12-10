@@ -47,10 +47,10 @@ if ($lead['name'] === '' || !filter_var($lead['email'], FILTER_VALIDATE_EMAIL) |
 @file_put_contents(__DIR__ . '/leads.log', json_encode($lead + ['at' => gmdate('c')]) . PHP_EOL, FILE_APPEND | LOCK_EX);
 
 $cfg = file_exists(__DIR__ . '/config.php') ? (include __DIR__ . '/config.php') : [];
-$to = array_filter(array_map('trim', explode(',', $cfg['LEAD_EMAIL_TO'] ?? '')));
-if (!$to) out(200, ['ok' => true, 'emailed' => false]);
+// Leads go to the published business inbox unless config.php names another address.
+$to = array_filter(array_map('trim', explode(',', ($cfg['LEAD_EMAIL_TO'] ?? '') ?: 'hello@scalewithads.us')));
 
-$from = $cfg['LEAD_EMAIL_FROM'] ?? 'Scale With Ads <leads@scalewithads.us>';
+$from = $cfg['LEAD_EMAIL_FROM'] ?? 'Scale With Ads <hello@scalewithads.us>';
 $labels = ['name' => 'Name', 'company' => 'Company / firm', 'email' => 'Email', 'phone' => 'Phone', 'budget' => 'Monthly ad budget', 'industry' => 'Industry', 'message' => 'Message', 'page' => 'Page'];
 $rows = '';
 foreach ($labels as $k => $label) {
