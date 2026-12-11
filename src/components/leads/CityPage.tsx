@@ -1,3 +1,4 @@
+import { US_LINKS } from "@/lib/locations";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { ArrowRight, CheckCircle2, ExternalLink, Gavel, MapPin, ShieldCheck } from "lucide-react";
@@ -59,14 +60,8 @@ const CHIP = "inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-purple-
 const P = "mt-5 text-[16px] sm:text-lg text-stone-600 leading-relaxed";
 
 /** Law firm marketing page for one state or city: answer, state bar rules, local market facts with sources, case types, proof, pricing and FAQ. */
-/** Every location page, so each city links to the others. */
-const CITY_LINKS: [string, string][] = [
-  ["Florida", "/law-firm-marketing/florida"],
-  ["Miami", "/law-firm-marketing/miami-fl"],
-  ["Chicago", "/law-firm-marketing/chicago-il"],
-  ["Los Angeles", "/law-firm-marketing/los-angeles-ca"],
-  ["Philadelphia", "/law-firm-marketing/philadelphia-pa"],
-];
+/** Every US location page, so each city links to the others. */
+const CITY_LINKS: [string, string][] = US_LINKS;
 
 export function CityPage({ c }: { c: CityPageConfig }) {
   const area = c.placeType === "City"
