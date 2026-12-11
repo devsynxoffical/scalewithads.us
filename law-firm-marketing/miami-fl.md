@@ -106,10 +106,19 @@ Hialeah, Miami Beach, Coral Gables, Doral, Homestead, Kendall, Miami Gardens, No
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 ### Law firm marketing in other areas
-- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
-- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
+- [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
+- [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
+- [San Antonio](https://www.scalewithads.us/law-firm-marketing/san-antonio-tx)
+- [California](https://www.scalewithads.us/law-firm-marketing/california)
 - [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [San Diego](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
+- [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Orlando](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
+- [Tampa](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
+- [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
 - [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+- [Pittsburgh](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
 Miami law firm marketing FAQ
 ## Questions from Miami firms.
 Yes. Spanish-language ads follow the same Florida Bar rules as English ones, including starting with the word for advertisement, naming the responsible firm and avoiding predictions of results. Your firm files and approves each version.

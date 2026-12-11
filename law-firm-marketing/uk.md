@@ -99,6 +99,8 @@ London, Manchester, Birmingham, Leeds, Liverpool, Bristol, Sheffield, Newcastle 
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Pay per lead explained](https://www.scalewithads.us/pay-per-lead-for-attorneys)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
+- [London law firm marketing](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester law firm marketing](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
 ### Law firm marketing in other countries
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)

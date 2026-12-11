@@ -106,10 +106,19 @@ the Loop, North Side, South Side, West Side, Evanston, Oak Park, Cicero, Napervi
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 ### Law firm marketing in other areas
+- [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
+- [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
+- [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
+- [San Antonio](https://www.scalewithads.us/law-firm-marketing/san-antonio-tx)
+- [California](https://www.scalewithads.us/law-firm-marketing/california)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [San Diego](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
 - [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
 - [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
-- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Orlando](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
+- [Tampa](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
 - [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+- [Pittsburgh](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
 Chicago law firm marketing FAQ
 ## Questions from Chicago firms.
 Yes. Illinois lawyers can advertise on Facebook, but ads must not be false or misleading and must include the name and office address of at least one responsible lawyer or law firm.

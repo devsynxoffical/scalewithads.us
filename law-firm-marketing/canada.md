@@ -99,6 +99,8 @@ Toronto, Vancouver, Montreal, Calgary, Edmonton, Ottawa, Winnipeg, Mississauga, 
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [Cost per case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator)
+- [Toronto law firm marketing](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver law firm marketing](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 ### Law firm marketing in other countries
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)

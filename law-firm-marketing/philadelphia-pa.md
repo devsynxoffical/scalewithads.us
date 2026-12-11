@@ -90,11 +90,21 @@ Center City, North Philadelphia, South Philadelphia, West Philadelphia, Northeas
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Pittsburgh law firm marketing](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
 ### Law firm marketing in other areas
+- [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
+- [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
+- [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
+- [San Antonio](https://www.scalewithads.us/law-firm-marketing/san-antonio-tx)
+- [California](https://www.scalewithads.us/law-firm-marketing/california)
+- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [San Diego](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
 - [Florida](https://www.scalewithads.us/law-firm-marketing/florida)
 - [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Orlando](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
+- [Tampa](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
 - [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
-- [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [Pittsburgh](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
 Philadelphia law firm marketing FAQ
 ## Questions from Philadelphia firms.
 Yes. Pennsylvania lawyers can advertise on Facebook, but ads must follow Rules 7.1 to 7.3, including the ban on misleading claims and the requirement to disclose the office location and a responsible lawyer or firm.

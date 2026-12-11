@@ -99,6 +99,7 @@ Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast, Canberra, Newcastle, H
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [Cost per case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator)
+- [Sydney law firm marketing](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
 ### Law firm marketing in other countries
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)

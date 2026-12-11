@@ -51,22 +51,36 @@ Each case type runs as its own campaign with its own screening questions.
 - [Slip and fall leads Premises injury inquiries screened on where and when. Read](https://www.scalewithads.us/slip-and-fall-leads)
 - [Workers comp leads Injured workers screened for work injury and claim status. Read](https://www.scalewithads.us/workers-comp-leads)
 - [Mass tort leads Claimants screened against your tort criteria. Read](https://www.scalewithads.us/mass-tort-leads)
-Markets
-## Law firm marketing by market
-Local pages for the states and cities we write about in detail.
-- [Florida Law firm marketing for Florida firms. Read](https://www.scalewithads.us/law-firm-marketing/florida)
-- [Miami Law firm marketing in Miami, FL. Read](https://www.scalewithads.us/law-firm-marketing/miami-fl)
-- [Chicago Law firm marketing in Chicago, IL. Read](https://www.scalewithads.us/law-firm-marketing/chicago-il)
-- [Los Angeles Law firm marketing in Los Angeles, CA. Read](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
-- [Philadelphia Law firm marketing in Philadelphia, PA. Read](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+US markets
+## Law firm marketing by state and city
+Local pages for the states and cities we cover in detail, each with that state's lawyer advertising rules and official crash and attorney data.
+- [Texas Texas Disciplinary Rules, ad filing and statewide crash data Read](https://www.scalewithads.us/law-firm-marketing/texas)
+- [Houston Harris County crash and attorney data Read](https://www.scalewithads.us/law-firm-marketing/houston-tx)
+- [Dallas Dallas County crash and attorney data Read](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
+- [San Antonio Bexar County crash and attorney data Read](https://www.scalewithads.us/law-firm-marketing/san-antonio-tx)
+- [California California Rules 7.1 to 7.5 and statewide data Read](https://www.scalewithads.us/law-firm-marketing/california)
+- [Los Angeles California Rules 7.1 to 7.3 for LA firms Read](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
+- [San Diego San Diego County crash rankings Read](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
+- [Florida Florida Bar advertising rules and statewide crash data Read](https://www.scalewithads.us/law-firm-marketing/florida)
+- [Miami Miami-Dade County data Read](https://www.scalewithads.us/law-firm-marketing/miami-fl)
+- [Orlando Orange County crash data Read](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
+- [Tampa Hillsborough County crash data Read](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
+- [Chicago Illinois Rules 7.1 to 7.3 and Cook County data Read](https://www.scalewithads.us/law-firm-marketing/chicago-il)
+- [Philadelphia Pennsylvania rules and Philadelphia County data Read](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+- [Pittsburgh Pennsylvania Rule 7.2 and Allegheny attorney data Read](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
 International
 ## Law firm marketing outside the US
-The US is our main market. These pages cover the advertising rules and markets for firms in other countries.
-- [United Kingdom SRA publicity rules, the referral fee ban and how Meta ads fit. Read](https://www.scalewithads.us/law-firm-marketing/uk)
-- [Australia Uniform Law, Queensland limits and state by state differences. Read](https://www.scalewithads.us/law-firm-marketing/australia)
-- [Canada Law society marketing rules and provincial differences. Read](https://www.scalewithads.us/law-firm-marketing/canada)
-- [Germany BRAO and BORA advertising rules for German firms. Read](https://www.scalewithads.us/law-firm-marketing/germany)
-- [UAE Advertising for law firms in Dubai and across the UAE. Read](https://www.scalewithads.us/law-firm-marketing/uae)
+The US is our main market. These pages cover the advertising rules and markets for firms in other countries and their largest cities.
+- [United Kingdom SRA publicity rules and the referral fee ban Read](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London London road casualty data Read](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester Greater Manchester road casualty data Read](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
+- [Australia Uniform Law and state personal injury limits Read](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney NSW solicitor numbers and specialist rules Read](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
+- [Canada Law society marketing rules Read](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto Law Society of Ontario marketing and fee rules Read](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver BC contingency fee caps and marketing rules Read](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
+- [Germany BRAO and BORA advertising rules Read](https://www.scalewithads.us/law-firm-marketing/germany)
+- [UAE General page for Dubai and the UAE Read](https://www.scalewithads.us/law-firm-marketing/uae)
 Guides and tools
 ## Guides, comparisons and tools
 Free resources for comparing lead sources and planning budgets.
