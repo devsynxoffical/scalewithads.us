@@ -9,10 +9,11 @@ import { Breadcrumbs } from "@/components/seo/RelatedResources";
 import { LeadForm } from "@/components/leads/LeadForm";
 import { LEGAL_FORM_NOTE } from "@/components/leads/LegalLeadPage";
 import type { Faq } from "@/lib/faqs";
+import { INTL_LOCATIONS, US_LOCATIONS } from "@/lib/locations";
 import { SITE_URL, breadcrumbJsonLd, faqJsonLd, pageMeta, webPageJsonLd } from "@/lib/seo";
 
 const PATH = "/law-firms";
-const UPDATED = "2026-12-07";
+const UPDATED = "2026-12-11";
 const A = "font-semibold text-purple-700 underline decoration-purple-300 underline-offset-4 hover:decoration-purple-700";
 
 export const metadata: Metadata = pageMeta({
@@ -64,30 +65,18 @@ const GROUPS: Group[] = [
   {
     id: "markets",
     icon: MapPin,
-    eyebrow: "Markets",
-    title: "Law firm marketing by market",
-    intro: "Local pages for the states and cities we write about in detail.",
-    items: [
-      { title: "Florida", text: "Law firm marketing for Florida firms.", href: "/law-firm-marketing/florida" },
-      { title: "Miami", text: "Law firm marketing in Miami, FL.", href: "/law-firm-marketing/miami-fl" },
-      { title: "Chicago", text: "Law firm marketing in Chicago, IL.", href: "/law-firm-marketing/chicago-il" },
-      { title: "Los Angeles", text: "Law firm marketing in Los Angeles, CA.", href: "/law-firm-marketing/los-angeles-ca" },
-      { title: "Philadelphia", text: "Law firm marketing in Philadelphia, PA.", href: "/law-firm-marketing/philadelphia-pa" },
-    ],
+    eyebrow: "US markets",
+    title: "Law firm marketing by state and city",
+    intro: "Local pages for the states and cities we cover in detail, each with that state's lawyer advertising rules and official crash and attorney data.",
+    items: US_LOCATIONS.map((l) => ({ title: l.label, text: l.note, href: l.href })),
   },
   {
     id: "international",
     icon: Globe,
     eyebrow: "International",
     title: "Law firm marketing outside the US",
-    intro: "The US is our main market. These pages cover the advertising rules and markets for firms in other countries.",
-    items: [
-      { title: "United Kingdom", text: "SRA publicity rules, the referral fee ban and how Meta ads fit.", href: "/law-firm-marketing/uk" },
-      { title: "Australia", text: "Uniform Law, Queensland limits and state by state differences.", href: "/law-firm-marketing/australia" },
-      { title: "Canada", text: "Law society marketing rules and provincial differences.", href: "/law-firm-marketing/canada" },
-      { title: "Germany", text: "BRAO and BORA advertising rules for German firms.", href: "/law-firm-marketing/germany" },
-      { title: "UAE", text: "Advertising for law firms in Dubai and across the UAE.", href: "/law-firm-marketing/uae" },
-    ],
+    intro: "The US is our main market. These pages cover the advertising rules and markets for firms in other countries and their largest cities.",
+    items: INTL_LOCATIONS.map((l) => ({ title: l.label, text: l.note, href: l.href })),
   },
   {
     id: "guides",

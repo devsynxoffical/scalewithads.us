@@ -95,6 +95,7 @@ const config: CityPageConfig = {
     { label: "Workers comp leads", href: "/workers-comp-leads" },
     { label: "Personal injury lead generation", href: "/personal-injury-lead-generation" },
     { label: "Los Angeles law firm marketing", href: "/law-firm-marketing/los-angeles-ca" },
+    { label: "Pittsburgh law firm marketing", href: "/law-firm-marketing/pittsburgh-pa" },
   ],
   faqs: [
     { q: "Can Pennsylvania lawyers run Facebook ads?", a: "Yes. Pennsylvania lawyers can advertise on Facebook, but ads must follow Rules 7.1 to 7.3, including the ban on misleading claims and the requirement to disclose the office location and a responsible lawyer or firm." },

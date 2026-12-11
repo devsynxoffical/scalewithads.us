@@ -90,6 +90,8 @@ const config: CityPageConfig = {
     { label: "Car accident leads", href: "/car-accident-leads" },
     { label: "Exclusive MVA leads", href: "/exclusive-mva-leads" },
     { label: "Philadelphia law firm marketing", href: "/law-firm-marketing/philadelphia-pa" },
+    { label: "California law firm marketing", href: "/law-firm-marketing/california" },
+    { label: "San Diego law firm marketing", href: "/law-firm-marketing/san-diego-ca" },
   ],
   faqs: [
     { q: "Can Los Angeles lawyers advertise on Facebook?", a: "Yes. California lawyers can advertise on Facebook, but ads must follow the California Rules of Professional Conduct, including the ban on false or misleading communications and the requirement to name at least one responsible lawyer or firm." },

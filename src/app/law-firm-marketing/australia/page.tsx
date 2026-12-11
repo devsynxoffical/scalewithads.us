@@ -104,6 +104,7 @@ const config: CityPageConfig = {
     { label: "Personal injury marketing", href: "/personal-injury-marketing" },
     { label: "Legal intake", href: "/legal-intake" },
     { label: "Cost per case calculator", href: "/cost-per-signed-case-calculator" },
+    { label: "Sydney law firm marketing", href: "/law-firm-marketing/australia/sydney" },
   ],
   siblings: INTL_SIBLINGS,
   regulator: "your state's rules",

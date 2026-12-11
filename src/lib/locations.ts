@@ -19,8 +19,8 @@ export const US_GROUPS: LocGroup[] = [
     region: "California",
     hub: { label: "California", href: `${B}/california`, note: "California Rules 7.1 to 7.5 and statewide data" },
     places: [
-      { label: "Los Angeles", href: `${B}/los-angeles-ca`, note: "Los Angeles County data and State Bar rules" },
-      { label: "San Diego", href: `${B}/san-diego-ca`, note: "San Diego County crash data" },
+      { label: "Los Angeles", href: `${B}/los-angeles-ca`, note: "California Rules 7.1 to 7.3 for LA firms" },
+      { label: "San Diego", href: `${B}/san-diego-ca`, note: "San Diego County crash rankings" },
     ],
   },
   {
@@ -33,10 +33,6 @@ export const US_GROUPS: LocGroup[] = [
     ],
   },
   {
-    region: "New York",
-    places: [{ label: "New York City", href: `${B}/new-york-ny`, note: "New York Rules 7.1 to 7.3 and borough crash data" }],
-  },
-  {
     region: "Illinois",
     places: [{ label: "Chicago", href: `${B}/chicago-il`, note: "Illinois Rules 7.1 to 7.3 and Cook County data" }],
   },
@@ -44,7 +40,7 @@ export const US_GROUPS: LocGroup[] = [
     region: "Pennsylvania",
     places: [
       { label: "Philadelphia", href: `${B}/philadelphia-pa`, note: "Pennsylvania rules and Philadelphia County data" },
-      { label: "Pittsburgh", href: `${B}/pittsburgh-pa`, note: "Allegheny County crash data" },
+      { label: "Pittsburgh", href: `${B}/pittsburgh-pa`, note: "Pennsylvania Rule 7.2 and Allegheny attorney data" },
     ],
   },
 ];
@@ -63,16 +59,15 @@ export const INTL_GROUPS: LocGroup[] = [
     region: "Australia",
     hub: { label: "Australia", href: `${B}/australia`, note: "Uniform Law and state personal injury limits" },
     places: [
-      { label: "Sydney", href: `${B}/australia/sydney`, note: "New South Wales rules and data" },
-      { label: "Melbourne", href: `${B}/australia/melbourne`, note: "Victoria rules and data" },
+      { label: "Sydney", href: `${B}/australia/sydney`, note: "NSW solicitor numbers and specialist rules" },
     ],
   },
   {
     region: "Canada",
     hub: { label: "Canada", href: `${B}/canada`, note: "Law society marketing rules" },
     places: [
-      { label: "Toronto", href: `${B}/canada/toronto`, note: "Law Society of Ontario rules" },
-      { label: "Vancouver", href: `${B}/canada/vancouver`, note: "Law Society of British Columbia rules" },
+      { label: "Toronto", href: `${B}/canada/toronto`, note: "Law Society of Ontario marketing and fee rules" },
+      { label: "Vancouver", href: `${B}/canada/vancouver`, note: "BC contingency fee caps and marketing rules" },
     ],
   },
   { region: "Germany", hub: { label: "Germany", href: `${B}/germany`, note: "BRAO and BORA advertising rules" }, places: [] },

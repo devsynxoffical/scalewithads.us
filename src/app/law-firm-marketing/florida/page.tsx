@@ -100,6 +100,8 @@ const config: CityPageConfig = {
     { label: "Facebook ads for lawyers", href: "/facebook-ads-for-lawyers" },
     { label: "Car accident leads", href: "/car-accident-leads" },
     { label: "Workers comp leads", href: "/workers-comp-leads" },
+    { label: "Orlando law firm marketing", href: "/law-firm-marketing/orlando-fl" },
+    { label: "Tampa law firm marketing", href: "/law-firm-marketing/tampa-fl" },
   ],
   faqs: [
     { q: "Can Florida lawyers run Facebook ads?", a: "Yes. Florida lawyers can advertise on Facebook, but targeted social ads must begin with the word \"advertisement\", must not mislead or guarantee results, and internet ads other than law firm websites generally must be filed with The Florida Bar before they run." },
