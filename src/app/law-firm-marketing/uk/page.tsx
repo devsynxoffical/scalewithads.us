@@ -107,6 +107,8 @@ const config: CityPageConfig = {
     { label: "Personal injury marketing", href: "/personal-injury-marketing" },
     { label: "Pay per lead explained", href: "/pay-per-lead-for-attorneys" },
     { label: "Legal intake", href: "/legal-intake" },
+    { label: "London law firm marketing", href: "/law-firm-marketing/uk/london" },
+    { label: "Manchester law firm marketing", href: "/law-firm-marketing/uk/manchester" },
   ],
   siblings: INTL_SIBLINGS,
   regulator: "the SRA",

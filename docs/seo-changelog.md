@@ -305,3 +305,30 @@ Not followed from the plan, to avoid keyword cannibalisation: "facebook ads for 
 | Change | Where | Before | After |
 |---|---|---|---|
 | GA4 tag G-BM6JX1VG9F (property 568937958) | Every page | Tag code present but no ID, so GA4 never loaded | GA4 loads on every page; existing events (generate_lead, book_call_click, whatsapp_click, booking_calendar_interact) now reach GA4, plus new email_click |
+
+## 2026-12-11: Location pages round 2 (owner asked for a full week of city work)
+
+14 new location pages, each with that area's lawyer advertising rules and official crash and attorney data, sources linked on the page. Nothing estimated; where an official source could not be reached, the fact was left out.
+
+| Page | Target keyword | Main sources |
+|---|---|---|
+| /law-firm-marketing/texas | law firm marketing texas | Texas Disciplinary Rules Part VII (March 2025), State Bar ad review, TxDOT 2025, State Bar 2025-26 profiles |
+| /law-firm-marketing/houston-tx | law firm marketing houston | TxDOT 2025 Harris County, State Bar Harris County profile |
+| /law-firm-marketing/dallas-tx | law firm marketing dallas | TxDOT 2025 Dallas County, State Bar Dallas County profile and density table |
+| /law-firm-marketing/san-antonio-tx | law firm marketing san antonio | TxDOT 2025 Bexar County incl. distracted driving, State Bar Bexar County profile |
+| /law-firm-marketing/california | law firm marketing california | California Rules 7.1 to 7.5 comments, Formal Opinion 2012-186, OTS Highway Safety Plan 2027 to 2029 |
+| /law-firm-marketing/san-diego-ca | law firm marketing san diego | OTS 2023 crash rankings (motorcycle rank 1 of 58) |
+| /law-firm-marketing/orlando-fl | law firm marketing orlando | Florida Bar Rules 4-7.12 to 4-7.20, FLHSMV 2024 Orange County |
+| /law-firm-marketing/tampa-fl | law firm marketing tampa | Florida Bar Rules 4-7.14, 4-7.18, 4-7.22, filing fee policy, FLHSMV 2024 Hillsborough County |
+| /law-firm-marketing/pittsburgh-pa | law firm marketing pittsburgh | Pennsylvania Rule 7.2 and 7.3 comments, Disciplinary Board 2025 Annual Report |
+| /law-firm-marketing/uk/london | law firm marketing london | SRA Code 8.7 and 8.9, Transparency Rules, high-volume claims page, LASPO, DfT 2025 final results |
+| /law-firm-marketing/uk/manchester | law firm marketing manchester | Same SRA rules, DfT 2025 Greater Manchester and borough tables |
+| /law-firm-marketing/australia/sydney | law firm marketing sydney | ASCR Rule 36, NSW specialist accreditation, Uniform Law ss 174 and 178, Law Society of NSW statistics |
+| /law-firm-marketing/canada/toronto | law firm marketing toronto | LSO Rules 4.2-1 commentary, 3.6-2, 3.6-2.2, 4.3-1, LSO Annual Report 2025, Transport Canada 2024 |
+| /law-firm-marketing/canada/vancouver | law firm marketing vancouver | LSBC Rules 8-2 to 8-4, Code 3.6-7, 4.2, 4.3, LSBC Annual Report 2025, Transport Canada 2024 |
+
+Linking: single location list now drives the /law-firms hub (US and international groups), the "other areas" links on every US city page, and country to city links. Added up and down links on /law-firm-marketing, Florida, Los Angeles, Philadelphia, UK, Australia and Canada. Sitemap and llms.txt updated.
+
+Researched but not built (official sources blocked or too thin): New York City (nycourts.gov rules text unreachable), Melbourne (Victorian regulator unreachable). Pittsburgh shows attorney data only; Allegheny crash data from PennDOT was unreachable.
+
+Found for later (7-day rule, not changed today): Canada page Transport Canada figures are now revised (2023: 2,000 deaths) and 2024 is out (2,050 deaths); UK page uses 2024 DfT figures, 2025 final results now published; Florida page Bar member count (98,623) now 98,848.
