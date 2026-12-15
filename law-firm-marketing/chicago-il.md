@@ -110,6 +110,8 @@ the Loop, North Side, South Side, West Side, Evanston, Oak Park, Cicero, Napervi
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
 - [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
 - [San Antonio](https://www.scalewithads.us/law-firm-marketing/san-antonio-tx)
+- [Austin](https://www.scalewithads.us/law-firm-marketing/austin-tx)
+- [Fort Worth](https://www.scalewithads.us/law-firm-marketing/fort-worth-tx)
 - [California](https://www.scalewithads.us/law-firm-marketing/california)
 - [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [San Diego](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
@@ -117,6 +119,8 @@ the Loop, North Side, South Side, West Side, Evanston, Oak Park, Cicero, Napervi
 - [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
 - [Orlando](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
 - [Tampa](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
+- [Jacksonville](https://www.scalewithads.us/law-firm-marketing/jacksonville-fl)
+- [Fort Lauderdale](https://www.scalewithads.us/law-firm-marketing/fort-lauderdale-fl)
 - [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 - [Pittsburgh](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
 Chicago law firm marketing FAQ

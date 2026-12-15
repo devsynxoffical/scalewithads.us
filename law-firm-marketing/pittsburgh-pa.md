@@ -104,6 +104,8 @@ Mt. Lebanon, Bethel Park, Monroeville, McKeesport, Penn Hills, Ross Township, Mo
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
 - [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
 - [San Antonio](https://www.scalewithads.us/law-firm-marketing/san-antonio-tx)
+- [Austin](https://www.scalewithads.us/law-firm-marketing/austin-tx)
+- [Fort Worth](https://www.scalewithads.us/law-firm-marketing/fort-worth-tx)
 - [California](https://www.scalewithads.us/law-firm-marketing/california)
 - [Los Angeles](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [San Diego](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
@@ -111,6 +113,8 @@ Mt. Lebanon, Bethel Park, Monroeville, McKeesport, Penn Hills, Ross Township, Mo
 - [Miami](https://www.scalewithads.us/law-firm-marketing/miami-fl)
 - [Orlando](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
 - [Tampa](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
+- [Jacksonville](https://www.scalewithads.us/law-firm-marketing/jacksonville-fl)
+- [Fort Lauderdale](https://www.scalewithads.us/law-firm-marketing/fort-lauderdale-fl)
 - [Chicago](https://www.scalewithads.us/law-firm-marketing/chicago-il)
 - [Philadelphia](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 Pittsburgh law firm marketing FAQ
