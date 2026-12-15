@@ -100,6 +100,7 @@ const config: CityPageConfig = {
     { label: "Facebook ads for lawyers", href: "/facebook-ads-for-lawyers" },
     { label: "Exclusive MVA leads", href: "/exclusive-mva-leads" },
     { label: "Los Angeles law firm marketing", href: "/law-firm-marketing/los-angeles-ca" },
+    { label: "Fort Lauderdale law firm marketing", href: "/law-firm-marketing/fort-lauderdale-fl" },
   ],
   faqs: [
     { q: "Can Miami lawyers run Facebook ads in Spanish?", a: "Yes. Spanish-language ads follow the same Florida Bar rules as English ones, including starting with the word for advertisement, naming the responsible firm and avoiding predictions of results. Your firm files and approves each version." },

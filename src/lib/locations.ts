@@ -13,6 +13,8 @@ export const US_GROUPS: LocGroup[] = [
       { label: "Houston", href: `${B}/houston-tx`, note: "Harris County crash and attorney data" },
       { label: "Dallas", href: `${B}/dallas-tx`, note: "Dallas County crash and attorney data" },
       { label: "San Antonio", href: `${B}/san-antonio-tx`, note: "Bexar County crash and attorney data" },
+      { label: "Austin", href: `${B}/austin-tx`, note: "Travis County crash and attorney data" },
+      { label: "Fort Worth", href: `${B}/fort-worth-tx`, note: "Tarrant County crash and attorney data" },
     ],
   },
   {
@@ -30,6 +32,8 @@ export const US_GROUPS: LocGroup[] = [
       { label: "Miami", href: `${B}/miami-fl`, note: "Miami-Dade County data" },
       { label: "Orlando", href: `${B}/orlando-fl`, note: "Orange County crash data" },
       { label: "Tampa", href: `${B}/tampa-fl`, note: "Hillsborough County crash data" },
+      { label: "Jacksonville", href: `${B}/jacksonville-fl`, note: "Duval County crash data" },
+      { label: "Fort Lauderdale", href: `${B}/fort-lauderdale-fl`, note: "Broward County crash data" },
     ],
   },
   {
