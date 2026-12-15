@@ -332,3 +332,16 @@ Linking: single location list now drives the /law-firms hub (US and internationa
 Researched but not built (official sources blocked or too thin): New York City (nycourts.gov rules text unreachable), Melbourne (Victorian regulator unreachable). Pittsburgh shows attorney data only; Allegheny crash data from PennDOT was unreachable.
 
 Found for later (7-day rule, not changed today): Canada page Transport Canada figures are now revised (2023: 2,000 deaths) and 2024 is out (2,050 deaths); UK page uses 2024 DfT figures, 2025 final results now published; Florida page Bar member count (98,623) now 98,848.
+
+## 2026-12-15: Location pages round 3 (4 new pages)
+
+4 new location pages built from the same official sources as round 2 (TxDOT 2025, State Bar of Texas 2025-26 county profiles, FLHSMV 2024 Traffic Crash Facts, Florida Bar ethics and advertising guidance). Nothing estimated.
+
+| Page | Target keyword | Main facts |
+|---|---|---|
+| /law-firm-marketing/austin-tx | law firm marketing austin | Travis County 15,939 crashes, 143 deaths, 493 serious injuries; City of Austin 11,032 crashes; 11,667 attorneys, 1 to 119 residents |
+| /law-firm-marketing/fort-worth-tx | law firm marketing fort worth | Tarrant County 30,433 crashes, 190 deaths, 1,076 serious injuries, 2,183 commercial vehicle crashes; City of Fort Worth 15,680 crashes; 5,986 attorneys, 1 to 376 residents |
+| /law-firm-marketing/jacksonville-fl | law firm marketing jacksonville | Duval County 23,013 crashes, 15,480 injuries, 153 deaths, 2,797 commercial vehicle crashes, 479 motorcycle crashes |
+| /law-firm-marketing/fort-lauderdale-fl | law firm marketing fort lauderdale | Broward County 38,338 crashes (second highest county in Florida), 23,115 injuries, 235 deaths, 4,551 commercial vehicle crashes, 1,008 bicyclist crashes (up 13.26%) |
+
+Linking: added to the shared location list (feeds the /law-firms hub and the "other areas" links on every US city page), sitemap and llms.txt. Miami page links to Fort Lauderdale. Links from the Texas, Florida, Houston, Dallas, Orlando, Tampa and /law-firm-marketing page copy wait for the 7-day rule (after 18 Dec).
