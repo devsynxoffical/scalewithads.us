@@ -27,6 +27,7 @@ import { FaqSection } from "@/components/redesign/FaqSection";
 import { LusionEndSection } from "@/components/redesign/LusionEndSection";
 import { EditorialFooter } from "@/components/redesign/EditorialFooter";
 import { JsonLd } from "@/components/seo/JsonLd";
+import { LegalFormBand } from "@/components/leads/LegalFormBand";
 import { LegalProofSection } from "@/components/leads/LegalProofSection";
 import { LEGAL_FORM_NOTE } from "@/components/leads/LegalLeadPage";
 import { AnswerBlock, ChecklistBlock, GuideBlock, KeyFactsBlock, LEGAL_PRICING, PricingBlock, SHARED_FACTS } from "@/components/leads/LegalBlocks";
@@ -502,6 +503,8 @@ export default function PersonalInjuryLeadGenerationPage() {
           </>
         }
       />
+
+      <LegalFormBand industry="Personal injury lead generation" title="Get a PI lead plan for your firm" />
 
       <RelatedResources items={RELATED} />
 
