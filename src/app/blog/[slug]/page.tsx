@@ -1,3 +1,4 @@
+import { LegalFormBand } from "@/components/leads/LegalFormBand";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
@@ -329,6 +330,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           </div>
         </div>
       </article>
+
+      {post.category.startsWith("Legal") && <LegalFormBand industry={`Blog: ${post.slug}`} />}
 
       {/* Related */}
       <section className="px-4 md:px-8 pb-24 border-t border-stone-200 pt-16">

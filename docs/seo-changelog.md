@@ -345,3 +345,14 @@ Found for later (7-day rule, not changed today): Canada page Transport Canada fi
 | /law-firm-marketing/fort-lauderdale-fl | law firm marketing fort lauderdale | Broward County 38,338 crashes (second highest county in Florida), 23,115 injuries, 235 deaths, 4,551 commercial vehicle crashes, 1,008 bicyclist crashes (up 13.26%) |
 
 Linking: added to the shared location list (feeds the /law-firms hub and the "other areas" links on every US city page), sitemap and llms.txt. Miami page links to Fort Lauderdale. Links from the Texas, Florida, Houston, Dallas, Orlando, Tampa and /law-firm-marketing page copy wait for the 7-day rule (after 18 Dec).
+
+## 2026-12-16: Lead forms added where there were none (owner: "no leads, do work on it")
+
+GA4, 10 to 15 Dec: 27 sessions in total (21 direct, 4 AI assistant, 2 organic search), 0 key events. Lead endpoint tested: it accepts submissions and rejects empty ones, so the form works. The main problem is traffic, plus pages with no form.
+
+| Change | Pages | Before | After |
+|---|---|---|---|
+| Lead form band (same form, same email delivery and generate_lead event) | /personal-injury-lead-generation | No form on the page, only links to /contact | Form before the related links |
+| Same band | 11 legal blog posts (category Legal Marketing or Legal Intake) | No form, only links to /contact | Form after the article |
+
+Not changed: home page (books calls through the calendar), prices, offers, tracking code. 3 non-legal blog posts left as they are.
