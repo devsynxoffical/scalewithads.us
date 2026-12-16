@@ -184,6 +184,8 @@ They are leads generated only for your firm and never resold. Because no other f
 Each lead answers questions about accident date, injury type, medical treatment, fault and whether they already have an attorney. Numbers can be verified with a one-time code.
 Prices vary by state, case type and exclusivity. Shared leads cost less per lead but convert worse. Track cost per signed case to compare sources fairly.
 Exclusive leads, transparent reporting, campaigns in your own ad account, real screening, compliance with bar rules and published results.
+## Get a PI lead plan for your firm
+Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
 Keep exploring
 ## Related guides & services
 [Service Exclusive MVA leads Car, truck and motorcycle accident leads only your firm gets, with a cost-per-case calculator. View the service](https://www.scalewithads.us/exclusive-mva-leads) [Guide How to find hidden Facebook interests The targeting workflow behind our accident campaigns, written up step by step. Read the guide](https://www.scalewithads.us/blog/find-hidden-facebook-interests) [Service How much do MVA leads cost? Pricing models, our published cost per lead and how to work out cost per signed case. View the service](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
