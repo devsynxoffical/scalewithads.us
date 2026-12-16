@@ -356,3 +356,10 @@ GA4, 10 to 15 Dec: 27 sessions in total (21 direct, 4 AI assistant, 2 organic se
 | Same band | 11 legal blog posts (category Legal Marketing or Legal Intake) | No form, only links to /contact | Form after the article |
 
 Not changed: home page (books calls through the calendar), prices, offers, tracking code. 3 non-legal blog posts left as they are.
+
+## 2026-12-16: Floating call, email and WhatsApp buttons (owner request)
+
+| Change | Where | Before | After |
+|---|---|---|---|
+| Floating contact buttons | Every page, bottom right | WhatsApp button only | Call (+91 82877 82334), email (hello@scalewithads.us) and WhatsApp, stacked |
+| New GA4 event call_click | Every page | tel: links not tracked | Clicks on the call button sent as call_click (email_click and whatsapp_click already tracked) |
