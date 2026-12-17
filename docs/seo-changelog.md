@@ -395,3 +395,12 @@ Data: Search Console 15 Nov to 14 Dec 2026. All 10 inspected key pages are "Subm
 | Lead form band added | /about, /tracking-and-attribution | No form | Same form, email delivery and generate_lead event as other pages |
 
 Not changed: international page titles (solicitor and lawyer audiences), prices, offers, tracking, homepage calendar booking.
+
+## 2026-12-17 (round 3): Attorney advertising rules guide (owner request)
+
+| Change | Pages | Before | After |
+|---|---|---|---|
+| New guide: attorney advertising rules in Texas, Florida, California, Illinois and Pennsylvania | /blog/attorney-advertising-rules | No page for "attorney advertising rules" (Google suggests state variants for TX, CA, FL, IL) | All channels, two comparison tables, per state sections with official source links, checklist, 5 FAQs (visible and in FAQPage) |
+| Cross-link from the Facebook rules post | /blog/can-lawyers-advertise-on-facebook | Callout linked nowhere | Callout links the new guide (link only, no other edits) |
+
+Facts are taken only from the official rules already cited on the Texas, Florida, California, Chicago and Philadelphia pages, plus Florida Rule 4-7.22 (qualifying providers). Not legal advice note on the page.
