@@ -24,7 +24,7 @@ import { Reveal } from "./Reveal";
 
 const proofImages = [
   { src: "/proof-695d97e2.png", alt: "Campaign dashboard showing $847K revenue" },
-  { src: "/proof-695d9820.png", alt: "Meta Ads results dashboard with 3.32x ROAS" },
+  { src: "/proof-695d9820.jpg", alt: "Meta Ads results dashboard with 3.32x ROAS" },
 ];
 
 const metrics = [

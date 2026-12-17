@@ -13,7 +13,7 @@ const BAR = "https://www.calbar.ca.gov/About-Us/Our-Mission/Protecting-the-Publi
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in California | Scale With Ads",
   description:
-    "Law firm marketing for California personal injury firms: Meta ads in your own ad account, written to California Rules 7.1 to 7.5, with 2024 statewide crash data.",
+    "Law firm marketing for California personal injury firms: Meta ads in your own ad account, written to California Rules 7.1 to 7.5, with 2024 crash data.",
   path: PATH,
 });
 

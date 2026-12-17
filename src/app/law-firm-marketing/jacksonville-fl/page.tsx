@@ -15,7 +15,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Jacksonville, FL | Scale With Ads",
   description:
-    "Law firm marketing for Jacksonville personal injury firms: Meta ads in your own ad account, Florida Bar compliant creative, screened leads and fast intake across Duval County.",
+    "Law firm marketing for Jacksonville personal injury firms: Meta ads in your own account, Florida Bar compliant, screened leads across Duval County.",
   path: PATH,
 });
 

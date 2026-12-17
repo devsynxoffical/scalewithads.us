@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Fort Worth, TX | Scale With Ads",
   description:
-    "Law firm marketing for Fort Worth personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake across Tarrant County.",
+    "Law firm marketing for Fort Worth personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads in Tarrant County.",
   path: PATH,
 });
 

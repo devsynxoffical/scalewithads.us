@@ -17,7 +17,7 @@ const UPDATED = "2026-12-11";
 const A = "font-semibold text-purple-700 underline decoration-purple-300 underline-offset-4 hover:decoration-purple-700";
 
 export const metadata: Metadata = pageMeta({
-  title: "Meta Ads Agency for Law Firms: Services, Case Leads and Guides",
+  title: "Meta Ads Agency for Law Firms: Services and Guides",
   description:
     "Scale With Ads runs Meta ads for law firms in the firm's own ad account. Every law firm service, case lead type, market, guide and tool in one place.",
   path: PATH,

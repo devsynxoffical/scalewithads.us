@@ -37,7 +37,7 @@ function PartnerCircle({
     >
       {/* Large Brand Logo Container */}
       <div className="w-32 h-20 sm:w-44 sm:h-28 flex items-center justify-center">
-        <img
+        <img loading="lazy" decoding="async"
           src={partner.logo}
           alt={partner.name}
           className="max-w-full max-h-full object-contain group-hover:scale-110 transition-transform duration-300"

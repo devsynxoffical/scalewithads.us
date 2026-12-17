@@ -19,7 +19,7 @@ const OIC = "https://www.officialinjuryclaim.org.uk/media/32mhbxbj/oic-july-sept
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in the UK: Meta Ads Within SRA Rules",
   description:
-    "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA publicity rules, the LASPO referral fee ban and the CAP Code.",
+    "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA rules, the referral fee ban and the CAP Code.",
   path: PATH,
 });
 

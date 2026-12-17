@@ -16,9 +16,9 @@ const EMIRATES = "https://u.ae/en/about-the-uae/the-seven-emirates";
 const LAWYERS = "https://u.ae/en/information-and-services/justice-safety-and-the-law/Justice/promoting-the-competency-of-the-judicial-system-in-the-uae";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in the UAE and Dubai: Meta Ads for Law Firms",
+  title: "Law Firm Marketing in the UAE and Dubai: Meta Ads",
   description:
-    "Law firm marketing in the UAE and Dubai: Facebook and Instagram ads in your own ad account, built around UAE media content standards and approved by your firm before launch.",
+    "Law firm marketing in the UAE and Dubai: Facebook and Instagram ads in your own ad account, built around UAE media content standards.",
   path: PATH,
 });
 

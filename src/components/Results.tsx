@@ -14,7 +14,7 @@ import { Trophy, TrendingUp, DollarSign, Award, ChevronDown, Maximize2, ArrowRig
 
 const DASHBOARDS = [
   { file: "proof-695d97e2.png", label: "Campaign Dashboard #1: Tracked Spend & Returns", rev: "$847,290", roas: "3.32x ROAS" },
-  { file: "proof-695d9820.png", label: "Campaign Dashboard #2: High-Ticket Acquisition", rev: "13,630 Leads", roas: "$255K Spend" },
+  { file: "proof-695d9820.jpg", label: "Campaign Dashboard #2: High-Ticket Acquisition", rev: "13,630 Leads", roas: "$255K Spend" },
 ];
 
 const COLLAPSED_H = 420;

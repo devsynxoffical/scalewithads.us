@@ -1,10 +1,8 @@
-/** Country pages outside the US. The US stays the primary market. */
+import { INTL_LOCATIONS } from "@/lib/locations";
+
+/** Country and city pages outside the US, plus the US hub. The US stays the primary market. */
 export const INTL_LINKS: [string, string][] = [
-  ["United Kingdom", "/law-firm-marketing/uk"],
-  ["Australia", "/law-firm-marketing/australia"],
-  ["Canada", "/law-firm-marketing/canada"],
-  ["Germany", "/law-firm-marketing/germany"],
-  ["UAE", "/law-firm-marketing/uae"],
+  ...INTL_LOCATIONS.map((l): [string, string] => [l.label, l.href]),
   ["United States", "/law-firm-marketing"],
 ];
 

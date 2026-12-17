@@ -11,7 +11,7 @@ const REPORT = "https://www.padisciplinaryboard.org/Storage/media/pdfs/20260319/
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Pittsburgh, PA | Scale With Ads",
   description:
-    "Law firm marketing for Pittsburgh personal injury firms: Meta ads in your own ad account, written to Pennsylvania's lawyer advertising rules, with screened leads and fast intake.",
+    "Law firm marketing for Pittsburgh personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads.",
   path: PATH,
 });
 

@@ -89,7 +89,7 @@ export function TrainingVideosSection() {
               {/* Top Video Preview Container */}
               <div className="relative w-full aspect-video bg-stone-900 overflow-hidden border-b border-stone-800/80">
                 {/* Poster Image */}
-                <img
+                <img loading="lazy" decoding="async"
                   src={item.poster}
                   alt={item.title}
                   className="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500 opacity-80"

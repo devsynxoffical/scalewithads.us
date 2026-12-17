@@ -13,7 +13,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Orlando, FL | Scale With Ads",
   description:
-    "Law firm marketing for Orlando personal injury firms: Meta ads in English and Spanish, Florida Bar compliant creative, screened leads and fast intake across Orange County.",
+    "Law firm marketing for Orlando personal injury firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Orange County.",
   path: PATH,
 });
 

@@ -14,9 +14,9 @@ const FLSC_STATS = "https://flsc.ca/wp-content/uploads/2026/06/FederationStatist
 const TC = "https://tc.canada.ca/en/road-transportation/statistics-data/canadian-motor-vehicle-traffic-collision-statistics-2023";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Canada: Meta Ads Within Law Society Rules",
+  title: "Law Firm Marketing in Canada: Meta Ads for Law Firms",
   description:
-    "Law firm marketing in Canada: Facebook and Instagram ads in your own ad account, planned around FLSC and Law Society of Ontario marketing and referral fee rules.",
+    "Law firm marketing in Canada: Facebook and Instagram ads in your own ad account, planned around FLSC and Law Society of Ontario marketing rules.",
   path: PATH,
 });
 

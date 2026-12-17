@@ -363,3 +363,21 @@ Not changed: home page (books calls through the calendar), prices, offers, track
 |---|---|---|---|
 | Floating contact buttons | Every page, bottom right | WhatsApp button only | Call (+91 82877 82334), email (hello@scalewithads.us) and WhatsApp, stacked |
 | New GA4 event call_click | Every page | tel: links not tracked | Clicks on the call button sent as call_click (email_click and whatsapp_click already tracked) |
+
+## 2026-12-17: Technical SEO fixes from the full audit (owner request: "fix all")
+
+| Change | Pages | Before | After |
+|---|---|---|---|
+| Main menu focused on law firms | Every page | Menu linked Shorts & Videos, $847K LTO Funnel, Paid Pilot, Lead Pilot DFY | Menu: Home, Results, Blog, Mastermind (PI first), Services. Those pages stay live and linked in the footer |
+| Homepage client photos hosted on this site | / | 17 images loaded from another domain | Local WebP, 480 px, lazy loaded |
+| Team photos, nav logo, proof screenshot compressed | Every page, /lead-pilot, mastermind pages | JPEG 75 to 293 KB, logo PNG 159 KB, proof PNG 6.9 MB | WebP 17 to 43 KB, logo WebP 8 KB, proof JPEG 1.3 MB |
+| Lazy loading on below-the-fold images | Homepage sections | Some images loaded eagerly | loading="lazy" |
+| Titles shortened to 60 characters or less | /law-firm-marketing, /germany, /canada, /uae, /law-firms, /personal-injury-marketing | 61 to 68 characters | 49 to 56 characters |
+| Meta descriptions shortened | 21 location pages | 161 to 183 characters | 133 to 151 characters |
+| /blog heading and order | /blog | H1 "Meta Ads & Funnel strategy blog", non-legal posts first | H1 "Legal Marketing & Meta Ads blog", legal posts first |
+| Blog author box names the founders | Blog posts | "Scale With Ads Team" only | Team led by founder Vaishali Kapoor and co-founder Gaurav Kapoor; schema author linked to the Organization entity |
+| Internal links | /law-firm-marketing hub, all country and international city pages | Hub missed Austin, Fort Worth, Jacksonville, Fort Lauderdale and all international pages; international pages had 2 to 7 inlinks | Hub links every US and international page; country and city pages link every international page |
+| .html URLs redirect | /index.html, /law-firms.html and similar | 200 duplicates | 301 to the clean URL |
+| Next.js .txt data files | e.g. /law-firm-marketing.txt | Indexable | X-Robots-Tag noindex (robots.txt, llms.txt, llms-full.txt and the IndexNow key are excluded) |
+
+Not changed: prices, offers, tracking, legal pages. Left for the owner: Search Console connection, backlinks, business address, cannibalization merges (need Search Console data), making the GitHub repo private, the http to https first hop (Hostinger force-HTTPS setting).

@@ -12,7 +12,7 @@ const OTS = "https://www.ots.ca.gov/wp-content/uploads/sites/67/2026/11/CA-Trien
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in San Diego, CA | Scale With Ads",
   description:
-    "Law firm marketing for San Diego personal injury firms: Meta ads in your own ad account, written to California advertising rules, with screened leads and fast intake.",
+    "Law firm marketing for San Diego personal injury firms: Meta ads in your own ad account, written to California rules, with screened leads.",
   path: PATH,
 });
 
