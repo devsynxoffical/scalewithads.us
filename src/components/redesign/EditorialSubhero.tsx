@@ -76,103 +76,103 @@ export function EditorialSubhero() {
       name: "Darrell Stern",
       role: "Webinar Scaling Coach",
       metric: "19K Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c2-1.jpg",
+      img: "/images/clients/darrell-stern.webp",
     },
     {
       name: "Pierce Grimes",
       role: "7 Figure Agency Owner",
       metric: "Two Comma Club Winner",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c12.webp",
+      img: "/images/clients/pierce-grimes.webp",
     },
     {
       name: "Officer Baker",
       role: "Hollywood Celebrity",
       metric: "1.5M Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c3-1.jpg",
+      img: "/images/clients/officer-baker.webp",
     },
     {
       name: "Jesse Rogers | Casper SMC",
       role: "Online Trading Coach",
       metric: "537K Subscribers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/07/499065155_18048058970591983_6379732473583506227_n.webp",
+      img: "/images/clients/jesse-rogers-casper-smc.webp",
     },
     {
       name: "Tim Burd",
       role: "9 Figure Agency Owner",
       metric: "101K Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/07/1663106313718.webp",
+      img: "/images/clients/tim-burd.webp",
     },
     {
       name: "Dr. Amy",
       role: "Cancer Researcher",
       metric: "259K Subscribers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c13.webp",
+      img: "/images/clients/dr-amy.webp",
     },
     {
       name: "Travis Stephenson",
       role: "9 Figure Agency Owner",
       metric: "114k Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c14.webp",
+      img: "/images/clients/travis-stephenson.webp",
     },
     {
       name: "Dr. Bea. Kinderaerztin",
       role: "Pediatrician",
       metric: "144k Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c1-1.jpg",
+      img: "/images/clients/dr-bea-kinderaerztin.webp",
     },
     {
       name: "Steven Juergensen",
       role: "Founder @ Vedgenutrition",
       metric: "87k Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c11-1.jpg",
+      img: "/images/clients/steven-juergensen.webp",
     },
     {
       name: "Rafael Cintron",
       role: "E-commerce Coach",
       metric: "55.7K Subscribers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c8-1.jpg",
+      img: "/images/clients/rafael-cintron.webp",
     },
     {
       name: "Sarah Grace Fitness",
       role: "NPC Figure Competitor",
       metric: "94K Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/293754880_589072929247952_5961924528271733378_n-1.jpg",
+      img: "/images/clients/sarah-grace-fitness.webp",
     },
     {
       name: "Mark Shay",
       role: "Agency Owner & Coach",
       metric: "29.8k Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c10-1.jpg",
+      img: "/images/clients/mark-shay.webp",
     },
     {
       name: "Jared Van Yperen",
       role: "Founder @ Vintage Muscle",
       metric: "21k Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c9-1.jpg",
+      img: "/images/clients/jared-van-yperen.webp",
     },
     {
       name: "M Mahdi Syed",
       role: "Business Scaling Coach",
       metric: "Two Comma Club Winner",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c7-1.jpg",
+      img: "/images/clients/m-mahdi-syed.webp",
     },
     {
       name: "Aref Jomah",
       role: "7 Figure Agency Scaling Coach",
       metric: "Two Comma Club Winner",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c6-1.jpg",
+      img: "/images/clients/aref-jomah.webp",
     },
     {
       name: "Jimmy Rutkowsky",
       role: "7 Figure Agency Owner",
       metric: "7.2K Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/07/645595064_10244915396526046_7773684313775506507_n-scaled.webp",
+      img: "/images/clients/jimmy-rutkowsky.webp",
     },
     {
       name: "Marie Grace Berg",
       role: "Agency Owner",
       metric: "7K Followers",
-      img: "https://milliondollarmedia.us/wp-content/uploads/2026/06/c5.-1.jpg",
+      img: "/images/clients/marie-grace-berg.webp",
     },
   ];
 
@@ -206,6 +206,8 @@ export function EditorialSubhero() {
               >
                 <img
                   src={logo.src}
+                    loading="lazy"
+                    decoding="async"
                   alt={`Client Logo ${logo.id}`}
                   className="w-full h-full object-contain filter group-hover:scale-110 transition-transform duration-300"
                 />
@@ -260,6 +262,8 @@ export function EditorialSubhero() {
                 <div className="h-[220px] sm:h-[245px] w-full rounded-[24px] overflow-hidden border-2 border-stone-950 bg-stone-900 relative shadow-inner">
                   <img
                     src={client.img}
+                    loading="lazy"
+                    decoding="async"
                     alt={client.name}
                     className="w-full h-full object-cover object-top group-hover:scale-108 transition-transform duration-500"
                   />

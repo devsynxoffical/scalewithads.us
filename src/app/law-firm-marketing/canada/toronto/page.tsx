@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CityPage, type CityPageConfig } from "@/components/leads/CityPage";
 import { pageMeta } from "@/lib/seo";
-import { INTL_PRICING, INTL_PROOF_TITLE } from "@/lib/intl";
+import { INTL_LINKS, INTL_PRICING, INTL_PROOF_TITLE } from "@/lib/intl";
 import { countryLinks } from "@/lib/locations";
 
 const PATH = "/law-firm-marketing/canada/toronto";
@@ -16,7 +16,7 @@ const TC = "https://tc.canada.ca/en/road-transportation/statistics-data/canadian
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Toronto: Meta Ads for Ontario Lawyers",
   description:
-    "Law firm marketing for Toronto personal injury lawyers: Facebook and Instagram ads in your own ad account, planned around Law Society of Ontario marketing and contingency fee rules.",
+    "Law firm marketing for Toronto PI lawyers: Facebook and Instagram ads in your own account, planned around Law Society of Ontario marketing rules.",
   path: PATH,
 });
 
@@ -106,7 +106,7 @@ const config: CityPageConfig = {
     { label: "Legal intake", href: "/legal-intake" },
     { label: "All law firm pages", href: "/law-firms" },
   ],
-  siblings: { title: "Law firm marketing in other Canadian areas", links: countryLinks("Canada") },
+  siblings: { title: "Law firm marketing in other areas", links: [...countryLinks("Canada"), ...INTL_LINKS.filter(([, h]) => !countryLinks("Canada").some(([, x]) => x === h))] },
   regulator: "your law society",
   formNote: "Every campaign is planned around Law Society of Ontario rules and approved by your firm.",
   pricing: INTL_PRICING,

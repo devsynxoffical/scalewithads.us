@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in San Antonio, TX | Scale With Ads",
   description:
-    "Law firm marketing for San Antonio personal injury firms: Meta ads in English and Spanish in your own ad account, State Bar of Texas compliant, with fast intake.",
+    "Law firm marketing for San Antonio personal injury firms: Meta ads in English and Spanish, State Bar of Texas compliant, with fast intake.",
   path: PATH,
 });
 

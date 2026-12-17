@@ -32,28 +32,28 @@ export function MeetTheTeamSection() {
       id: "01",
       name: "Vaishali Kapoor",
       role: "Founder",
-      img: "/team/vaishali.jpeg",
+      img: "/team/vaishali.webp",
       zIndex: 10,
     },
     {
       id: "02",
       name: "Gaurav Kapoor",
       role: "Co-Founder",
-      img: "/team/gaurav.jpeg",
+      img: "/team/gaurav.webp",
       zIndex: 20,
     },
     {
       id: "03",
       name: "Ali Jawed",
       role: "Video Editor",
-      img: "/team/Ali.jpeg",
+      img: "/team/Ali.webp",
       zIndex: 30,
     },
     {
       id: "04",
       name: "Taqi Jafar",
       role: "Graphic Designer",
-      img: "/team/Taqi.jpeg",
+      img: "/team/Taqi.webp",
       zIndex: 40,
     },
     {
@@ -203,6 +203,8 @@ export function MeetTheTeamSection() {
                 <div className="w-full h-[200px] sm:h-[240px] rounded-2xl overflow-hidden bg-stone-200 relative border border-stone-300">
                   <img
                     src={member.img}
+                    loading="lazy"
+                    decoding="async"
                     alt={member.name}
                     className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500"
                   />

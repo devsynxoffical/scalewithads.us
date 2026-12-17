@@ -16,7 +16,7 @@ const NSW_STATS = "https://www.lawsociety.com.au/sites/default/files/2026-07/202
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Australia: Meta Ads Within State Rules",
   description:
-    "Law firm marketing in Australia: Facebook and Instagram ads in your own ad account, planned around Rule 36, the Australian Consumer Law and Queensland's PI advertising limits.",
+    "Law firm marketing in Australia: Facebook and Instagram ads in your own account, planned around Rule 36, consumer law and Queensland PI ad limits.",
   path: PATH,
 });
 

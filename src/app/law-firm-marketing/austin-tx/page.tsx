@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Austin, TX | Scale With Ads",
   description:
-    "Law firm marketing for Austin personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake across Travis County.",
+    "Law firm marketing for Austin personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County.",
   path: PATH,
 });
 

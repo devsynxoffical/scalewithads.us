@@ -13,7 +13,7 @@ const BRAK_STATS = "https://www.brak.de/presseerklaerungen/2026/mitglieder-und-f
 const DESTATIS = "https://www.destatis.de/EN/Themes/Society-Environment/Traffic-Accidents/Tables/accidents-casualties.html";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Germany: Meta Ads Within BRAO and BORA Rules",
+  title: "Law Firm Marketing in Germany: Meta Ads Under BRAO Rules",
   description:
     "Law firm marketing in Germany: objective Facebook and Instagram ads in your own ad account, planned around §43b BRAO, §6 and §7 BORA and the referral fee ban.",
   path: PATH,

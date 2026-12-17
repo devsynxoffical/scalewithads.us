@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Dallas, TX | Scale With Ads",
   description:
-    "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake across DFW.",
+    "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW.",
   path: PATH,
 });
 

@@ -183,7 +183,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           image: `${SITE_URL}${OG_IMAGE}`,
           keywords: post.primaryKeyword,
           articleSection: post.category,
-          author: { "@type": "Organization", name: SITE_NAME, url: SITE_URL },
+          author: { "@type": "Organization", "@id": `${SITE_URL}/#organization`, name: SITE_NAME, url: SITE_URL },
           publisher: { "@id": `${SITE_URL}/#organization` },
         }}
       />
@@ -277,7 +277,9 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
                   <div>
                     <p className="font-black text-stone-950">Written by the {BLOG_AUTHOR}</p>
                     <p className="mt-1 text-sm text-stone-600 leading-relaxed">
-                      Our team builds and runs done-for-you Meta Ads, creatives, funnels and follow-up systems for $10K+/month businesses.{" "}
+                      {post.category.startsWith("Legal")
+                        ? "Our team, led by founder Vaishali Kapoor and co-founder Gaurav Kapoor, builds and runs Meta ads, screening forms and intake follow-up for personal injury law firms."
+                        : "Our team, led by founder Vaishali Kapoor and co-founder Gaurav Kapoor, builds and runs done-for-you Meta Ads, creatives, funnels and follow-up systems."}{" "}
                       <Link href="/about" className="font-bold text-purple-700 underline underline-offset-4">Meet the team</Link>.
                     </p>
                   </div>

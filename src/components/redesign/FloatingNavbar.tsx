@@ -2,7 +2,7 @@
 
 import React, { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
-import { ArrowRight, Menu, X, ChevronDown, Crown, BookOpen, Zap, Crosshair, type LucideIcon } from "lucide-react";
+import { ArrowRight, Menu, X, ChevronDown, Crown, Crosshair, type LucideIcon } from "lucide-react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 
@@ -46,7 +46,6 @@ const SERVICE_GROUPS: SubGroup[] = [
       { label: "Facebook vs Google Ads", href: "/facebook-ads-vs-google-ads-for-lawyers" },
       { label: "Pay Per Lead for Attorneys", href: "/pay-per-lead-for-attorneys" },
       { label: "PI Lead Companies Compared", href: "/best-personal-injury-lead-generation-companies" },
-      { label: "Lead Pilot DFY", href: "/lead-pilot" },
       { label: "All Services", href: "/services" },
     ],
   },
@@ -87,18 +86,16 @@ export function FloatingNavbar() {
     groups?: SubGroup[];
   }[] = [
     { label: "Home", href: "/", rotate: 0 },
-    { label: "Shorts & Videos", href: "/media-library", rotate: -5, hasArcTop: true },
-    { label: "Results", href: "/work", rotate: 0 },
+    { label: "Results", href: "/work", rotate: -5, hasArcTop: true },
+    { label: "Blog", href: "/blog", rotate: 0 },
     {
       label: "Mastermind",
-      href: "/private-mastermind",
+      href: "/private-mastermind/personal-injury-facebook-ads",
       rotate: -4,
       hasArcBottom: true,
       dropdown: [
-        { label: "Private Mastermind", href: "/private-mastermind", icon: Crown, desc: "Private 1:1 Advisory & Media Systems" },
-        { label: "$847K LTO Funnel", href: "/low-ticket-funnel-case-study", icon: BookOpen, desc: "$847K Meta Ads Funnel Case Study" },
-        { label: "Paid Pilot Trial", href: "/paid-pilot", icon: Zap, desc: "Guaranteed Revenue Paid Trial" },
         { label: "PI Facebook Ads Mastermind", href: "/private-mastermind/personal-injury-facebook-ads", icon: Crosshair, desc: "Sniper Method: hidden Facebook audiences for PI cases" },
+        { label: "Private Mastermind", href: "/private-mastermind", icon: Crown, desc: "Private 1:1 Advisory & Media Systems" },
       ],
     },
     { label: "Services", href: "/services", rotate: 3, groups: SERVICE_GROUPS },
@@ -115,7 +112,9 @@ export function FloatingNavbar() {
         {/* Brand Logo */}
         <Link href="/" className="flex items-center group pl-1">
           <img
-            src="/icon-logo/mainlogoswa.png"
+            src="/icon-logo/mainlogoswa.webp"
+            width={400}
+            height={180}
             alt="ScaleWithAds"
             onError={(e) => {
               (e.currentTarget as HTMLImageElement).src = "/icon-logo/mainlogo.jpeg";

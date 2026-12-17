@@ -14,7 +14,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Tampa, FL | Scale With Ads",
   description:
-    "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant creative, screened leads and fast intake across Tampa Bay.",
+    "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant, screened leads across Tampa Bay.",
   path: PATH,
 });
 

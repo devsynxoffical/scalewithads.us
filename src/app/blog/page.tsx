@@ -38,8 +38,10 @@ function Meta({ post }: { post: Post }) {
 }
 
 export default function BlogPage() {
-  const [featured, ...rest] = POSTS;
-  const categories = Array.from(new Set(POSTS.map((p) => p.category)));
+  // Legal guides first: the site's main topic is marketing for law firms.
+  const ordered = [...POSTS.filter((p) => p.category.startsWith("Legal")), ...POSTS.filter((p) => !p.category.startsWith("Legal"))];
+  const [featured, ...rest] = ordered;
+  const categories = Array.from(new Set(ordered.map((p) => p.category)));
 
   return (
     <main className="min-h-screen bg-[#FDFBF7] text-stone-900 font-sans selection:bg-purple-200 selection:text-purple-950">
@@ -54,11 +56,11 @@ export default function BlogPage() {
             <Sparkles className="w-3.5 h-3.5" /> Growth Playbook
           </span>
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-stone-950 tracking-tight mt-6 leading-[1.05] uppercase font-hero">
-            Meta Ads & Funnel{" "}
-            <span className="font-serif italic font-normal lowercase animate-purple-gradient">strategy blog.</span>
+            Legal Marketing &amp; Meta Ads{" "}
+            <span className="font-serif italic font-normal lowercase animate-purple-gradient">blog.</span>
           </h1>
           <p className="mt-5 text-stone-600 font-medium text-lg sm:text-xl max-w-2xl mx-auto leading-relaxed">
-            Practical guides on Facebook targeting, low-ticket funnels and VSL scripts, written from the campaigns our team runs.
+            Practical guides on personal injury lead generation, Facebook ads for law firms and intake, written from the campaigns our team runs.
           </p>
           <div className="mt-8 flex flex-wrap items-center justify-center gap-2">
             <span className="inline-flex items-center gap-1.5 rounded-full bg-stone-950 text-white px-4 py-1.5 font-mono text-[11px] font-black uppercase tracking-wider">

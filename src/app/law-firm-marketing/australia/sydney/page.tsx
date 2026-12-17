@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CityPage, type CityPageConfig } from "@/components/leads/CityPage";
 import { pageMeta } from "@/lib/seo";
-import { INTL_PRICING, INTL_PROOF_TITLE } from "@/lib/intl";
+import { INTL_LINKS, INTL_PRICING, INTL_PROOF_TITLE } from "@/lib/intl";
 import { countryLinks } from "@/lib/locations";
 
 const PATH = "/law-firm-marketing/australia/sydney";
@@ -17,7 +17,7 @@ const PROFILE = "https://www.lawsociety.com.au/sites/default/files/2025-06/2024%
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Sydney: Meta Ads for Solicitors",
   description:
-    "Law firm marketing for Sydney solicitors: Facebook and Instagram ads in your own ad account, planned around Rule 36, specialist accreditation and Uniform Law costs disclosure.",
+    "Law firm marketing for Sydney solicitors: Facebook and Instagram ads in your own account, planned around Rule 36 and Uniform Law costs disclosure.",
   path: PATH,
 });
 
@@ -107,7 +107,7 @@ const config: CityPageConfig = {
     { label: "Tracking and attribution", href: "/tracking-and-attribution" },
     { label: "All law firm pages", href: "/law-firms" },
   ],
-  siblings: { title: "Law firm marketing in other Australian areas", links: countryLinks("Australia") },
+  siblings: { title: "Law firm marketing in other areas", links: [...countryLinks("Australia"), ...INTL_LINKS.filter(([, h]) => !countryLinks("Australia").some(([, x]) => x === h))] },
   regulator: "your state's rules",
   formNote: "Every campaign is planned around NSW rules and the Australian Solicitors' Conduct Rules, and approved by your firm.",
   pricing: INTL_PRICING,

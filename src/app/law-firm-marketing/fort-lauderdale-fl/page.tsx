@@ -14,7 +14,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in Fort Lauderdale, FL | Scale With Ads",
   description:
-    "Law firm marketing for Fort Lauderdale personal injury firms: Meta ads in English and Spanish, Florida Bar compliant creative, screened leads and fast intake across Broward County.",
+    "Law firm marketing for Fort Lauderdale PI firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Broward County.",
   path: PATH,
 });
 

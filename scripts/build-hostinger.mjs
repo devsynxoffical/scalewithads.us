@@ -58,6 +58,13 @@ RewriteCond %{HTTP_ACCEPT} text/markdown [NC]
 RewriteCond %{REQUEST_FILENAME}.md -f
 RewriteRule ^(.+?)/?$ $1.md [L]
 
+# Direct .html requests: /law-firms.html -> /law-firms, /index.html -> /
+RewriteCond %{THE_REQUEST} \\s/+index\\.html[\\s?] [NC]
+RewriteRule ^ / [R=301,L]
+RewriteCond %{THE_REQUEST} \\s/+([^?\\s]+?)\\.html[\\s?] [NC]
+RewriteCond %1 !^404$
+RewriteRule ^ /%1 [R=301,L]
+
 # Remove trailing slashes: /services/ -> /services
 RewriteCond %{REQUEST_URI} !^/$
 RewriteRule ^(.+)/$ /$1 [R=301,L]
@@ -83,6 +90,10 @@ AddCharset utf-8 .md .txt
   </Files>
   # Markdown copies are for agents; the HTML page is the one to index
   <FilesMatch "\\.md$">
+    Header set X-Robots-Tag "noindex"
+  </FilesMatch>
+  # Next.js page data files (.txt) are for the app, not for search results
+  <FilesMatch "^(?!(robots|llms|llms-full|[0-9a-f]{32})\\.txt$).+\\.txt$">
     Header set X-Robots-Tag "noindex"
   </FilesMatch>
   <FilesMatch "^(server-card\\.json|pages\\.json|facts\\.json)$">

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { CityPage, type CityPageConfig } from "@/components/leads/CityPage";
 import { pageMeta } from "@/lib/seo";
-import { INTL_PRICING, INTL_PROOF_TITLE } from "@/lib/intl";
+import { INTL_LINKS, INTL_PRICING, INTL_PROOF_TITLE } from "@/lib/intl";
 import { countryLinks } from "@/lib/locations";
 
 const PATH = "/law-firm-marketing/uk/london";
@@ -19,7 +19,7 @@ const RAS0403 = "https://assets.publishing.service.gov.uk/media/6b00343af31a4724
 export const metadata: Metadata = pageMeta({
   title: "Law Firm Marketing in London: Meta Ads for Solicitors",
   description:
-    "Law firm marketing for London solicitors: Facebook and Instagram ads in your own ad account, planned around SRA rules, with 2025 London road casualty data by borough.",
+    "Law firm marketing for London solicitors: Facebook and Instagram ads in your own account, planned around SRA rules, with 2025 casualty data.",
   path: PATH,
 });
 
@@ -109,7 +109,7 @@ const config: CityPageConfig = {
     { label: "Legal intake", href: "/legal-intake" },
     { label: "All law firm pages", href: "/law-firms" },
   ],
-  siblings: { title: "Law firm marketing in other UK areas", links: countryLinks("United Kingdom") },
+  siblings: { title: "Law firm marketing in other areas", links: [...countryLinks("United Kingdom"), ...INTL_LINKS.filter(([, h]) => !countryLinks("United Kingdom").some(([, x]) => x === h))] },
   regulator: "the SRA",
   formNote: "Every campaign is planned around SRA publicity rules and the CAP Code, and approved by your firm.",
   pricing: INTL_PRICING,
