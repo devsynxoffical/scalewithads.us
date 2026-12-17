@@ -13,7 +13,7 @@ const FILING = "https://www.floridabar.org/ethics/etad/advertising-filing-requir
 const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Jacksonville, FL | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Jacksonville, FL",
   description:
     "Law firm marketing for Jacksonville personal injury firms: Meta ads in your own account, Florida Bar compliant, screened leads across Duval County.",
   path: PATH,
@@ -25,7 +25,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Florida",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Florida", "/law-firm-marketing/florida"], ["Jacksonville", PATH]],
-  h1: ["", "Law Firm Marketing", "in Jacksonville"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Jacksonville"],
   intro: (
     <>
       Duval County, which shares a consolidated government with Jacksonville, recorded 23,013 crashes and 15,480 injuries in 2024, according to the state&apos;s crash report. We help Jacksonville personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, written and filed to Florida Bar rules.

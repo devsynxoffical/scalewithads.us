@@ -9,6 +9,7 @@ import { EditorialSubhero } from "@/components/redesign/EditorialSubhero";
 import { TeamSection } from "@/components/redesign/TeamSection";
 import { CreativeCtaSection } from "@/components/redesign/CreativeCtaSection";
 import { EditorialFooter } from "@/components/redesign/EditorialFooter";
+import { LegalFormBand } from "@/components/leads/LegalFormBand";
 import Link from "next/link";
 import { Target, Zap, Award } from "lucide-react";
 
@@ -124,6 +125,7 @@ export default function AboutPage() {
       <TeamSection />
       <FaqSection faqs={ABOUT_FAQS} eyebrow="About Scale With Ads" title={<>Questions about <span className="font-serif italic animate-purple-gradient">who we are.</span></>} />
       <CreativeCtaSection />
+      <LegalFormBand industry="About page" title="Talk to our team about your firm" />
       <EditorialFooter />
     </main>
   );

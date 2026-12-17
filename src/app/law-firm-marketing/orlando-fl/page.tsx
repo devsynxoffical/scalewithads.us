@@ -11,7 +11,7 @@ const FILING = "https://www.floridabar.org/ethics/etad/advertising-filing-requir
 const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Orlando, FL | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Orlando, FL",
   description:
     "Law firm marketing for Orlando personal injury firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Orange County.",
   path: PATH,
@@ -23,7 +23,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Florida",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Florida", "/law-firm-marketing/florida"], ["Orlando", PATH]],
-  h1: ["", "Law Firm Marketing", "in Orlando"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Orlando"],
   intro: (
     <>
       Orange County recorded 25,415 crashes and 19,495 injuries in 2024, according to the state&apos;s crash report. We help Orlando personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, written and filed to Florida Bar rules, in English and Spanish where your intake can serve both.

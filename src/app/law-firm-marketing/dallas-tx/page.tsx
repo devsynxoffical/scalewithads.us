@@ -8,7 +8,7 @@ const PATH = "/law-firm-marketing/dallas-tx";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Dallas, TX | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Dallas, TX",
   description:
     "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW.",
   path: PATH,
@@ -20,7 +20,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Texas",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Texas", "/law-firm-marketing/texas"], ["Dallas", PATH]],
-  h1: ["", "Law Firm Marketing", "in Dallas"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Dallas"],
   intro: (
     <>
       Dallas County had 43,946 crashes in 2025 and one active attorney for every 150 residents, according to TxDOT and the State Bar of Texas. We help Dallas personal injury firms reach injured people across DFW with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screened and followed up within minutes.

@@ -8,7 +8,7 @@ const PATH = "/law-firm-marketing/fort-worth-tx";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Fort Worth, TX | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Fort Worth, TX",
   description:
     "Law firm marketing for Fort Worth personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads in Tarrant County.",
   path: PATH,
@@ -20,7 +20,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Texas",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Texas", "/law-firm-marketing/texas"], ["Fort Worth", PATH]],
-  h1: ["", "Law Firm Marketing", "in Fort Worth"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Fort Worth"],
   intro: (
     <>
       Tarrant County had 30,433 crashes in 2025 but only one active attorney for every 376 residents, according to TxDOT and the State Bar of Texas. We help Fort Worth personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screened and followed up within minutes.

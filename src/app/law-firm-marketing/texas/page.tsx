@@ -8,7 +8,7 @@ const PATH = "/law-firm-marketing/texas";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Texas | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Texas",
   description:
     "Law firm marketing for Texas personal injury firms: Meta ads in your own ad account, built around State Bar of Texas rules and 2025 TxDOT crash data.",
   path: PATH,
@@ -19,7 +19,7 @@ const config: CityPageConfig = {
   place: "Texas",
   placeType: "State",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Texas", PATH]],
-  h1: ["", "Law Firm Marketing", "in Texas"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Texas"],
   intro: (
     <>
       TxDOT counted 538,860 reportable crashes in Texas in 2025, one every 59 seconds, and the State Bar lists 118,430 active attorneys. We help Texas personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, filed and written to State Bar of Texas rules.

@@ -9,7 +9,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 const BAR = txBar(71546);
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Houston, TX | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Houston, TX",
   description:
     "Law firm marketing for Houston personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake.",
   path: PATH,
@@ -21,7 +21,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Texas",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Texas", "/law-firm-marketing/texas"], ["Houston", PATH]],
-  h1: ["", "Law Firm Marketing", "in Houston"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Houston"],
   intro: (
     <>
       Harris County had 107,472 crashes in 2025, the most of any Texas county, and 25,911 active attorneys, according to TxDOT and the State Bar of Texas. We help Houston personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screened and followed up within minutes.

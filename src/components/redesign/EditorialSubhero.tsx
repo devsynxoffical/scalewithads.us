@@ -286,9 +286,9 @@ export function EditorialSubhero() {
                 {/* Bottom Card Header-Style Content */}
                 <div className="px-1 py-1 flex flex-col justify-between flex-1 mt-2">
                   <div className="flex items-center justify-between">
-                    <h4 className="text-sm sm:text-base font-black text-stone-950 tracking-tight uppercase font-hero leading-tight group-hover:text-purple-700 transition-colors truncate max-w-[190px]">
+                    <p className="text-sm sm:text-base font-black text-stone-950 tracking-tight uppercase font-hero leading-tight group-hover:text-purple-700 transition-colors truncate max-w-[190px]">
                       {client.name}
-                    </h4>
+                    </p>
                     <span className="text-[10px] font-mono font-extrabold text-stone-400 group-hover:text-purple-600">
                       ★ 5.0
                     </span>

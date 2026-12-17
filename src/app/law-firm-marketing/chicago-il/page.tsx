@@ -13,7 +13,7 @@ const TRENDS = "https://idot.illinois.gov/content/dam/soi/en/web/idot/documents/
 const ARDC = "https://www.iardc.org/Files/AnnualReports/AnnualReport2025Highlights.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Chicago, IL | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Chicago, IL",
   description:
     "Law firm marketing for Chicago personal injury firms: Meta ads, screened leads and fast intake, planned around Illinois lawyer advertising rules.",
   path: PATH,
@@ -25,7 +25,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Illinois",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Chicago", PATH]],
-  h1: ["", "Law Firm Marketing", "in Chicago"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Chicago"],
   intro: (
     <>
       Cook County had 164,559 traffic crashes in 2024 and is home to 47,089 registered lawyers, according to IDOT and the ARDC. That is a lot of demand and a lot of competition. We help Chicago personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screened and followed up within minutes.

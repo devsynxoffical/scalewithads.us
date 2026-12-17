@@ -270,7 +270,7 @@ export default function ServicesPage() {
                     30+
                   </div>
                   <div>
-                    <h4 className="text-sm font-extrabold text-stone-950 uppercase font-hero">30+ Ad Hooks Monthly</h4>
+                    <h3 className="text-sm font-extrabold text-stone-950 uppercase font-hero">30+ Ad Hooks Monthly</h3>
                     <p className="text-xs text-stone-600 font-medium mt-0.5">Continuous creative iteration preventing ad fatigue and maintaining stable ROAS.</p>
                   </div>
                 </div>
@@ -280,7 +280,7 @@ export default function ServicesPage() {
                     VSL
                   </div>
                   <div>
-                    <h4 className="text-sm font-extrabold text-stone-950 uppercase font-hero">VSL Scripting & Storyboards</h4>
+                    <h3 className="text-sm font-extrabold text-stone-950 uppercase font-hero">VSL Scripting & Storyboards</h3>
                     <p className="text-xs text-stone-600 font-medium mt-0.5">Psychologically-driven longform video scripts crafted to build trust and authority.</p>
                   </div>
                 </div>
@@ -290,7 +290,7 @@ export default function ServicesPage() {
                     UGC
                   </div>
                   <div>
-                    <h4 className="text-sm font-extrabold text-stone-950 uppercase font-hero">UGC & Motion Design</h4>
+                    <h3 className="text-sm font-extrabold text-stone-950 uppercase font-hero">UGC & Motion Design</h3>
                     <p className="text-xs text-stone-600 font-medium mt-0.5">Authentic user-generated video ads combined with high-end kinetic typography.</p>
                   </div>
                 </div>
@@ -353,7 +353,7 @@ export default function ServicesPage() {
                     01
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-stone-950 uppercase font-hero">High-Ticket VSL Landing Page</h4>
+                    <h3 className="text-base font-extrabold text-stone-950 uppercase font-hero">High-Ticket VSL Landing Page</h3>
                     <p className="text-xs text-stone-600 font-medium">Fast-loading, mobile-optimized VSL page with video stream and booking trigger.</p>
                   </div>
                 </div>
@@ -365,7 +365,7 @@ export default function ServicesPage() {
                     02
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-stone-950 uppercase font-hero">Multi-Validation Lead Filtering</h4>
+                    <h3 className="text-base font-extrabold text-stone-950 uppercase font-hero">Multi-Validation Lead Filtering</h3>
                     <p className="text-xs text-stone-600 font-medium">Multi-step qualification questionnaire filtering leads based on budget and intent.</p>
                   </div>
                 </div>
@@ -377,7 +377,7 @@ export default function ServicesPage() {
                     03
                   </div>
                   <div>
-                    <h4 className="text-base font-extrabold text-stone-950 uppercase font-hero">Direct Calendar & CRM Automation</h4>
+                    <h3 className="text-base font-extrabold text-stone-950 uppercase font-hero">Direct Calendar & CRM Automation</h3>
                     <p className="text-xs text-stone-600 font-medium">Instant SMS, Email, and WhatsApp confirmation sequence to maximize show-up rate.</p>
                   </div>
                 </div>

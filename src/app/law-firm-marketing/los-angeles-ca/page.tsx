@@ -8,7 +8,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 const RULES = "https://www.calbar.ca.gov/sites/default/files/portals/0/documents/rules/Rules-of-Professional-Conduct-7.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Los Angeles, CA | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Los Angeles, CA",
   description:
     "Law firm marketing for Los Angeles personal injury firms: Meta ads, screened case leads and fast intake, built around California's attorney ad rules.",
   path: PATH,
@@ -20,7 +20,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "California",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Los Angeles", PATH]],
-  h1: ["", "Law Firm Marketing", "in Los Angeles"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Los Angeles"],
   intro: (
     <>
       Los Angeles is one of the most crowded legal advertising markets in the country, and personal injury firms compete for the same injured people on billboards, buses, TV and search. We help LA firms reach people earlier with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screen every inquiry and get it to intake in minutes.

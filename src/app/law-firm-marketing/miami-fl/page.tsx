@@ -11,7 +11,7 @@ const FILING = "https://www.floridabar.org/ethics/etad/advertising-filing-requir
 const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Miami, FL | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Miami, FL",
   description:
     "Law firm marketing for Miami personal injury firms: Meta ads in English and Spanish, Florida Bar compliant creative, screened leads and fast intake.",
   path: PATH,
@@ -23,7 +23,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Florida",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Florida", "/law-firm-marketing/florida"], ["Miami", PATH]],
-  h1: ["", "Law Firm Marketing", "in Miami"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Miami"],
   intro: (
     <>
       Miami-Dade recorded 60,000 crashes in 2024, according to the state&apos;s own crash report. For a Miami personal injury firm, the challenge is not demand but reaching those people first, in the right language, with ads that pass Florida Bar review. We run that system in <strong className="text-stone-950">your own ad account</strong>.
