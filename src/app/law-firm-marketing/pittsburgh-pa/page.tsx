@@ -9,7 +9,7 @@ const RULES = "https://www.padisciplinaryboard.org/for-attorneys/rules/rule/3/th
 const REPORT = "https://www.padisciplinaryboard.org/Storage/media/pdfs/20260319/145428-2025annualreport.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Pittsburgh, PA | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Pittsburgh, PA",
   description:
     "Law firm marketing for Pittsburgh personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads.",
   path: PATH,
@@ -21,7 +21,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Pennsylvania",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Pittsburgh", PATH]],
-  h1: ["", "Law Firm Marketing", "in Pittsburgh"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Pittsburgh"],
   intro: (
     <>
       Allegheny County has 8,688 active attorneys, the second most in Pennsylvania after Philadelphia, according to the state&apos;s Disciplinary Board. We help Pittsburgh personal injury firms reach injured people across Western Pennsylvania with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screened and followed up within minutes.
@@ -85,8 +85,8 @@ const config: CityPageConfig = {
     ],
   },
   nearby: {
-    title: "Areas we serve around Pittsburgh",
-    intro: "Campaigns can cover the city, Allegheny County or the surrounding counties your firm serves, including:",
+    title: "Areas we serve in Western Pennsylvania",
+    intro: "Campaigns can cover Pittsburgh, Allegheny County or the Western Pennsylvania counties your firm serves, including:",
     places: ["Mt. Lebanon", "Bethel Park", "Monroeville", "McKeesport", "Penn Hills", "Ross Township", "Moon Township", "Cranberry Township", "Washington County", "Butler County", "Westmoreland County", "Beaver County"],
   },
   links: [

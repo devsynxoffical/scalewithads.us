@@ -381,3 +381,17 @@ Not changed: home page (books calls through the calendar), prices, offers, track
 | Next.js .txt data files | e.g. /law-firm-marketing.txt | Indexable | X-Robots-Tag noindex (robots.txt, llms.txt, llms-full.txt and the IndexNow key are excluded) |
 
 Not changed: prices, offers, tracking, legal pages. Left for the owner: Search Console connection, backlinks, business address, cannibalization merges (need Search Console data), making the GitHub repo private, the http to https first hop (Hostinger force-HTTPS setting).
+
+## 2026-12-17 (round 2): Search Console driven on-page fixes (owner request)
+
+Data: Search Console 15 Nov to 14 Dec 2026. All 10 inspected key pages are "Submitted and indexed"; 68 of 76 sitemap pages have impressions. Personal injury city queries rank better than generic ones (personal injury marketing tampa 9.8, pittsburgh 14.7 vs law firm marketing chicago 75, miami 44).
+
+| Change | Pages | Before | After |
+|---|---|---|---|
+| Titles and H1 lead with "Personal Injury Law Firm Marketing" | 18 US state and city pages | "Law Firm Marketing in Tampa, FL \| Scale With Ads" | "Personal Injury Law Firm Marketing in Tampa, FL" (43 to 57 characters) |
+| Western Pennsylvania wording in service area section | /law-firm-marketing/pittsburgh-pa | "Areas we serve around Pittsburgh" | "Areas we serve in Western Pennsylvania" (query "lawyer marketing western pa", 16 impressions, position 22) |
+| Heading order fixed | /, /services, /tracking-and-attribution | H1 to H4 and H2 to H4 jumps | Client names as text, sub-cards H3, feature cards H2 |
+| H1 matches the page topic | /tracking-and-attribution | "SCALEWITHADS OS FEATURES" | "Meta Ads Tracking and Attribution" |
+| Lead form band added | /about, /tracking-and-attribution | No form | Same form, email delivery and generate_lead event as other pages |
+
+Not changed: international page titles (solicitor and lawyer audiences), prices, offers, tracking, homepage calendar booking.

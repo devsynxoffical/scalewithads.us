@@ -12,7 +12,7 @@ const ETAD = "https://www.floridabar.org/ethics/etad/";
 const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Tampa, FL | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Tampa, FL",
   description:
     "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant, screened leads across Tampa Bay.",
   path: PATH,
@@ -24,7 +24,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Florida",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Florida", "/law-firm-marketing/florida"], ["Tampa", PATH]],
-  h1: ["", "Law Firm Marketing", "in Tampa"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Tampa"],
   intro: (
     <>
       Hillsborough County recorded 26,269 crashes in 2024, more than Orange County, according to the state&apos;s crash report. We help Tampa personal injury firms reach injured people across Tampa Bay with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, written and filed to Florida Bar rules.

@@ -5,6 +5,7 @@ import { FloatingNavbar } from "@/components/redesign/FloatingNavbar";
 import { MarqueeTicker } from "@/components/redesign/MarqueeTicker";
 import { CreativeCtaSection } from "@/components/redesign/CreativeCtaSection";
 import { EditorialFooter } from "@/components/redesign/EditorialFooter";
+import { LegalFormBand } from "@/components/leads/LegalFormBand";
 import Link from "next/link";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { FaqSection } from "@/components/redesign/FaqSection";
@@ -73,7 +74,7 @@ export default function FeaturesPage() {
             Proprietary OS Features
           </span>
           <h1 className="text-4xl sm:text-6xl md:text-7xl font-black text-stone-950 tracking-tight mt-6 leading-tight uppercase font-hero">
-            SCALEWITHADS OS FEATURES
+            Meta Ads Tracking and Attribution
           </h1>
           <p className="mt-4 text-stone-600 font-medium text-lg sm:text-xl max-w-2xl mx-auto">
             Everything your brand needs to turn paid advertising into a predictable, high-margin growth engine.
@@ -92,7 +93,7 @@ export default function FeaturesPage() {
                   <Icon className="w-6 h-6" />
                 </div>
                 <div>
-                  <h3 className="text-xl font-black text-stone-950 mb-2">{feat.title}</h3>
+                  <h2 className="text-xl font-black text-stone-950 mb-2">{feat.title}</h2>
                   <p className="text-stone-600 text-sm font-medium leading-relaxed">{feat.desc}</p>
                 </div>
               </div>
@@ -108,6 +109,7 @@ export default function FeaturesPage() {
         answer="Meta ads tracking and attribution is how you connect every ad to the leads, appointments and sales it produces. It combines the Meta Pixel, the Conversions API and your CRM, so you can see real cost per customer by campaign and ad, and Meta can optimize toward the people who actually buy."
       />
       <FaqSection faqs={TRACKING_FAQS} eyebrow="Tracking and attribution FAQ" title={<>Questions about <span className="font-serif italic animate-purple-gradient">tracking.</span></>} />
+      <LegalFormBand industry="Tracking and attribution" title="Track every lead to a signed case" />
       <EditorialFooter />
     </main>
   );

@@ -12,7 +12,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 const BAR_FAQ = "https://www.floridabar.org/about/faq/";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Florida | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Florida",
   description:
     "Law firm marketing for Florida personal injury firms: Meta ads built around Florida Bar advertising rules, screened leads and fast intake follow-up.",
   path: PATH,
@@ -23,7 +23,7 @@ const config: CityPageConfig = {
   place: "Florida",
   placeType: "State",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Florida", PATH]],
-  h1: ["", "Law Firm Marketing", "in Florida"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Florida"],
   intro: (
     <>
       Florida&apos;s lawyer advertising rules include Bar filing and review for many ads, before they ever run. We help Florida personal injury firms run Facebook and Instagram campaigns in <strong className="text-stone-950">your own ad account</strong> that are planned around those rules from day one, with screening and fast follow-up on every lead.

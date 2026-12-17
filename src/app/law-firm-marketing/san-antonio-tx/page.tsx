@@ -8,7 +8,7 @@ const PATH = "/law-firm-marketing/san-antonio-tx";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in San Antonio, TX | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in San Antonio, TX",
   description:
     "Law firm marketing for San Antonio personal injury firms: Meta ads in English and Spanish, State Bar of Texas compliant, with fast intake.",
   path: PATH,
@@ -20,7 +20,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Texas",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Texas", "/law-firm-marketing/texas"], ["San Antonio", PATH]],
-  h1: ["", "Law Firm Marketing", "in San Antonio"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in San Antonio"],
   intro: (
     <>
       Bexar County had 46,744 crashes in 2025, including 17,023 involving a distracted driver, according to TxDOT. We help San Antonio personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, in English and Spanish, screened and followed up within minutes.

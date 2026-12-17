@@ -9,7 +9,7 @@ const RULES = "https://www.padisciplinaryboard.org/for-attorneys/rules/rule/3/th
 const REPORT = "https://www.padisciplinaryboard.org/Storage/media/pdfs/20260319/145428-2025annualreport.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in Philadelphia, PA | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in Philadelphia, PA",
   description:
     "Law firm marketing for Philadelphia personal injury firms: Meta ads, screened leads and fast intake, built around Pennsylvania's lawyer advertising rules.",
   path: PATH,
@@ -21,7 +21,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "Pennsylvania",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["Philadelphia", PATH]],
-  h1: ["", "Law Firm Marketing", "in Philadelphia"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in Philadelphia"],
   intro: (
     <>
       Philadelphia has more practicing lawyers than any other county in Pennsylvania, so standing out takes more than a bigger ad budget. We help Philadelphia personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, written to Pennsylvania&apos;s advertising rules, screened before intake and followed up in minutes.

@@ -10,7 +10,7 @@ const RANK = "https://www.ots.ca.gov/media-and-research/crash-rankings-results/?
 const OTS = "https://www.ots.ca.gov/wp-content/uploads/sites/67/2026/11/CA-Triennial-HSP-2027-2029_FINAL_Remediated.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in San Diego, CA | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing in San Diego, CA",
   description:
     "Law firm marketing for San Diego personal injury firms: Meta ads in your own ad account, written to California rules, with screened leads.",
   path: PATH,
@@ -22,7 +22,7 @@ const config: CityPageConfig = {
   placeType: "City",
   state: "California",
   crumbs: [["Law Firm Marketing", "/law-firm-marketing"], ["California", "/law-firm-marketing/california"], ["San Diego", PATH]],
-  h1: ["", "Law Firm Marketing", "in San Diego"],
+  h1: ["Personal Injury", "Law Firm Marketing", "in San Diego"],
   intro: (
     <>
       San Diego County ranked first of California&apos;s 58 counties for motorcycle crash victims in 2023, with 1,693 killed and injured, according to the Office of Traffic Safety. We help San Diego personal injury firms reach injured people with Facebook and Instagram ads in <strong className="text-stone-950">your own ad account</strong>, screened and followed up within minutes.
