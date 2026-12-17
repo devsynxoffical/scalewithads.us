@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Fort Worth, TX | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Fort Worth, TX"
 description: "Law firm marketing for Fort Worth personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads in Tarrant County."
 url: https://www.scalewithads.us/law-firm-marketing/fort-worth-tx
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Fort Worth , Texas
-# Law Firm Marketing in Fort Worth
+# Personal Injury Law Firm Marketing in Fort Worth
 Tarrant County had 30,433 crashes in 2025 but only one active attorney for every 376 residents, according to TxDOT and the State Bar of Texas. We help Fort Worth personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

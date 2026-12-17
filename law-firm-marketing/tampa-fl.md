@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Tampa, FL | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Tampa, FL"
 description: "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant, screened leads across Tampa Bay."
 url: https://www.scalewithads.us/law-firm-marketing/tampa-fl
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Tampa , Florida
-# Law Firm Marketing in Tampa
+# Personal Injury Law Firm Marketing in Tampa
 Hillsborough County recorded 26,269 crashes in 2024, more than Orange County, according to the state's crash report. We help Tampa personal injury firms reach injured people across Tampa Bay with Facebook and Instagram ads in your own ad account , written and filed to Florida Bar rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads

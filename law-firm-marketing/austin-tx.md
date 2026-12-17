@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Austin, TX | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Austin, TX"
 description: "Law firm marketing for Austin personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County."
 url: https://www.scalewithads.us/law-firm-marketing/austin-tx
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Austin , Texas
-# Law Firm Marketing in Austin
+# Personal Injury Law Firm Marketing in Austin
 Travis County had 15,939 crashes in 2025 and one active attorney for every 119 residents, a higher lawyer density than Dallas, Harris or Bexar County, according to TxDOT and the State Bar of Texas. We help Austin personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

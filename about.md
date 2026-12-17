@@ -144,6 +144,8 @@ Campaigns typically go live 14 to 21 days after the kickoff call.
 ## Ready To Build A Predictable Client Acquisition System?
 Stop guessing. Stop relying on referrals. Stop switching agencies. Install a complete Client Acquisition System that consistently attracts, qualifies, nurtures, and books premium clients, so you can focus on closing deals and scaling your business.
 [BOOK YOUR FREE STRATEGY CALL](https://www.scalewithads.us/contact)
+## Talk to our team about your firm
+Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
 
 ---
 Book a free strategy call: https://www.scalewithads.us/contact

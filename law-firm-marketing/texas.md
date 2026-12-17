@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Texas | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Texas"
 description: "Law firm marketing for Texas personal injury firms: Meta ads in your own ad account, built around State Bar of Texas rules and 2025 TxDOT crash data."
 url: https://www.scalewithads.us/law-firm-marketing/texas
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Texas
-# Law Firm Marketing in Texas
+# Personal Injury Law Firm Marketing in Texas
 TxDOT counted 538,860 reportable crashes in Texas in 2025, one every 59 seconds, and the State Bar lists 118,430 active attorneys. We help Texas personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , filed and written to State Bar of Texas rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads

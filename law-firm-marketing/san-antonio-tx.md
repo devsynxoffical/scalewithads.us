@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in San Antonio, TX | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in San Antonio, TX"
 description: "Law firm marketing for San Antonio personal injury firms: Meta ads in English and Spanish, State Bar of Texas compliant, with fast intake."
 url: https://www.scalewithads.us/law-firm-marketing/san-antonio-tx
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 San Antonio , Texas
-# Law Firm Marketing in San Antonio
+# Personal Injury Law Firm Marketing in San Antonio
 Bexar County had 46,744 crashes in 2025, including 17,023 involving a distracted driver, according to TxDOT. We help San Antonio personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , in English and Spanish, screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

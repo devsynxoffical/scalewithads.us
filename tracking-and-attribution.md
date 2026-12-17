@@ -6,19 +6,19 @@ url: https://www.scalewithads.us/tracking-and-attribution
 
 [Book Call](https://www.scalewithads.us/contact)
 Proprietary OS Features
-# SCALEWITHADS OS FEATURES
+# Meta Ads Tracking and Attribution
 Everything your brand needs to turn paid advertising into a predictable, high-margin growth engine.
-### Real-Time ROAS Dashboard
+## Real-Time ROAS Dashboard
 Live multi-channel dashboard tracking spend, revenue, customer acquisition cost, and return on ad spend in real-time.
-### Pixel-Perfect CAPI Attribution
+## Pixel-Perfect CAPI Attribution
 Bypass iOS tracking limitations with first-party server-side conversion tracking that feeds clean data back to ad algorithms.
-### 30+ Hooks Creative Engine
+## 30+ Hooks Creative Engine
 Continuous creative testing pipeline delivering VSL scripts, UGC creator videos, and high-converting image carousels.
-### Automated Spend Safeguards
+## Automated Spend Safeguards
 Rule-based triggers that automatically scale winning ad sets and pause underperforming creatives before burning budget.
-### Omnichannel Bid Strategy
+## Omnichannel Bid Strategy
 Synchronized bidding across Meta, TikTok, Google Search, and YouTube PMax for maximum brand reach and high intent sales.
-### 24/7 Slack & Client Portal
+## 24/7 Slack & Client Portal
 Direct communication line with your dedicated media buying team and weekly recorded video breakdown walkthroughs.
 SUSTAINING GROWTH
 E-COMMERCE SCALE
@@ -60,6 +60,8 @@ Most advertisers run both. The Pixel records actions in the browser, and the Con
 Cost per lead hides lead quality. When you send qualified lead, appointment and sale events back to Meta, you can see what each customer really costs, and the algorithm can optimize toward people who actually convert.
 Spend, leads, cost per lead, qualified leads, appointments and sales or signed cases, by campaign and ad, so budget decisions are based on revenue instead of clicks.
 You do. Tracking runs in your own ad account, Pixel and CRM, and stays with your business if we stop working together.
+## Track every lead to a signed case
+Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
 
 ---
 Book a free strategy call: https://www.scalewithads.us/contact

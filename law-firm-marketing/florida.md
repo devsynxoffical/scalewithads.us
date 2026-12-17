@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Florida | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Florida"
 description: "Law firm marketing for Florida personal injury firms: Meta ads built around Florida Bar advertising rules, screened leads and fast intake follow-up."
 url: https://www.scalewithads.us/law-firm-marketing/florida
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Florida
-# Law Firm Marketing in Florida
+# Personal Injury Law Firm Marketing in Florida
 Florida's lawyer advertising rules include Bar filing and review for many ads, before they ever run. We help Florida personal injury firms run Facebook and Instagram campaigns in your own ad account that are planned around those rules from day one, with screening and fast follow-up on every lead.
 12+ Years Experience
 $50M+ Managed in Meta Ads

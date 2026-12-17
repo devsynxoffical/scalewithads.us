@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Jacksonville, FL | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Jacksonville, FL"
 description: "Law firm marketing for Jacksonville personal injury firms: Meta ads in your own account, Florida Bar compliant, screened leads across Duval County."
 url: https://www.scalewithads.us/law-firm-marketing/jacksonville-fl
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Jacksonville , Florida
-# Law Firm Marketing in Jacksonville
+# Personal Injury Law Firm Marketing in Jacksonville
 Duval County, which shares a consolidated government with Jacksonville, recorded 23,013 crashes and 15,480 injuries in 2024, according to the state's crash report. We help Jacksonville personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written and filed to Florida Bar rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads

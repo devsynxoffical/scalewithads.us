@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Pittsburgh, PA | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Pittsburgh, PA"
 description: "Law firm marketing for Pittsburgh personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads."
 url: https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Pittsburgh , Pennsylvania
-# Law Firm Marketing in Pittsburgh
+# Personal Injury Law Firm Marketing in Pittsburgh
 Allegheny County has 8,688 active attorneys, the second most in Pennsylvania after Philadelphia, according to the state's Disciplinary Board. We help Pittsburgh personal injury firms reach injured people across Western Pennsylvania with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -89,8 +89,8 @@ Cost per lead from published legal campaigns Campaign Cost per lead Ad spend Dat
 530 leads in 7 days for a Texas personal injury firm $26.93 $14,270 Jun 1 to Jun 7, 2026
 203 MVA leads in 21 days across 5 campaigns $18.69 $3,793.86 Jul 1 to Jul 21, 2026
 Past results from published client dashboards. Costs depend on state, case type, offer and intake speed; they are not a quote or a guarantee.
-## Areas we serve around Pittsburgh
-Campaigns can cover the city, Allegheny County or the surrounding counties your firm serves, including:
+## Areas we serve in Western Pennsylvania
+Campaigns can cover Pittsburgh, Allegheny County or the Western Pennsylvania counties your firm serves, including:
 Mt. Lebanon, Bethel Park, Monroeville, McKeesport, Penn Hills, Ross Township, Moon Township, Cranberry Township, Washington County, Butler County, Westmoreland County, Beaver County .
 ## Related pages
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)

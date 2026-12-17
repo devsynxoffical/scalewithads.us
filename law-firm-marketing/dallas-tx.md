@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Dallas, TX | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Dallas, TX"
 description: "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW."
 url: https://www.scalewithads.us/law-firm-marketing/dallas-tx
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Dallas , Texas
-# Law Firm Marketing in Dallas
+# Personal Injury Law Firm Marketing in Dallas
 Dallas County had 43,946 crashes in 2025 and one active attorney for every 150 residents, according to TxDOT and the State Bar of Texas. We help Dallas personal injury firms reach injured people across DFW with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

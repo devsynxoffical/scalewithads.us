@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Los Angeles, CA | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Los Angeles, CA"
 description: "Law firm marketing for Los Angeles personal injury firms: Meta ads, screened case leads and fast intake, built around California's attorney ad rules."
 url: https://www.scalewithads.us/law-firm-marketing/los-angeles-ca
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Los Angeles , California
-# Law Firm Marketing in Los Angeles
+# Personal Injury Law Firm Marketing in Los Angeles
 Los Angeles is one of the most crowded legal advertising markets in the country, and personal injury firms compete for the same injured people on billboards, buses, TV and search. We help LA firms reach people earlier with Facebook and Instagram ads in your own ad account , screen every inquiry and get it to intake in minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

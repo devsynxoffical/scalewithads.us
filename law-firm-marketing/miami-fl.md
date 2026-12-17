@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Miami, FL | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Miami, FL"
 description: "Law firm marketing for Miami personal injury firms: Meta ads in English and Spanish, Florida Bar compliant creative, screened leads and fast intake."
 url: https://www.scalewithads.us/law-firm-marketing/miami-fl
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Miami , Florida
-# Law Firm Marketing in Miami
+# Personal Injury Law Firm Marketing in Miami
 Miami-Dade recorded 60,000 crashes in 2024, according to the state's own crash report. For a Miami personal injury firm, the challenge is not demand but reaching those people first, in the right language, with ads that pass Florida Bar review. We run that system in your own ad account .
 12+ Years Experience
 $50M+ Managed in Meta Ads

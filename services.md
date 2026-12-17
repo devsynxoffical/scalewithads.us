@@ -57,13 +57,13 @@ SERVICE PILLAR 01
 ## Creatives creation.
 Every Meta campaign lives or dies on the creative. We script, design and edit video, UGC-style, image and carousel ads, then test new hooks every week. Winning ads get more budget, and weak ones are cut quickly so you are not paying for ads that do not convert.
 30+
-30+ Ad Hooks Monthly
+### 30+ Ad Hooks Monthly
 Continuous creative iteration preventing ad fatigue and maintaining stable ROAS.
 VSL
-VSL Scripting & Storyboards
+### VSL Scripting & Storyboards
 Psychologically-driven longform video scripts crafted to build trust and authority.
 UGC
-UGC & Motion Design
+### UGC & Motion Design
 Authentic user-generated video ads combined with high-end kinetic typography.
 [Deploy Creatives Engine](https://www.scalewithads.us/contact)
 ★ CREATIVE WORKFLOW
@@ -72,13 +72,13 @@ Authentic user-generated video ads combined with high-end kinetic typography.
 - 3. High-Ticket Graphic & Motion Edits COMPLETED
 - 4. Weekly Creative Drop & Angle A/B Test LIVE SCALING
 01
-High-Ticket VSL Landing Page
+### High-Ticket VSL Landing Page
 Fast-loading, mobile-optimized VSL page with video stream and booking trigger.
 02
-Multi-Validation Lead Filtering
+### Multi-Validation Lead Filtering
 Multi-step qualification questionnaire filtering leads based on budget and intent.
 03
-Direct Calendar & CRM Automation
+### Direct Calendar & CRM Automation
 Instant SMS, Email, and WhatsApp confirmation sequence to maximize show-up rate.
 SERVICE PILLAR 02
 ## Conversion architecture.

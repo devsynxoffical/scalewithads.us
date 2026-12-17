@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Houston, TX | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Houston, TX"
 description: "Law firm marketing for Houston personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake."
 url: https://www.scalewithads.us/law-firm-marketing/houston-tx
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Houston , Texas
-# Law Firm Marketing in Houston
+# Personal Injury Law Firm Marketing in Houston
 Harris County had 107,472 crashes in 2025, the most of any Texas county, and 25,911 active attorneys, according to TxDOT and the State Bar of Texas. We help Houston personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

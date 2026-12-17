@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Chicago, IL | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Chicago, IL"
 description: "Law firm marketing for Chicago personal injury firms: Meta ads, screened leads and fast intake, planned around Illinois lawyer advertising rules."
 url: https://www.scalewithads.us/law-firm-marketing/chicago-il
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Chicago , Illinois
-# Law Firm Marketing in Chicago
+# Personal Injury Law Firm Marketing in Chicago
 Cook County had 164,559 traffic crashes in 2024 and is home to 47,089 registered lawyers, according to IDOT and the ARDC. That is a lot of demand and a lot of competition. We help Chicago personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

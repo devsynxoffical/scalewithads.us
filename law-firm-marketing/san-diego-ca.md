@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in San Diego, CA | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in San Diego, CA"
 description: "Law firm marketing for San Diego personal injury firms: Meta ads in your own ad account, written to California rules, with screened leads."
 url: https://www.scalewithads.us/law-firm-marketing/san-diego-ca
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 San Diego , California
-# Law Firm Marketing in San Diego
+# Personal Injury Law Firm Marketing in San Diego
 San Diego County ranked first of California's 58 counties for motorcycle crash victims in 2023, with 1,693 killed and injured, according to the Office of Traffic Safety. We help San Diego personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

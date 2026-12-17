@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in California | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in California"
 description: "Law firm marketing for California personal injury firms: Meta ads in your own ad account, written to California Rules 7.1 to 7.5, with 2024 crash data."
 url: https://www.scalewithads.us/law-firm-marketing/california
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 California
-# Law Firm Marketing in California
+# Personal Injury Law Firm Marketing in California
 3,876 people were killed on California roads in 2024, about 11 a day, with about 46 more seriously injured every day, according to the state Office of Traffic Safety. We help California personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written to the State Bar's advertising rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads

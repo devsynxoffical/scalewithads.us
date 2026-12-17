@@ -1,12 +1,12 @@
 ---
-title: "Law Firm Marketing in Philadelphia, PA | Scale With Ads"
+title: "Personal Injury Law Firm Marketing in Philadelphia, PA"
 description: "Law firm marketing for Philadelphia personal injury firms: Meta ads, screened leads and fast intake, built around Pennsylvania's lawyer advertising rules."
 url: https://www.scalewithads.us/law-firm-marketing/philadelphia-pa
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Philadelphia , Pennsylvania
-# Law Firm Marketing in Philadelphia
+# Personal Injury Law Firm Marketing in Philadelphia
 Philadelphia has more practicing lawyers than any other county in Pennsylvania, so standing out takes more than a bigger ad budget. We help Philadelphia personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written to Pennsylvania's advertising rules, screened before intake and followed up in minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads

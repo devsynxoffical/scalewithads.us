@@ -450,13 +450,13 @@ SERVICE PILLAR 01
 ## Creatives creation.
 Every Meta campaign lives or dies on the creative. We script, design and edit video, UGC-style, image and carousel ads, then test new hooks every week. Winning ads get more budget, and weak ones are cut quickly so you are not paying for ads that do not convert.
 30+
-30+ Ad Hooks Monthly
+### 30+ Ad Hooks Monthly
 Continuous creative iteration preventing ad fatigue and maintaining stable ROAS.
 VSL
-VSL Scripting & Storyboards
+### VSL Scripting & Storyboards
 Psychologically-driven longform video scripts crafted to build trust and authority.
 UGC
-UGC & Motion Design
+### UGC & Motion Design
 Authentic user-generated video ads combined with high-end kinetic typography.
 [Deploy Creatives Engine](https://www.scalewithads.us/contact)
 ★ CREATIVE WORKFLOW
@@ -465,13 +465,13 @@ Authentic user-generated video ads combined with high-end kinetic typography.
 - 3. High-Ticket Graphic & Motion Edits COMPLETED
 - 4. Weekly Creative Drop & Angle A/B Test LIVE SCALING
 01
-High-Ticket VSL Landing Page
+### High-Ticket VSL Landing Page
 Fast-loading, mobile-optimized VSL page with video stream and booking trigger.
 02
-Multi-Validation Lead Filtering
+### Multi-Validation Lead Filtering
 Multi-step qualification questionnaire filtering leads based on budget and intent.
 03
-Direct Calendar & CRM Automation
+### Direct Calendar & CRM Automation
 Instant SMS, Email, and WhatsApp confirmation sequence to maximize show-up rate.
 SERVICE PILLAR 02
 ## Conversion architecture.
@@ -2558,11 +2558,11 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/florida
-Title: Law Firm Marketing in Florida | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Florida
 
 [Book Call](https://www.scalewithads.us/contact)
 Florida
-# Law Firm Marketing in Florida
+# Personal Injury Law Firm Marketing in Florida
 Florida's lawyer advertising rules include Bar filing and review for many ads, before they ever run. We help Florida personal injury firms run Facebook and Instagram campaigns in your own ad account that are planned around those rules from day one, with screening and fast follow-up on every lead.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -2699,11 +2699,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/miami-fl
-Title: Law Firm Marketing in Miami, FL | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Miami, FL
 
 [Book Call](https://www.scalewithads.us/contact)
 Miami , Florida
-# Law Firm Marketing in Miami
+# Personal Injury Law Firm Marketing in Miami
 Miami-Dade recorded 60,000 crashes in 2024, according to the state's own crash report. For a Miami personal injury firm, the challenge is not demand but reaching those people first, in the right language, with ads that pass Florida Bar review. We run that system in your own ad account .
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -2839,11 +2839,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/chicago-il
-Title: Law Firm Marketing in Chicago, IL | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Chicago, IL
 
 [Book Call](https://www.scalewithads.us/contact)
 Chicago , Illinois
-# Law Firm Marketing in Chicago
+# Personal Injury Law Firm Marketing in Chicago
 Cook County had 164,559 traffic crashes in 2024 and is home to 47,089 registered lawyers, according to IDOT and the ARDC. That is a lot of demand and a lot of competition. We help Chicago personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -2978,11 +2978,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/los-angeles-ca
-Title: Law Firm Marketing in Los Angeles, CA | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Los Angeles, CA
 
 [Book Call](https://www.scalewithads.us/contact)
 Los Angeles , California
-# Law Firm Marketing in Los Angeles
+# Personal Injury Law Firm Marketing in Los Angeles
 Los Angeles is one of the most crowded legal advertising markets in the country, and personal injury firms compete for the same injured people on billboards, buses, TV and search. We help LA firms reach people earlier with Facebook and Instagram ads in your own ad account , screen every inquiry and get it to intake in minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -3095,11 +3095,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/philadelphia-pa
-Title: Law Firm Marketing in Philadelphia, PA | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Philadelphia, PA
 
 [Book Call](https://www.scalewithads.us/contact)
 Philadelphia , Pennsylvania
-# Law Firm Marketing in Philadelphia
+# Personal Injury Law Firm Marketing in Philadelphia
 Philadelphia has more practicing lawyers than any other county in Pennsylvania, so standing out takes more than a bigger ad budget. We help Philadelphia personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written to Pennsylvania's advertising rules, screened before intake and followed up in minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -3852,11 +3852,11 @@ We review your case types, your market and what your regulator allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/texas
-Title: Law Firm Marketing in Texas | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Texas
 
 [Book Call](https://www.scalewithads.us/contact)
 Texas
-# Law Firm Marketing in Texas
+# Personal Injury Law Firm Marketing in Texas
 TxDOT counted 538,860 reportable crashes in Texas in 2025, one every 59 seconds, and the State Bar lists 118,430 active attorneys. We help Texas personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , filed and written to State Bar of Texas rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -3991,11 +3991,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/houston-tx
-Title: Law Firm Marketing in Houston, TX | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Houston, TX
 
 [Book Call](https://www.scalewithads.us/contact)
 Houston , Texas
-# Law Firm Marketing in Houston
+# Personal Injury Law Firm Marketing in Houston
 Harris County had 107,472 crashes in 2025, the most of any Texas county, and 25,911 active attorneys, according to TxDOT and the State Bar of Texas. We help Houston personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4130,11 +4130,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/dallas-tx
-Title: Law Firm Marketing in Dallas, TX | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Dallas, TX
 
 [Book Call](https://www.scalewithads.us/contact)
 Dallas , Texas
-# Law Firm Marketing in Dallas
+# Personal Injury Law Firm Marketing in Dallas
 Dallas County had 43,946 crashes in 2025 and one active attorney for every 150 residents, according to TxDOT and the State Bar of Texas. We help Dallas personal injury firms reach injured people across DFW with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4269,11 +4269,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/san-antonio-tx
-Title: Law Firm Marketing in San Antonio, TX | Scale With Ads
+Title: Personal Injury Law Firm Marketing in San Antonio, TX
 
 [Book Call](https://www.scalewithads.us/contact)
 San Antonio , Texas
-# Law Firm Marketing in San Antonio
+# Personal Injury Law Firm Marketing in San Antonio
 Bexar County had 46,744 crashes in 2025, including 17,023 involving a distracted driver, according to TxDOT. We help San Antonio personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , in English and Spanish, screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4408,11 +4408,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/california
-Title: Law Firm Marketing in California | Scale With Ads
+Title: Personal Injury Law Firm Marketing in California
 
 [Book Call](https://www.scalewithads.us/contact)
 California
-# Law Firm Marketing in California
+# Personal Injury Law Firm Marketing in California
 3,876 people were killed on California roads in 2024, about 11 a day, with about 46 more seriously injured every day, according to the state Office of Traffic Safety. We help California personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written to the State Bar's advertising rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4550,11 +4550,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/san-diego-ca
-Title: Law Firm Marketing in San Diego, CA | Scale With Ads
+Title: Personal Injury Law Firm Marketing in San Diego, CA
 
 [Book Call](https://www.scalewithads.us/contact)
 San Diego , California
-# Law Firm Marketing in San Diego
+# Personal Injury Law Firm Marketing in San Diego
 San Diego County ranked first of California's 58 counties for motorcycle crash victims in 2023, with 1,693 killed and injured, according to the Office of Traffic Safety. We help San Diego personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4688,11 +4688,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/orlando-fl
-Title: Law Firm Marketing in Orlando, FL | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Orlando, FL
 
 [Book Call](https://www.scalewithads.us/contact)
 Orlando , Florida
-# Law Firm Marketing in Orlando
+# Personal Injury Law Firm Marketing in Orlando
 Orange County recorded 25,415 crashes and 19,495 injuries in 2024, according to the state's crash report. We help Orlando personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written and filed to Florida Bar rules, in English and Spanish where your intake can serve both.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4827,11 +4827,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/tampa-fl
-Title: Law Firm Marketing in Tampa, FL | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Tampa, FL
 
 [Book Call](https://www.scalewithads.us/contact)
 Tampa , Florida
-# Law Firm Marketing in Tampa
+# Personal Injury Law Firm Marketing in Tampa
 Hillsborough County recorded 26,269 crashes in 2024, more than Orange County, according to the state's crash report. We help Tampa personal injury firms reach injured people across Tampa Bay with Facebook and Instagram ads in your own ad account , written and filed to Florida Bar rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -4966,11 +4966,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/austin-tx
-Title: Law Firm Marketing in Austin, TX | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Austin, TX
 
 [Book Call](https://www.scalewithads.us/contact)
 Austin , Texas
-# Law Firm Marketing in Austin
+# Personal Injury Law Firm Marketing in Austin
 Travis County had 15,939 crashes in 2025 and one active attorney for every 119 residents, a higher lawyer density than Dallas, Harris or Bexar County, according to TxDOT and the State Bar of Texas. We help Austin personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -5105,11 +5105,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/fort-worth-tx
-Title: Law Firm Marketing in Fort Worth, TX | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Fort Worth, TX
 
 [Book Call](https://www.scalewithads.us/contact)
 Fort Worth , Texas
-# Law Firm Marketing in Fort Worth
+# Personal Injury Law Firm Marketing in Fort Worth
 Tarrant County had 30,433 crashes in 2025 but only one active attorney for every 376 residents, according to TxDOT and the State Bar of Texas. We help Fort Worth personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -5244,11 +5244,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/jacksonville-fl
-Title: Law Firm Marketing in Jacksonville, FL | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Jacksonville, FL
 
 [Book Call](https://www.scalewithads.us/contact)
 Jacksonville , Florida
-# Law Firm Marketing in Jacksonville
+# Personal Injury Law Firm Marketing in Jacksonville
 Duval County, which shares a consolidated government with Jacksonville, recorded 23,013 crashes and 15,480 injuries in 2024, according to the state's crash report. We help Jacksonville personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written and filed to Florida Bar rules.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -5383,11 +5383,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/fort-lauderdale-fl
-Title: Law Firm Marketing in Fort Lauderdale, FL | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Fort Lauderdale, FL
 
 [Book Call](https://www.scalewithads.us/contact)
 Fort Lauderdale , Florida
-# Law Firm Marketing in Fort Lauderdale
+# Personal Injury Law Firm Marketing in Fort Lauderdale
 Broward County recorded 38,338 crashes and 23,115 injuries in 2024, according to the state's crash report. We help Fort Lauderdale personal injury firms reach injured people with Facebook and Instagram ads in your own ad account , written and filed to Florida Bar rules, in English and Spanish where your intake can serve both.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -5522,11 +5522,11 @@ We review your case types, your market and what your state bar allows before we 
 ---
 
 URL: https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa
-Title: Law Firm Marketing in Pittsburgh, PA | Scale With Ads
+Title: Personal Injury Law Firm Marketing in Pittsburgh, PA
 
 [Book Call](https://www.scalewithads.us/contact)
 Pittsburgh , Pennsylvania
-# Law Firm Marketing in Pittsburgh
+# Personal Injury Law Firm Marketing in Pittsburgh
 Allegheny County has 8,688 active attorneys, the second most in Pennsylvania after Philadelphia, according to the state's Disciplinary Board. We help Pittsburgh personal injury firms reach injured people across Western Pennsylvania with Facebook and Instagram ads in your own ad account , screened and followed up within minutes.
 12+ Years Experience
 $50M+ Managed in Meta Ads
@@ -5609,8 +5609,8 @@ Cost per lead from published legal campaigns Campaign Cost per lead Ad spend Dat
 530 leads in 7 days for a Texas personal injury firm $26.93 $14,270 Jun 1 to Jun 7, 2026
 203 MVA leads in 21 days across 5 campaigns $18.69 $3,793.86 Jul 1 to Jul 21, 2026
 Past results from published client dashboards. Costs depend on state, case type, offer and intake speed; they are not a quote or a guarantee.
-## Areas we serve around Pittsburgh
-Campaigns can cover the city, Allegheny County or the surrounding counties your firm serves, including:
+## Areas we serve in Western Pennsylvania
+Campaigns can cover Pittsburgh, Allegheny County or the Western Pennsylvania counties your firm serves, including:
 Mt. Lebanon, Bethel Park, Monroeville, McKeesport, Penn Hills, Ross Township, Moon Township, Cranberry Township, Washington County, Butler County, Westmoreland County, Beaver County .
 ## Related pages
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
@@ -8236,19 +8236,19 @@ Title: Meta Ads Tracking and Attribution | Scale With Ads
 
 [Book Call](https://www.scalewithads.us/contact)
 Proprietary OS Features
-# SCALEWITHADS OS FEATURES
+# Meta Ads Tracking and Attribution
 Everything your brand needs to turn paid advertising into a predictable, high-margin growth engine.
-### Real-Time ROAS Dashboard
+## Real-Time ROAS Dashboard
 Live multi-channel dashboard tracking spend, revenue, customer acquisition cost, and return on ad spend in real-time.
-### Pixel-Perfect CAPI Attribution
+## Pixel-Perfect CAPI Attribution
 Bypass iOS tracking limitations with first-party server-side conversion tracking that feeds clean data back to ad algorithms.
-### 30+ Hooks Creative Engine
+## 30+ Hooks Creative Engine
 Continuous creative testing pipeline delivering VSL scripts, UGC creator videos, and high-converting image carousels.
-### Automated Spend Safeguards
+## Automated Spend Safeguards
 Rule-based triggers that automatically scale winning ad sets and pause underperforming creatives before burning budget.
-### Omnichannel Bid Strategy
+## Omnichannel Bid Strategy
 Synchronized bidding across Meta, TikTok, Google Search, and YouTube PMax for maximum brand reach and high intent sales.
-### 24/7 Slack & Client Portal
+## 24/7 Slack & Client Portal
 Direct communication line with your dedicated media buying team and weekly recorded video breakdown walkthroughs.
 SUSTAINING GROWTH
 E-COMMERCE SCALE
@@ -8290,6 +8290,8 @@ Most advertisers run both. The Pixel records actions in the browser, and the Con
 Cost per lead hides lead quality. When you send qualified lead, appointment and sale events back to Meta, you can see what each customer really costs, and the algorithm can optimize toward people who actually convert.
 Spend, leads, cost per lead, qualified leads, appointments and sales or signed cases, by campaign and ad, so budget decisions are based on revenue instead of clicks.
 You do. Tracking runs in your own ad account, Pixel and CRM, and stays with your business if we stop working together.
+## Track every lead to a signed case
+Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
 
 ---
 
@@ -8436,6 +8438,8 @@ Campaigns typically go live 14 to 21 days after the kickoff call.
 ## Ready To Build A Predictable Client Acquisition System?
 Stop guessing. Stop relying on referrals. Stop switching agencies. Install a complete Client Acquisition System that consistently attracts, qualifies, nurtures, and books premium clients, so you can focus on closing deals and scaling your business.
 [BOOK YOUR FREE STRATEGY CALL](https://www.scalewithads.us/contact)
+## Talk to our team about your firm
+Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
 
 ---
 
