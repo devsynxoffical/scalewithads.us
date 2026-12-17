@@ -404,3 +404,12 @@ Not changed: international page titles (solicitor and lawyer audiences), prices,
 | Cross-link from the Facebook rules post | /blog/can-lawyers-advertise-on-facebook | Callout linked nowhere | Callout links the new guide (link only, no other edits) |
 
 Facts are taken only from the official rules already cited on the Texas, Florida, California, Chicago and Philadelphia pages, plus Florida Rule 4-7.22 (qualifying providers). Not legal advice note on the page.
+
+## 2026-12-17 (round 4): Parent company and Google Business Profile (owner request)
+
+| Change | Pages | Before | After |
+|---|---|---|---|
+| Parent company in Organization schema | Every page | No parent company | parentOrganization: Vaishali Media Productions LLC (VMPL), Rajouri Garden, New Delhi, IN, with hasMap and sameAs pointing to its Google Business Profile |
+| Footer link to the Google Business Profile | Every page | No link | "Google Business Profile" in the footer community column |
+
+Street address and postal code were not supplied, so they are not in the schema (TO CONFIRM). The footer copyright line ("ScaleWithAds Inc.") was not changed; legal wording is for the owner to confirm.
