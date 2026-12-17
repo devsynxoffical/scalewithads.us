@@ -177,6 +177,15 @@ export function EditorialFooter() {
                   <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
                 </a>
                 <a
+                  href="https://share.google/mzNtE3dN27B7hNJGo"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
+                >
+                  <span>Google Business Profile</span>
+                  <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
+                </a>
+                <a
                   href="mailto:hello@scalewithads.us"
                   className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors break-all"
                 >

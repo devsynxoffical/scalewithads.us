@@ -89,6 +89,22 @@ export const SITE_JSONLD = {
       telephone: "+91-82877-82334",
       email: "hello@scalewithads.us",
       areaServed: { "@type": "Country", name: "United States" },
+      // Parent company and its Google Business Profile (owner supplied, 17 Dec 2026).
+      // Street address and postal code not supplied: TO CONFIRM before adding.
+      parentOrganization: {
+        "@type": "Organization",
+        "@id": `${SITE_URL}/#vmpl`,
+        name: "Vaishali Media Productions LLC",
+        alternateName: "VMPL",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Rajouri Garden, New Delhi",
+          addressRegion: "Delhi",
+          addressCountry: "IN",
+        },
+        hasMap: "https://share.google/mzNtE3dN27B7hNJGo",
+        sameAs: ["https://www.google.com/search?kgmid=/g/11_08tnv0t", "https://share.google/mzNtE3dN27B7hNJGo"],
+      },
       contactPoint: {
         "@type": "ContactPoint",
         contactType: "sales",
