@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Australia: Meta Ads Within State Rules"
-description: "Law firm marketing in Australia: Facebook and Instagram ads in your own ad account, planned around Rule 36, the Australian Consumer Law and Queensland's PI advertising limits."
+description: "Law firm marketing in Australia: Facebook and Instagram ads in your own account, planned around Rule 36, consumer law and Queensland PI ad limits."
 url: https://www.scalewithads.us/law-firm-marketing/australia
 ---
 
@@ -102,7 +102,12 @@ Sydney, Melbourne, Brisbane, Perth, Adelaide, Gold Coast, Canberra, Newcastle, H
 - [Sydney law firm marketing](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
 ### Law firm marketing in other countries
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 - [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
 - [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
 - [United States](https://www.scalewithads.us/law-firm-marketing)

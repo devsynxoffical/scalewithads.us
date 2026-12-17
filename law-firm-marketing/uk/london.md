@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in London: Meta Ads for Solicitors"
-description: "Law firm marketing for London solicitors: Facebook and Instagram ads in your own ad account, planned around SRA rules, with 2025 London road casualty data by borough."
+description: "Law firm marketing for London solicitors: Facebook and Instagram ads in your own account, planned around SRA rules, with 2025 casualty data."
 url: https://www.scalewithads.us/law-firm-marketing/uk/london
 ---
 
@@ -99,9 +99,17 @@ Westminster, Camden, Islington, Hackney, Tower Hamlets, Southwark, Lambeth, Croy
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [All law firm pages](https://www.scalewithads.us/law-firms)
-### Law firm marketing in other UK areas
+### Law firm marketing in other areas
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
 - [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
+- [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
+- [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
+- [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
+- [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
+- [United States](https://www.scalewithads.us/law-firm-marketing)
 London law firm marketing FAQ
 ## Questions from London firms.
 DfT final results for 2025 record 23,826 reported road casualties in the London region, including 96 people killed and 4,012 killed or seriously injured. Pedal cyclists accounted for 5,673 casualties and pedestrians for 4,704.

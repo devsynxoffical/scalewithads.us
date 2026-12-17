@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in San Antonio, TX | Scale With Ads"
-description: "Law firm marketing for San Antonio personal injury firms: Meta ads in English and Spanish in your own ad account, State Bar of Texas compliant, with fast intake."
+description: "Law firm marketing for San Antonio personal injury firms: Meta ads in English and Spanish, State Bar of Texas compliant, with fast intake."
 url: https://www.scalewithads.us/law-firm-marketing/san-antonio-tx
 ---
 

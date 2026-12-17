@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Toronto: Meta Ads for Ontario Lawyers"
-description: "Law firm marketing for Toronto personal injury lawyers: Facebook and Instagram ads in your own ad account, planned around Law Society of Ontario marketing and contingency fee rules."
+description: "Law firm marketing for Toronto PI lawyers: Facebook and Instagram ads in your own account, planned around Law Society of Ontario marketing rules."
 url: https://www.scalewithads.us/law-firm-marketing/canada/toronto
 ---
 
@@ -99,9 +99,17 @@ Mississauga, Brampton, Vaughan, Markham, Richmond Hill, Scarborough, North York,
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [All law firm pages](https://www.scalewithads.us/law-firms)
-### Law firm marketing in other Canadian areas
+### Law firm marketing in other areas
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
 - [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
+- [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
+- [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
+- [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
+- [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
+- [United States](https://www.scalewithads.us/law-firm-marketing)
 Toronto law firm marketing FAQ
 ## Questions from Toronto firms.
 The Law Society of Ontario treats "best", "super" and "#1" as awards or rankings under Rule 4.2-1. They must genuinely reflect performance, come from a reasonable evaluative process and not be bought, and the LSO says internet advertising needs particular care.

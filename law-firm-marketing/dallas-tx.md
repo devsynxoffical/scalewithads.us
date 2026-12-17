@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Dallas, TX | Scale With Ads"
-description: "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake across DFW."
+description: "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW."
 url: https://www.scalewithads.us/law-firm-marketing/dallas-tx
 ---
 

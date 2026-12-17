@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Jacksonville, FL | Scale With Ads"
-description: "Law firm marketing for Jacksonville personal injury firms: Meta ads in your own ad account, Florida Bar compliant creative, screened leads and fast intake across Duval County."
+description: "Law firm marketing for Jacksonville personal injury firms: Meta ads in your own account, Florida Bar compliant, screened leads across Duval County."
 url: https://www.scalewithads.us/law-firm-marketing/jacksonville-fl
 ---
 

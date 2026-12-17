@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Texas | Scale With Ads"
-description: "Law firm marketing for Texas personal injury firms: Meta ads in your own ad account, built around State Bar of Texas advertising rules, filing and 2025 TxDOT crash data."
+description: "Law firm marketing for Texas personal injury firms: Meta ads in your own ad account, built around State Bar of Texas rules and 2025 TxDOT crash data."
 url: https://www.scalewithads.us/law-firm-marketing/texas
 ---
 

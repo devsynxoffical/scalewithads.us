@@ -1,5 +1,5 @@
 ---
-title: "Meta Ads Agency for Law Firms: Services, Case Leads and Guides"
+title: "Meta Ads Agency for Law Firms: Services and Guides"
 description: "Scale With Ads runs Meta ads for law firms in the firm's own ad account. Every law firm service, case lead type, market, guide and tool in one place."
 url: https://www.scalewithads.us/law-firms
 ---

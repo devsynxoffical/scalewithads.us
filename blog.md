@@ -6,27 +6,15 @@ url: https://www.scalewithads.us/blog
 
 [Book Call](https://www.scalewithads.us/contact)
 Growth Playbook
-# Meta Ads & Funnel strategy blog.
-Practical guides on Facebook targeting, low-ticket funnels and VSL scripts, written from the campaigns our team runs.
-14 in-depth guides Meta Ads Targeting Funnels Creative Legal Marketing Legal Intake
+# Legal Marketing & Meta Ads blog.
+Practical guides on personal injury lead generation, Facebook ads for law firms and intake, written from the campaigns our team runs.
+14 in-depth guides Legal Marketing Legal Intake Meta Ads Targeting Funnels Creative
 Featured guide
-[Meta Ads Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests) November 16, 2026 6 min read
-## [How to Find Hidden Facebook Interests Your Competitors Aren't Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
-A practical workflow for finding hidden Facebook interests in Ads Manager, building tighter interest stacks and testing them without wasting budget.
-By Scale With Ads™ Team [Read article](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
-## More guides
-[Funnels](https://www.scalewithads.us/blog/low-ticket-offer-funnel) November 16, 2026 4 min read
-### [Low-Ticket Offer Funnel: How It Works, With an $847K Example](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
-How a low-ticket offer funnel works, from ad to order bump, upsell and high-ticket backend, plus the numbers from our $847K Meta Ads case study.
-[Read article](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
-[Creative](https://www.scalewithads.us/blog/vsl-script-structure) November 16, 2026 4 min read
-### [VSL Script Structure: An 8-Part Framework for High-Ticket Offers](https://www.scalewithads.us/blog/vsl-script-structure)
-The 8-part VSL script structure we use for high-ticket offers, with a fill-in template and tips for shorter VSLs that run as Meta ads.
-[Read article](https://www.scalewithads.us/blog/vsl-script-structure)
 [Legal Marketing](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) November 23, 2026 4 min read
-### [How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
+## [How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
 How much MVA leads cost under each pricing model, what drives the price, our published cost per lead, and how to find your cost per signed case.
-[Read article](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
+By Scale With Ads™ Team [Read article](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
+## More guides
 [Legal Marketing](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) November 23, 2026 3 min read
 ### [How to Get Workers' Comp Leads: A Practical Guide for Attorneys](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)
 Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
@@ -67,6 +55,18 @@ What the best law firm websites have in common: 12 features that turn visitors i
 ### [Law Firm Names: Rules, Ideas and How to Choose One](https://www.scalewithads.us/blog/law-firm-names)
 How to choose a law firm name: the 5 common naming styles, the ethics rules a name must follow, an 8 step process and the mistakes to avoid.
 [Read article](https://www.scalewithads.us/blog/law-firm-names)
+[Meta Ads Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests) November 16, 2026 6 min read
+### [How to Find Hidden Facebook Interests Your Competitors Aren't Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
+A practical workflow for finding hidden Facebook interests in Ads Manager, building tighter interest stacks and testing them without wasting budget.
+[Read article](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
+[Funnels](https://www.scalewithads.us/blog/low-ticket-offer-funnel) November 16, 2026 4 min read
+### [Low-Ticket Offer Funnel: How It Works, With an $847K Example](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
+How a low-ticket offer funnel works, from ad to order bump, upsell and high-ticket backend, plus the numbers from our $847K Meta Ads case study.
+[Read article](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
+[Creative](https://www.scalewithads.us/blog/vsl-script-structure) November 16, 2026 4 min read
+### [VSL Script Structure: An 8-Part Framework for High-Ticket Offers](https://www.scalewithads.us/blog/vsl-script-structure)
+The 8-part VSL script structure we use for high-ticket offers, with a fill-in template and tips for shorter VSLs that run as Meta ads.
+[Read article](https://www.scalewithads.us/blog/vsl-script-structure)
 Prefer it done for you?
 ## Our done-for-you services
 [Service Personal injury lead generation Exclusive MVA and personal injury case inquiries from Meta Ads run for your firm. View the service](https://www.scalewithads.us/personal-injury-lead-generation) [Service Facebook ads for lawyers Done-for-you Meta Ads for personal injury, workers' comp and mass tort firms. View the service](https://www.scalewithads.us/facebook-ads-for-lawyers) [Case study $847K low-ticket funnel How one Meta Ads funnel turned $255K in ad spend into $847K at a 3.32x ROAS. See the case study](https://www.scalewithads.us/low-ticket-funnel-case-study)

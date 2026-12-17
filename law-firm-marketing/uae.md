@@ -1,6 +1,6 @@
 ---
-title: "Law Firm Marketing in the UAE and Dubai: Meta Ads for Law Firms"
-description: "Law firm marketing in the UAE and Dubai: Facebook and Instagram ads in your own ad account, built around UAE media content standards and approved by your firm before launch."
+title: "Law Firm Marketing in the UAE and Dubai: Meta Ads"
+description: "Law firm marketing in the UAE and Dubai: Facebook and Instagram ads in your own ad account, built around UAE media content standards."
 url: https://www.scalewithads.us/law-firm-marketing/uae
 ---
 
@@ -98,8 +98,13 @@ Dubai, Abu Dhabi, Al Ain, Sharjah, Ajman, Ras Al Khaimah, Fujairah, Umm Al Quwai
 - [Tracking and attribution](https://www.scalewithads.us/tracking-and-attribution)
 ### Law firm marketing in other countries
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 - [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
 - [United States](https://www.scalewithads.us/law-firm-marketing)
 the UAE law firm marketing FAQ

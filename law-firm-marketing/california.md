@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in California | Scale With Ads"
-description: "Law firm marketing for California personal injury firms: Meta ads in your own ad account, written to California Rules 7.1 to 7.5, with 2024 statewide crash data."
+description: "Law firm marketing for California personal injury firms: Meta ads in your own ad account, written to California Rules 7.1 to 7.5, with 2024 crash data."
 url: https://www.scalewithads.us/law-firm-marketing/california
 ---
 

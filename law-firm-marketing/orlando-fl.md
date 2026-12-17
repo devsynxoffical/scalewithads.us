@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Orlando, FL | Scale With Ads"
-description: "Law firm marketing for Orlando personal injury firms: Meta ads in English and Spanish, Florida Bar compliant creative, screened leads and fast intake across Orange County."
+description: "Law firm marketing for Orlando personal injury firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Orange County."
 url: https://www.scalewithads.us/law-firm-marketing/orlando-fl
 ---
 

@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Sydney: Meta Ads for Solicitors"
-description: "Law firm marketing for Sydney solicitors: Facebook and Instagram ads in your own ad account, planned around Rule 36, specialist accreditation and Uniform Law costs disclosure."
+description: "Law firm marketing for Sydney solicitors: Facebook and Instagram ads in your own account, planned around Rule 36 and Uniform Law costs disclosure."
 url: https://www.scalewithads.us/law-firm-marketing/australia/sydney
 ---
 
@@ -99,8 +99,17 @@ Parramatta, Penrith, Liverpool, Blacktown, Bankstown, Chatswood, North Sydney, B
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [Tracking and attribution](https://www.scalewithads.us/tracking-and-attribution)
 - [All law firm pages](https://www.scalewithads.us/law-firms)
-### Law firm marketing in other Australian areas
+### Law firm marketing in other areas
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
+- [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
+- [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
+- [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
+- [United States](https://www.scalewithads.us/law-firm-marketing)
 Sydney law firm marketing FAQ
 ## Questions from Sydney firms.
 At 30 June 2026, the Law Society of NSW recorded 21,872 practising solicitors in the "City" category and 14,835 in suburban Sydney, out of 45,208 practising certificate holders in New South Wales. Location is based on principal place of practice.

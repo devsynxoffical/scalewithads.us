@@ -86,7 +86,7 @@ Found this useful?
 Add us as a preferred source on Google to see more of our guides in your search results.
 [Add Scale With Ads as a preferred source on Google](https://www.google.com/preferences/source?q=scalewithads.us)
 Written by the Scale With Ads™ Team
-Our team builds and runs done-for-you Meta Ads, creatives, funnels and follow-up systems for $10K+/month businesses. [Meet the team](https://www.scalewithads.us/about) .
+Our team, led by founder Vaishali Kapoor and co-founder Gaurav Kapoor, builds and runs Meta ads, screening forms and intake follow-up for personal injury law firms. [Meet the team](https://www.scalewithads.us/about) .
 Want this done for you?
 We build and run the whole system: Meta Ads, creatives, funnels and follow-up.
 [Book a free strategy call](https://www.scalewithads.us/contact) [See Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)

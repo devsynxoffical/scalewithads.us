@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Vancouver: Meta Ads for BC Lawyers"
-description: "Law firm marketing for Vancouver personal injury lawyers: Facebook and Instagram ads in your own ad account, planned around Law Society of BC marketing rules and contingency fee caps."
+description: "Law firm marketing for Vancouver PI lawyers: Facebook and Instagram ads in your own account, planned around Law Society of BC rules and fee caps."
 url: https://www.scalewithads.us/law-firm-marketing/canada/vancouver
 ---
 
@@ -99,9 +99,17 @@ Burnaby, Surrey, Richmond, Coquitlam, North Vancouver, West Vancouver, New Westm
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [All law firm pages](https://www.scalewithads.us/law-firms)
-### Law firm marketing in other Canadian areas
+### Law firm marketing in other areas
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
 - [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
+- [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
+- [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
+- [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
+- [United States](https://www.scalewithads.us/law-firm-marketing)
 Vancouver law firm marketing FAQ
 ## Questions from Vancouver firms.
 Under Law Society of BC Rule 8-2, without court approval a lawyer may charge at most 33 1/3% of the amount recovered in a motor vehicle personal injury or wrongful death claim, and 40% in other personal injury claims, through trial but not appeals.

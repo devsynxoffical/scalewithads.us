@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Fort Lauderdale, FL | Scale With Ads"
-description: "Law firm marketing for Fort Lauderdale personal injury firms: Meta ads in English and Spanish, Florida Bar compliant creative, screened leads and fast intake across Broward County."
+description: "Law firm marketing for Fort Lauderdale PI firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Broward County."
 url: https://www.scalewithads.us/law-firm-marketing/fort-lauderdale-fl
 ---
 

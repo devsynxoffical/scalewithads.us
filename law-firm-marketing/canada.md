@@ -1,6 +1,6 @@
 ---
-title: "Law Firm Marketing in Canada: Meta Ads Within Law Society Rules"
-description: "Law firm marketing in Canada: Facebook and Instagram ads in your own ad account, planned around FLSC and Law Society of Ontario marketing and referral fee rules."
+title: "Law Firm Marketing in Canada: Meta Ads for Law Firms"
+description: "Law firm marketing in Canada: Facebook and Instagram ads in your own ad account, planned around FLSC and Law Society of Ontario marketing rules."
 url: https://www.scalewithads.us/law-firm-marketing/canada
 ---
 
@@ -103,7 +103,12 @@ Toronto, Vancouver, Montreal, Calgary, Edmonton, Ottawa, Winnipeg, Mississauga, 
 - [Vancouver law firm marketing](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 ### Law firm marketing in other countries
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 - [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
 - [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
 - [United States](https://www.scalewithads.us/law-firm-marketing)

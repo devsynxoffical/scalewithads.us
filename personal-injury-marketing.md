@@ -1,5 +1,5 @@
 ---
-title: "Personal Injury Marketing Agency for Lawyers | Scale With Ads"
+title: "Personal Injury Marketing Agency | Scale With Ads"
 description: "A personal injury marketing agency for lawyers: Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with published results."
 url: https://www.scalewithads.us/personal-injury-marketing
 ---

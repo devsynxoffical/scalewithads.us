@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Tampa, FL | Scale With Ads"
-description: "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant creative, screened leads and fast intake across Tampa Bay."
+description: "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant, screened leads across Tampa Bay."
 url: https://www.scalewithads.us/law-firm-marketing/tampa-fl
 ---
 

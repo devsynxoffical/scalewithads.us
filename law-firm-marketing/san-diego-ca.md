@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in San Diego, CA | Scale With Ads"
-description: "Law firm marketing for San Diego personal injury firms: Meta ads in your own ad account, written to California advertising rules, with screened leads and fast intake."
+description: "Law firm marketing for San Diego personal injury firms: Meta ads in your own ad account, written to California rules, with screened leads."
 url: https://www.scalewithads.us/law-firm-marketing/san-diego-ca
 ---
 

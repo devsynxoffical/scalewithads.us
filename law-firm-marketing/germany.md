@@ -1,5 +1,5 @@
 ---
-title: "Law Firm Marketing in Germany: Meta Ads Within BRAO and BORA Rules"
+title: "Law Firm Marketing in Germany: Meta Ads Under BRAO Rules"
 description: "Law firm marketing in Germany: objective Facebook and Instagram ads in your own ad account, planned around §43b BRAO, §6 and §7 BORA and the referral fee ban."
 url: https://www.scalewithads.us/law-firm-marketing/germany
 ---
@@ -101,8 +101,13 @@ Berlin, Hamburg, Munich, Cologne, Frankfurt, Stuttgart, Düsseldorf, Leipzig, Do
 - [Tracking and attribution](https://www.scalewithads.us/tracking-and-attribution)
 ### Law firm marketing in other countries
 - [United Kingdom](https://www.scalewithads.us/law-firm-marketing/uk)
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 - [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
 - [United States](https://www.scalewithads.us/law-firm-marketing)
 Germany law firm marketing FAQ

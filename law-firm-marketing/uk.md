@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in the UK: Meta Ads Within SRA Rules"
-description: "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA publicity rules, the LASPO referral fee ban and the CAP Code."
+description: "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA rules, the referral fee ban and the CAP Code."
 url: https://www.scalewithads.us/law-firm-marketing/uk
 ---
 
@@ -102,8 +102,13 @@ London, Manchester, Birmingham, Leeds, Liverpool, Bristol, Sheffield, Newcastle 
 - [London law firm marketing](https://www.scalewithads.us/law-firm-marketing/uk/london)
 - [Manchester law firm marketing](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
 ### Law firm marketing in other countries
+- [London](https://www.scalewithads.us/law-firm-marketing/uk/london)
+- [Manchester](https://www.scalewithads.us/law-firm-marketing/uk/manchester)
 - [Australia](https://www.scalewithads.us/law-firm-marketing/australia)
+- [Sydney](https://www.scalewithads.us/law-firm-marketing/australia/sydney)
 - [Canada](https://www.scalewithads.us/law-firm-marketing/canada)
+- [Toronto](https://www.scalewithads.us/law-firm-marketing/canada/toronto)
+- [Vancouver](https://www.scalewithads.us/law-firm-marketing/canada/vancouver)
 - [Germany](https://www.scalewithads.us/law-firm-marketing/germany)
 - [UAE](https://www.scalewithads.us/law-firm-marketing/uae)
 - [United States](https://www.scalewithads.us/law-firm-marketing)

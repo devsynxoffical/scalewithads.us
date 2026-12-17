@@ -1,6 +1,6 @@
 ---
 title: "Law Firm Marketing in Austin, TX | Scale With Ads"
-description: "Law firm marketing for Austin personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant creative, screened leads and fast intake across Travis County."
+description: "Law firm marketing for Austin personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County."
 url: https://www.scalewithads.us/law-firm-marketing/austin-tx
 ---
 
