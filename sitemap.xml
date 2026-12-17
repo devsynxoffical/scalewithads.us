@@ -368,7 +368,7 @@
 </url>
 <url>
 <loc>https://www.scalewithads.us/blog</loc>
-<lastmod>2026-12-02T00:00:00.000Z</lastmod>
+<lastmod>2026-12-17T00:00:00.000Z</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.5</priority>
 </url>
@@ -417,6 +417,12 @@
 <url>
 <loc>https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook</loc>
 <lastmod>2026-11-29T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://www.scalewithads.us/blog/attorney-advertising-rules</loc>
+<lastmod>2026-12-17T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

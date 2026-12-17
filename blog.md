@@ -8,7 +8,7 @@ url: https://www.scalewithads.us/blog
 Growth Playbook
 # Legal Marketing & Meta Ads blog.
 Practical guides on personal injury lead generation, Facebook ads for law firms and intake, written from the campaigns our team runs.
-14 in-depth guides Legal Marketing Legal Intake Meta Ads Targeting Funnels Creative
+15 in-depth guides Legal Marketing Legal Intake Meta Ads Targeting Funnels Creative
 Featured guide
 [Legal Marketing](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) November 23, 2026 4 min read
 ## [How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
@@ -31,6 +31,10 @@ What personal injury leads cost under each pricing model, our published cost per
 ### [Can Lawyers Advertise on Facebook? Rules in 4 States Explained](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook)
 Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois and Pennsylvania require in an attorney ad, with links to official rules.
 [Read article](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook)
+[Legal Marketing](https://www.scalewithads.us/blog/attorney-advertising-rules) December 17, 2026 8 min read
+### [Attorney Advertising Rules in Texas, Florida, California, Illinois and Pennsylvania](https://www.scalewithads.us/blog/attorney-advertising-rules)
+Attorney advertising rules in 5 states from the official sources: required names, filing, labels, past results, fee claims, solicitation and lead generators.
+[Read article](https://www.scalewithads.us/blog/attorney-advertising-rules)
 [Legal Marketing](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) November 30, 2026 6 min read
 ### [How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.
