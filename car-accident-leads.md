@@ -1,5 +1,5 @@
 ---
-title: "Car Accident Leads for Personal Injury Attorneys"
+title: "Car Accident and Auto Accident Leads for Attorneys"
 description: "Exclusive car accident and auto accident leads for personal injury lawyers, from Facebook and Instagram ads in your own account. Qualified before intake."
 url: https://www.scalewithads.us/car-accident-leads
 ---

@@ -76,7 +76,7 @@ Each week, budget moves toward the ads that produce signed cases.
 The rules
 ## What rules apply to attorney advertising?
 Lawyer advertising is regulated state by state. Most states base their rules on the American Bar Association's Model Rules of Professional Conduct, then add their own requirements. Model Rule 7.1 bars false or misleading communications about a lawyer's services. Model Rule 7.2 covers advertising itself, and Model Rule 7.3 covers direct solicitation.
-The points below are common across states, but they are not legal advice and your state may add more. Our guide [can lawyers advertise on Facebook](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) links to the official rules for four states.
+The points below are common across states, but they are not legal advice and your state may add more. Our guide to [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) compares five states from the official rules, and [can lawyers advertise on Facebook](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) covers Facebook ads.
 ### Nothing false or misleading
 Every claim in the ad and on the landing page must be true and not leave a wrong impression.
 ### No promised outcomes

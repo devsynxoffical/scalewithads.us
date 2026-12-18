@@ -1,5 +1,5 @@
 ---
-title: "Mass Tort Leads: Screened to Your Case Criteria"
+title: "Mass Tort Leads and Facebook Advertising for Law Firms"
 description: "Mass tort leads built around your criteria: product or exposure, dates and diagnosis screened before intake. We do not publish mass tort results yet."
 url: https://www.scalewithads.us/mass-tort-leads
 ---
@@ -128,6 +128,7 @@ Mass tort ads are attorney advertising, so the same state bar rules apply. See [
 Mass Tort Leads FAQ
 ## Questions about mass tort leads.
 A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone.
+Yes. Plaintiff firms can run mass tort Facebook advertising in their own ad account, with one campaign per tort and every claimant screened against the case criteria before intake. The firm approves every ad against its state bar rules.
 A mass tort lead is a person who may qualify for a specific mass tort, such as a defective product or drug case, and has asked to speak to a law firm. A good lead has already been screened against the case criteria.
 1. Define the case criteria with the firm. 2. Run ads to people who may qualify. 3. Screen each claimant on product use, dates, diagnosis and representation. 4. Verify the phone number. 5. Send qualified claimants to intake in real time.
 It is the process of finding people who may qualify for a specific mass tort and screening them against the case criteria before they reach a law firm's intake team.
