@@ -8,7 +8,7 @@ url: https://www.scalewithads.us/blog
 Growth Playbook
 # Legal Marketing & Meta Ads blog.
 Practical guides on personal injury lead generation, Facebook ads for law firms and intake, written from the campaigns our team runs.
-15 in-depth guides Legal Marketing Legal Intake Meta Ads Targeting Funnels Creative
+16 in-depth guides Legal Marketing Legal Intake Meta Ads Targeting Funnels Creative
 Featured guide
 [Legal Marketing](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) November 23, 2026 4 min read
 ## [How Much Do MVA Leads Cost? Pricing Models and Real Campaign Numbers](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
@@ -35,6 +35,10 @@ Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois a
 ### [Attorney Advertising Rules in Texas, Florida, California, Illinois and Pennsylvania](https://www.scalewithads.us/blog/attorney-advertising-rules)
 Attorney advertising rules in 5 states from the official sources: required names, filing, labels, past results, fee claims, solicitation and lead generators.
 [Read article](https://www.scalewithads.us/blog/attorney-advertising-rules)
+[Legal Marketing](https://www.scalewithads.us/blog/law-firm-advertising-examples) December 18, 2026 6 min read
+### [Law Firm Advertising Examples: 7 Ad Templates for Personal Injury Firms](https://www.scalewithads.us/blog/law-firm-advertising-examples)
+Law firm advertising examples you can adapt: Facebook, Google and retargeting ad templates for personal injury firms, plus the ad mistakes that break bar rules.
+[Read article](https://www.scalewithads.us/blog/law-firm-advertising-examples)
 [Legal Marketing](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) November 30, 2026 6 min read
 ### [How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.

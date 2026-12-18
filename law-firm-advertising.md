@@ -23,7 +23,7 @@ Law firm advertising is any paid message that promotes a firm's legal services, 
 Rules by state
 ## Law firm advertising rules in five big states
 Every channel on this page, from TV to Facebook, falls under the same attorney advertising rules, and those rules change by state. Two of the five biggest personal injury markets make firms file ads with the bar; the other three do not in their Rule 7 series. All five require the ad to name a responsible lawyer or firm.
-The table is a summary, not legal advice. Our [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) guide covers each state in detail, with links to the official rules.
+The table is a summary, not legal advice. Our [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) guide covers each state in detail, with links to the official rules. For ready-to-adapt templates, see our [law firm advertising examples](https://www.scalewithads.us/blog/law-firm-advertising-examples) .
 Law firm advertising rules in five states State Filing with the bar Label on targeted solicitations
 Texas Within 10 days after first use, $100 fee ADVERTISEMENT, first word
 Florida Many ads at least 20 days before first use Advertisement, first in targeted social ads and texts
