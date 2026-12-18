@@ -8,7 +8,7 @@ import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 const PATH = "/car-accident-leads";
 
 export const metadata: Metadata = pageMeta({
-  title: "Car Accident Leads for Personal Injury Attorneys",
+  title: "Car Accident and Auto Accident Leads for Attorneys",
   description:
     "Exclusive car accident and auto accident leads for personal injury lawyers, from Facebook and Instagram ads in your own account. Qualified before intake.",
   path: PATH,

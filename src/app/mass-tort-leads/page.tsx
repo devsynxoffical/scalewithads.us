@@ -8,7 +8,7 @@ import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 const PATH = "/mass-tort-leads";
 
 export const metadata: Metadata = pageMeta({
-  title: "Mass Tort Leads: Screened to Your Case Criteria",
+  title: "Mass Tort Leads and Facebook Advertising for Law Firms",
   description:
     "Mass tort leads built around your criteria: product or exposure, dates and diagnosis screened before intake. We do not publish mass tort results yet.",
   path: PATH,
@@ -108,6 +108,7 @@ const config: LegalLeadPageConfig = {
   compliance: "Your firm reviews and approves every ad, landing page and questionnaire before launch, so they can be checked against your state bar's advertising rules. We have not yet published mass tort case studies; our published legal results come from MVA and personal injury campaigns.",
   faqs: [
     { q: "What is a mass tort?", a: "A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone." },
+    { q: "Can mass tort firms use Facebook advertising?", a: "Yes. Plaintiff firms can run mass tort Facebook advertising in their own ad account, with one campaign per tort and every claimant screened against the case criteria before intake. The firm approves every ad against its state bar rules." },
     { q: "What is a mass tort lead?", a: "A mass tort lead is a person who may qualify for a specific mass tort, such as a defective product or drug case, and has asked to speak to a law firm. A good lead has already been screened against the case criteria." },
     { q: "How does mass tort lead generation work?", a: "1. Define the case criteria with the firm. 2. Run ads to people who may qualify. 3. Screen each claimant on product use, dates, diagnosis and representation. 4. Verify the phone number. 5. Send qualified claimants to intake in real time." },
     { q: "What is mass tort lead generation?", a: "It is the process of finding people who may qualify for a specific mass tort and screening them against the case criteria before they reach a law firm's intake team." },
