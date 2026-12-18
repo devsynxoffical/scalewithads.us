@@ -1,5 +1,5 @@
 ---
-title: "Personal Injury Marketing Agency | Scale With Ads"
+title: "Personal Injury Law Firm Marketing and Advertising"
 description: "A personal injury marketing agency for lawyers: Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with published results."
 url: https://www.scalewithads.us/personal-injury-marketing
 ---
@@ -20,6 +20,25 @@ In short
 Last updated: December 2, 2026
 ## What is personal injury lawyer marketing?
 Personal injury lawyer marketing is how an injury firm reaches people who were recently hurt and turns them into signed cases. It combines advertising, screening questions, fast intake follow-up and tracking from first contact to signed retainer. It should be judged on what each signed case costs, not on clicks, impressions or the number of leads.
+The first 90 days
+## A 90-day personal injury marketing plan
+Personal injury marketing works best as one system, not a set of separate vendors. This is the order we build it in for a new client, so each step has the data it needs from the one before.
+Every step is approved by your firm against your state's [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) , and paid search can be added through [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) once intake is ready for it.
+- 01
+### Days 1 to 14: foundations
+Pick case types and areas, set up tracking from ad to signed case, and write screening questions with your intake team.
+- 02
+### Days 14 to 21: launch
+One Facebook and Instagram campaign per case type, each with its own ad, form or landing page and budget.
+- 03
+### Days 21 to 45: intake speed
+Instant text replies, call within minutes, and every lead marked with an outcome so the data is clean.
+- 04
+### Days 45 to 60: first read
+Compare case types on cost per signed case, not cost per lead, and move budget toward what signs.
+- 05
+### Days 60 to 90: scale or add
+Raise budget on the case types that sign, test new creative, and decide whether search ads should join.
 The system
 ## The 4 parts of personal injury marketing
 Most firms that are unhappy with their marketing are not short of traffic. They lose cases between the click and the signature. Personal injury marketing has four parts, and a weak link in any one of them raises your cost per signed case.
@@ -31,17 +50,6 @@ Short forms that ask about the incident date, injuries, treatment, fault and rep
 An instant text and email to every new inquiry, and a call from your intake team within minutes, before another firm reaches them.
 ### Reporting
 Every inquiry tracked from first contact to signed case, so budget moves toward the ads and audiences that produce cases.
-Channels compared
-## Personal injury advertising channels
-There is no single best channel for personal injury advertising. Each one reaches people at a different moment and has a different speed and cost of ownership. Most firms combine a slow, compounding channel with a fast one.
-Social ads are the fastest way to reach injured people before they start searching, which is why we focus on them. See how we run [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
-Personal injury marketing channels compared Channel Who it reaches Speed to first cases Who owns the source
-Facebook and Instagram ads People shortly after an accident, often before they search Days to weeks Your firm, when ads run in your own account
-Google search ads People actively searching for a lawyer right now Days to weeks Your firm
-SEO and content People researching their situation over time Months Your firm
-TV, radio and billboards Broad local audiences, brand recall Weeks to months Your firm
-Referrals People who trust a past client or another lawyer Unpredictable Your firm's relationships
-Lead vendors Whoever the vendor's own ads reach Fast The vendor
 Verified results
 ## Real personal injury campaigns
 Published results from our legal campaigns: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result to see the Meta Ads dashboard.
@@ -55,6 +63,17 @@ Ad spend
 659
 Link clicks
 “ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Channels compared
+## Personal injury advertising channels
+There is no single best channel for personal injury advertising. Each one reaches people at a different moment and has a different speed and cost of ownership. Most firms combine a slow, compounding channel with a fast one.
+Social ads are the fastest way to reach injured people before they start searching, which is why we focus on them. See how we run [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
+Personal injury marketing channels compared Channel Who it reaches Speed to first cases Who owns the source
+Facebook and Instagram ads People shortly after an accident, often before they search Days to weeks Your firm, when ads run in your own account
+Google search ads People actively searching for a lawyer right now Days to weeks Your firm
+SEO and content People researching their situation over time Months Your firm
+TV, radio and billboards Broad local audiences, brand recall Weeks to months Your firm
+Referrals People who trust a past client or another lawyer Unpredictable Your firm's relationships
+Lead vendors Whoever the vendor's own ads reach Fast The vendor
 Case types
 ## One campaign per case type
 A car crash victim, an injured warehouse worker and a claimant in a product case respond to different messages and need different screening questions. We build a separate campaign for each case type, with its own ads, landing page, questions and reporting.

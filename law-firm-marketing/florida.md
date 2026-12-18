@@ -107,6 +107,9 @@ Miami-Dade County, Broward County, Palm Beach County, Orlando, Tampa, Jacksonvil
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Orlando law firm marketing](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
 - [Tampa law firm marketing](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)

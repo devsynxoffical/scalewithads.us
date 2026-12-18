@@ -1474,6 +1474,17 @@ Live dashboards and revenue screenshots from client campaigns across industries.
 50+ LIVE VERIFIED REVENUE DASHBOARDS
 UPDATED LIVE
 [BOOK YOUR FREE STRATEGY CALL](https://www.scalewithads.us/contact)
+Lead quality
+## What makes a good personal injury lead
+Personal injury leads for attorneys are not equal. Two leads at the same price can be worth nothing or a signed case, depending on what was asked before the form was sent and how fast your team called.
+A good PI lead has a recent incident date, an injury and some treatment, a clear story about fault, no current lawyer, and a phone number that works. It reaches your intake team within seconds and only your firm gets it.
+Where the lead comes from matters too. Shared leads are sold to several firms, exclusive vendor leads go to one firm but the vendor owns the ads, and your own campaigns give you the leads, the ads and the data. We compare these models in [personal injury lead generation companies](https://www.scalewithads.us/best-personal-injury-lead-generation-companies) , and price them in [how much personal injury leads cost](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) .
+- Incident date inside your state's limits
+- Injury and treatment, not only property damage
+- Fault story that fits your intake criteria
+- No lawyer already hired
+- Verified phone number, delivered in real time
+- Exclusive to your firm, never resold
 VERIFIED CLIENT PROOF
 ## CLIENT TESTIMONIALS
 Real founders, coaches & agencies sharing their client acquisition scaling results.
@@ -1845,6 +1856,20 @@ Attorney Facebook ads are only half of the system. The other half is what happen
 - Check your state's filing and labeling rules before launch
 - Run one campaign per case type
 - Screen every lead before intake calls
+Step by step
+## How to set up Facebook ads for a law firm
+Most attorney Facebook ads fail for the same few reasons: one ad for every case type, a form with no questions, and leads that wait hours for a call. This is the setup we use for law firm Facebook advertising, in order.
+1. Pick one case type and one area. A car accident campaign in one metro is easier to judge than a general injury ad across a state. Each case type gets its own campaign, ad, form and budget.
+2. Choose the Leads objective. Meta lets the lead come in through an Instant Form inside Facebook or through a landing page on your site. Instant Forms bring more volume; the Higher intent form type adds a review step that cuts accidental submissions. A landing page gives you more room to screen and explain, and needs the Meta pixel and Conversions API to report leads back to Meta.
+3. Add screening questions. Ask what happened, when, where, whether the person was hurt and treated, and whether they already have a lawyer. Every question costs some volume and saves intake time.
+4. Target by location first. In January 2022 Meta removed detailed targeting options tied to sensitive topics such as health, so injury interests are limited. Most of the targeting now comes from location, broad audiences, the creative itself and the screening questions.
+5. Write ads that follow your state's rules. Name the responsible lawyer or firm, never promise a result, and add any label your state requires. Your firm approves every ad before launch.
+6. Follow up in minutes. Send an instant text, then call. A lead from Facebook was often not searching for a lawyer an hour earlier, so speed matters more than it does with search ads.
+7. Judge the campaign on signed cases. Mark every lead with an outcome, then divide spend by signed cases. Our [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) does the math, and our [Facebook ads for personal injury lawyers](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) guide goes deeper on each step.
+- Instant Form: more leads, less screening, fast to launch
+- Higher intent Instant Form: a review step before submit
+- Landing page: more screening and trust, needs pixel and Conversions API
+- Same rule for all three: reply in minutes and track signed cases
 Facebook Ads for Lawyers FAQ
 ## Questions about Facebook ads for lawyers.
 Yes. Facebook and Instagram reach people shortly after an accident or injury, often before they search for a lawyer. With strong screening and fast intake, they can produce signed cases at a predictable cost.
@@ -2298,6 +2323,16 @@ Mass tort ads are attorney advertising, so the same state bar rules apply. See [
 - Phone verification before intake
 - Reporting from lead to signed retainer
 - Ads approved by your firm
+Facebook advertising for mass torts
+## Mass tort Facebook ads: what Meta allows
+Mass tort Facebook advertising has a second set of rules on top of the state bar: Meta's own advertising standards. Two of them shape almost every mass tort campaign.
+Personal attributes. Meta does not allow ads that assert or imply that the viewer has a personal attribute, including a medical condition. Copy that speaks to the viewer as if they have a diagnosis, such as asking whether they have been diagnosed with a disease, is a common reason mass tort ads are rejected. Ads that describe the product, the case and who may qualify, in neutral terms, are the safer pattern.
+Limited health targeting. Since January 2022 Meta has removed detailed targeting options tied to sensitive topics such as health, so you cannot target people by a condition. Mass tort campaigns lean on broad audiences, location, the creative and the screening form to find claimants who meet the criteria.
+That is why screening matters more in mass torts than in any other case type: product use, dates, diagnosis and representation are checked on the form, not assumed from targeting. The state bar side is covered in our [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) guide, and the wider strategy on [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
+- Describe the product and the case, not the viewer's health
+- One campaign per tort, with its own criteria and form
+- Screen product use, dates, diagnosis and current lawyer
+- Your firm approves every ad against its state bar rules
 Mass Tort Leads FAQ
 ## Questions about mass tort leads.
 A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone.
@@ -2325,7 +2360,7 @@ Keep exploring
 ---
 
 URL: https://www.scalewithads.us/personal-injury-marketing
-Title: Personal Injury Marketing Agency | Scale With Ads
+Title: Personal Injury Law Firm Marketing and Advertising
 
 [Book Call](https://www.scalewithads.us/contact)
 For personal injury law firms
@@ -2343,6 +2378,25 @@ In short
 Last updated: December 2, 2026
 ## What is personal injury lawyer marketing?
 Personal injury lawyer marketing is how an injury firm reaches people who were recently hurt and turns them into signed cases. It combines advertising, screening questions, fast intake follow-up and tracking from first contact to signed retainer. It should be judged on what each signed case costs, not on clicks, impressions or the number of leads.
+The first 90 days
+## A 90-day personal injury marketing plan
+Personal injury marketing works best as one system, not a set of separate vendors. This is the order we build it in for a new client, so each step has the data it needs from the one before.
+Every step is approved by your firm against your state's [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) , and paid search can be added through [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) once intake is ready for it.
+- 01
+### Days 1 to 14: foundations
+Pick case types and areas, set up tracking from ad to signed case, and write screening questions with your intake team.
+- 02
+### Days 14 to 21: launch
+One Facebook and Instagram campaign per case type, each with its own ad, form or landing page and budget.
+- 03
+### Days 21 to 45: intake speed
+Instant text replies, call within minutes, and every lead marked with an outcome so the data is clean.
+- 04
+### Days 45 to 60: first read
+Compare case types on cost per signed case, not cost per lead, and move budget toward what signs.
+- 05
+### Days 60 to 90: scale or add
+Raise budget on the case types that sign, test new creative, and decide whether search ads should join.
 The system
 ## The 4 parts of personal injury marketing
 Most firms that are unhappy with their marketing are not short of traffic. They lose cases between the click and the signature. Personal injury marketing has four parts, and a weak link in any one of them raises your cost per signed case.
@@ -2354,17 +2408,6 @@ Short forms that ask about the incident date, injuries, treatment, fault and rep
 An instant text and email to every new inquiry, and a call from your intake team within minutes, before another firm reaches them.
 ### Reporting
 Every inquiry tracked from first contact to signed case, so budget moves toward the ads and audiences that produce cases.
-Channels compared
-## Personal injury advertising channels
-There is no single best channel for personal injury advertising. Each one reaches people at a different moment and has a different speed and cost of ownership. Most firms combine a slow, compounding channel with a fast one.
-Social ads are the fastest way to reach injured people before they start searching, which is why we focus on them. See how we run [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
-Personal injury marketing channels compared Channel Who it reaches Speed to first cases Who owns the source
-Facebook and Instagram ads People shortly after an accident, often before they search Days to weeks Your firm, when ads run in your own account
-Google search ads People actively searching for a lawyer right now Days to weeks Your firm
-SEO and content People researching their situation over time Months Your firm
-TV, radio and billboards Broad local audiences, brand recall Weeks to months Your firm
-Referrals People who trust a past client or another lawyer Unpredictable Your firm's relationships
-Lead vendors Whoever the vendor's own ads reach Fast The vendor
 Verified results
 ## Real personal injury campaigns
 Published results from our legal campaigns: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result to see the Meta Ads dashboard.
@@ -2378,6 +2421,17 @@ Ad spend
 659
 Link clicks
 “ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Channels compared
+## Personal injury advertising channels
+There is no single best channel for personal injury advertising. Each one reaches people at a different moment and has a different speed and cost of ownership. Most firms combine a slow, compounding channel with a fast one.
+Social ads are the fastest way to reach injured people before they start searching, which is why we focus on them. See how we run [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
+Personal injury marketing channels compared Channel Who it reaches Speed to first cases Who owns the source
+Facebook and Instagram ads People shortly after an accident, often before they search Days to weeks Your firm, when ads run in your own account
+Google search ads People actively searching for a lawyer right now Days to weeks Your firm
+SEO and content People researching their situation over time Months Your firm
+TV, radio and billboards Broad local audiences, brand recall Weeks to months Your firm
+Referrals People who trust a past client or another lawyer Unpredictable Your firm's relationships
+Lead vendors Whoever the vendor's own ads reach Fast The vendor
 Case types
 ## One campaign per case type
 A car crash victim, an injured warehouse worker and a claimant in a product case respond to different messages and need different screening questions. We build a separate campaign for each case type, with its own ads, landing page, questions and reporting.
@@ -2666,6 +2720,9 @@ Miami-Dade County, Broward County, Palm Beach County, Orlando, Tampa, Jacksonvil
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Orlando law firm marketing](https://www.scalewithads.us/law-firm-marketing/orlando-fl)
 - [Tampa law firm marketing](https://www.scalewithads.us/law-firm-marketing/tampa-fl)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -2806,6 +2863,9 @@ Hialeah, Miami Beach, Coral Gables, Doral, Homestead, Kendall, Miami Gardens, No
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [Fort Lauderdale law firm marketing](https://www.scalewithads.us/law-firm-marketing/fort-lauderdale-fl)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -2945,6 +3005,9 @@ the Loop, North Side, South Side, West Side, Evanston, Oak Park, Cicero, Napervi
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Workers comp leads](https://www.scalewithads.us/workers-comp-leads)
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -3062,6 +3125,9 @@ Long Beach, Pasadena, Glendale, Burbank, Santa Monica, Torrance, Inglewood, Pomo
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 - [California law firm marketing](https://www.scalewithads.us/law-firm-marketing/california)
 - [San Diego law firm marketing](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -3187,6 +3253,9 @@ Center City, North Philadelphia, South Philadelphia, West Philadelphia, Northeas
 - [Personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [Pittsburgh law firm marketing](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -3958,6 +4027,9 @@ Houston, Dallas, Fort Worth, San Antonio, Austin, El Paso, Arlington, Corpus Chr
 - [Truck accident leads](https://www.scalewithads.us/truck-accident-leads)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Law firm marketing (national)](https://www.scalewithads.us/law-firm-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
 - [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
@@ -4097,6 +4169,9 @@ Pasadena, Baytown, Katy, Humble, Spring, Cypress, Tomball, Bellaire, Sugar Land,
 - [Truck accident leads](https://www.scalewithads.us/truck-accident-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)
@@ -4236,6 +4311,9 @@ Irving, Garland, Grand Prairie, Mesquite, Richardson, Carrollton, Rowlett, DeSot
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -4375,6 +4453,9 @@ Alamo Heights, Leon Valley, Live Oak, Converse, Universal City, Kirby, Helotes, 
 - [Car accident leads](https://www.scalewithads.us/car-accident-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -4517,6 +4598,9 @@ Los Angeles, San Diego, San Jose, San Francisco, Oakland, Sacramento, Fresno, Ba
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Law firm marketing (national)](https://www.scalewithads.us/law-firm-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -4656,6 +4740,9 @@ Chula Vista, Oceanside, Escondido, Carlsbad, El Cajon, Vista, San Marcos, Encini
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -4794,6 +4881,9 @@ Kissimmee, Winter Park, Sanford, Altamonte Springs, Apopka, Ocoee, Winter Garden
 - [Motorcycle accident leads](https://www.scalewithads.us/motorcycle-accident-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -4933,6 +5023,9 @@ St. Petersburg, Clearwater, Brandon, Riverview, Plant City, Temple Terrace, Wesl
 - [Pay per lead explained](https://www.scalewithads.us/pay-per-lead-for-attorneys)
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -5072,6 +5165,9 @@ Pflugerville, Round Rock, Cedar Park, Leander, Georgetown, Lakeway, Manor, Kyle,
 - [Motorcycle accident leads](https://www.scalewithads.us/motorcycle-accident-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -5211,6 +5307,9 @@ Arlington, Grand Prairie, Mansfield, North Richland Hills, Euless, Bedford, Hurs
 - [Truck accident leads](https://www.scalewithads.us/truck-accident-leads)
 - [Legal intake](https://www.scalewithads.us/legal-intake)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -5350,6 +5449,9 @@ Jacksonville Beach, Atlantic Beach, Neptune Beach, Orange Park, Fleming Island, 
 - [Truck accident leads](https://www.scalewithads.us/truck-accident-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -5489,6 +5591,9 @@ Hollywood, Pembroke Pines, Miramar, Coral Springs, Pompano Beach, Davie, Plantat
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -5622,6 +5727,9 @@ Mt. Lebanon, Bethel Park, Monroeville, McKeesport, Penn Hills, Ross Township, Mo
 - [Pay per lead explained](https://www.scalewithads.us/pay-per-lead-for-attorneys)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
@@ -7596,6 +7704,16 @@ In short
 Last updated: December 2, 2026
 ## What is law firm advertising?
 Law firm advertising is any paid message that promotes a firm's legal services, such as search ads, social media ads, television, radio, billboards and directory listings. It is regulated by each state bar. Ads must not be false or misleading, and firms should judge every channel on what a signed case costs, not on reach.
+Rules by state
+## Law firm advertising rules in five big states
+Every channel on this page, from TV to Facebook, falls under the same attorney advertising rules, and those rules change by state. Two of the five biggest personal injury markets make firms file ads with the bar; the other three do not in their Rule 7 series. All five require the ad to name a responsible lawyer or firm.
+The table is a summary, not legal advice. Our [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) guide covers each state in detail, with links to the official rules.
+Law firm advertising rules in five states State Filing with the bar Label on targeted solicitations
+Texas Within 10 days after first use, $100 fee ADVERTISEMENT, first word
+Florida Many ads at least 20 days before first use Advertisement, first in targeted social ads and texts
+California None in Rules 7.1 to 7.5 Advertisement, or similar words
+Illinois None in Rules 7.1 to 7.3 Advertising Material
+Pennsylvania None in Rules 7.1 to 7.3 No label stated in Rules 7.1 to 7.3
 Who it is for
 ## Who this page is for
 This page is for firms that are about to spend money on ads, or already do and want to know whether the money is working. It focuses on consumer practice areas such as personal injury, workers compensation and mass torts.
@@ -7604,17 +7722,6 @@ New to one of these areas? Read our plain-English guide to what a [mass tort](ht
 - Firms moving budget from television or billboards to online ads
 - Firms that buy leads and want to own the source instead
 - Partners who approve ads and want to know the rules
-Channels compared
-## Law firm advertising channels compared
-Every channel buys a different kind of attention. Some reach people who are looking for a lawyer today. Others build recall for the day they need one. The table compares them on the points that change how you budget.
-Law firm advertising channels compared Channel Who it reaches How you pay Can you track signed cases?
-Google search ads People searching for a lawyer now Per click Yes, by campaign and keyword
-Facebook and Instagram ads People in your area who match an audience Per impression or result Yes, by campaign and ad
-Television A broad local audience Per spot Only roughly, by call volume
-Radio and streaming audio Commuters and local listeners Per spot Only roughly
-Billboards and transit People who pass the location Per period Only roughly
-Legal directories People comparing lawyers on a listing site Subscription or per lead Partly, by listing
-Lead vendors Whoever the vendor's own ads reach Per lead Yes, but the source is not yours
 Verified results
 ## Published results from our legal ad campaigns
 These are Facebook and Instagram ad campaigns we ran for law firms: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result for the dashboard.
@@ -7628,6 +7735,17 @@ Ad spend
 659
 Link clicks
 “ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Channels compared
+## Law firm advertising channels compared
+Every channel buys a different kind of attention. Some reach people who are looking for a lawyer today. Others build recall for the day they need one. The table compares them on the points that change how you budget.
+Law firm advertising channels compared Channel Who it reaches How you pay Can you track signed cases?
+Google search ads People searching for a lawyer now Per click Yes, by campaign and keyword
+Facebook and Instagram ads People in your area who match an audience Per impression or result Yes, by campaign and ad
+Television A broad local audience Per spot Only roughly, by call volume
+Radio and streaming audio Commuters and local listeners Per spot Only roughly
+Billboards and transit People who pass the location Per period Only roughly
+Legal directories People comparing lawyers on a listing site Subscription or per lead Partly, by listing
+Lead vendors Whoever the vendor's own ads reach Per lead Yes, but the source is not yours
 How it works
 ## How we run advertising for a law firm
 We run the two channels where every dollar can be tracked to a signed case: [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) . The process is the same for both.
@@ -7770,6 +7888,15 @@ Where they show Search results, under any Local Services Ads Top of results, for
 What you control Keywords, negatives, ads, landing pages, bids Profile, budget, service areas, practice areas
 Badge None Google Screened, after Google's checks
 Main lever Keyword and landing page quality Reviews, responsiveness and profile quality
+Keywords
+## Google Ads keywords for law firms
+The keywords decide who sees the ad, so they decide most of the cost. We sort every search into one of four groups before a campaign goes live, and only the first two get budget at the start.
+Search terms are reviewed every week and new negatives added, because legal searches attract job seekers, students and people looking for free forms. For the social side of the same plan, see [Facebook ads for law firms](https://www.scalewithads.us/facebook-ads-for-lawyers) .
+How we group Google Ads keywords for a personal injury firm Group Example searches What we do
+Hire now car accident lawyer near me, truck accident attorney in your city Full budget, case-type landing page
+Case type plus area workers comp lawyer plus a city or county Budget by area your firm serves
+Research how much is my car accident case worth Test small, or leave to content
+Waste lawyer jobs, paralegal school, free legal forms Negative keywords from day one
 Campaign structure
 ## How we structure PPC for law firms
 Legal search terms are some of the most competitive in advertising, so structure matters more than budget. We split campaigns by case type and location and spend most of the effort on what not to pay for.

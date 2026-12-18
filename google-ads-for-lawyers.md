@@ -59,6 +59,15 @@ Where they show Search results, under any Local Services Ads Top of results, for
 What you control Keywords, negatives, ads, landing pages, bids Profile, budget, service areas, practice areas
 Badge None Google Screened, after Google's checks
 Main lever Keyword and landing page quality Reviews, responsiveness and profile quality
+Keywords
+## Google Ads keywords for law firms
+The keywords decide who sees the ad, so they decide most of the cost. We sort every search into one of four groups before a campaign goes live, and only the first two get budget at the start.
+Search terms are reviewed every week and new negatives added, because legal searches attract job seekers, students and people looking for free forms. For the social side of the same plan, see [Facebook ads for law firms](https://www.scalewithads.us/facebook-ads-for-lawyers) .
+How we group Google Ads keywords for a personal injury firm Group Example searches What we do
+Hire now car accident lawyer near me, truck accident attorney in your city Full budget, case-type landing page
+Case type plus area workers comp lawyer plus a city or county Budget by area your firm serves
+Research how much is my car accident case worth Test small, or leave to content
+Waste lawyer jobs, paralegal school, free legal forms Negative keywords from day one
 Campaign structure
 ## How we structure PPC for law firms
 Legal search terms are some of the most competitive in advertising, so structure matters more than budget. We split campaigns by case type and location and spend most of the effort on what not to pay for.

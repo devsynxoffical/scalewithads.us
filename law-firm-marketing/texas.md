@@ -105,6 +105,9 @@ Houston, Dallas, Fort Worth, San Antonio, Austin, El Paso, Arlington, Corpus Chr
 - [Truck accident leads](https://www.scalewithads.us/truck-accident-leads)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Law firm marketing (national)](https://www.scalewithads.us/law-firm-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
 - [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)

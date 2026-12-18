@@ -108,6 +108,9 @@ Los Angeles, San Diego, San Jose, San Francisco, Oakland, Sacramento, Fresno, Ba
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
 - [Law firm marketing (national)](https://www.scalewithads.us/law-firm-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)

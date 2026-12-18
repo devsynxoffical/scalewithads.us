@@ -152,6 +152,17 @@ Live dashboards and revenue screenshots from client campaigns across industries.
 50+ LIVE VERIFIED REVENUE DASHBOARDS
 UPDATED LIVE
 [BOOK YOUR FREE STRATEGY CALL](https://www.scalewithads.us/contact)
+Lead quality
+## What makes a good personal injury lead
+Personal injury leads for attorneys are not equal. Two leads at the same price can be worth nothing or a signed case, depending on what was asked before the form was sent and how fast your team called.
+A good PI lead has a recent incident date, an injury and some treatment, a clear story about fault, no current lawyer, and a phone number that works. It reaches your intake team within seconds and only your firm gets it.
+Where the lead comes from matters too. Shared leads are sold to several firms, exclusive vendor leads go to one firm but the vendor owns the ads, and your own campaigns give you the leads, the ads and the data. We compare these models in [personal injury lead generation companies](https://www.scalewithads.us/best-personal-injury-lead-generation-companies) , and price them in [how much personal injury leads cost](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) .
+- Incident date inside your state's limits
+- Injury and treatment, not only property damage
+- Fault story that fits your intake criteria
+- No lawyer already hired
+- Verified phone number, delivered in real time
+- Exclusive to your firm, never resold
 VERIFIED CLIENT PROOF
 ## CLIENT TESTIMONIALS
 Real founders, coaches & agencies sharing their client acquisition scaling results.

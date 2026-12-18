@@ -83,6 +83,9 @@ Long Beach, Pasadena, Glendale, Burbank, Santa Monica, Torrance, Inglewood, Pomo
 - [Philadelphia law firm marketing](https://www.scalewithads.us/law-firm-marketing/philadelphia-pa)
 - [California law firm marketing](https://www.scalewithads.us/law-firm-marketing/california)
 - [San Diego law firm marketing](https://www.scalewithads.us/law-firm-marketing/san-diego-ca)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)

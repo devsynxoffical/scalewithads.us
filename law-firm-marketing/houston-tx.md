@@ -105,6 +105,9 @@ Pasadena, Baytown, Katy, Humble, Spring, Cypress, Tomball, Bellaire, Sugar Land,
 - [Truck accident leads](https://www.scalewithads.us/truck-accident-leads)
 - [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers)
 - [Personal injury marketing](https://www.scalewithads.us/personal-injury-marketing)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Dallas](https://www.scalewithads.us/law-firm-marketing/dallas-tx)

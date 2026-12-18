@@ -91,6 +91,9 @@ Center City, North Philadelphia, South Philadelphia, West Philadelphia, Northeas
 - [Personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [Pittsburgh law firm marketing](https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)

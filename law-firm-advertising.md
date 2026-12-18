@@ -20,6 +20,16 @@ In short
 Last updated: December 2, 2026
 ## What is law firm advertising?
 Law firm advertising is any paid message that promotes a firm's legal services, such as search ads, social media ads, television, radio, billboards and directory listings. It is regulated by each state bar. Ads must not be false or misleading, and firms should judge every channel on what a signed case costs, not on reach.
+Rules by state
+## Law firm advertising rules in five big states
+Every channel on this page, from TV to Facebook, falls under the same attorney advertising rules, and those rules change by state. Two of the five biggest personal injury markets make firms file ads with the bar; the other three do not in their Rule 7 series. All five require the ad to name a responsible lawyer or firm.
+The table is a summary, not legal advice. Our [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) guide covers each state in detail, with links to the official rules.
+Law firm advertising rules in five states State Filing with the bar Label on targeted solicitations
+Texas Within 10 days after first use, $100 fee ADVERTISEMENT, first word
+Florida Many ads at least 20 days before first use Advertisement, first in targeted social ads and texts
+California None in Rules 7.1 to 7.5 Advertisement, or similar words
+Illinois None in Rules 7.1 to 7.3 Advertising Material
+Pennsylvania None in Rules 7.1 to 7.3 No label stated in Rules 7.1 to 7.3
 Who it is for
 ## Who this page is for
 This page is for firms that are about to spend money on ads, or already do and want to know whether the money is working. It focuses on consumer practice areas such as personal injury, workers compensation and mass torts.
@@ -28,17 +38,6 @@ New to one of these areas? Read our plain-English guide to what a [mass tort](ht
 - Firms moving budget from television or billboards to online ads
 - Firms that buy leads and want to own the source instead
 - Partners who approve ads and want to know the rules
-Channels compared
-## Law firm advertising channels compared
-Every channel buys a different kind of attention. Some reach people who are looking for a lawyer today. Others build recall for the day they need one. The table compares them on the points that change how you budget.
-Law firm advertising channels compared Channel Who it reaches How you pay Can you track signed cases?
-Google search ads People searching for a lawyer now Per click Yes, by campaign and keyword
-Facebook and Instagram ads People in your area who match an audience Per impression or result Yes, by campaign and ad
-Television A broad local audience Per spot Only roughly, by call volume
-Radio and streaming audio Commuters and local listeners Per spot Only roughly
-Billboards and transit People who pass the location Per period Only roughly
-Legal directories People comparing lawyers on a listing site Subscription or per lead Partly, by listing
-Lead vendors Whoever the vendor's own ads reach Per lead Yes, but the source is not yours
 Verified results
 ## Published results from our legal ad campaigns
 These are Facebook and Instagram ad campaigns we ran for law firms: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result for the dashboard.
@@ -52,6 +51,17 @@ Ad spend
 659
 Link clicks
 “ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
+Channels compared
+## Law firm advertising channels compared
+Every channel buys a different kind of attention. Some reach people who are looking for a lawyer today. Others build recall for the day they need one. The table compares them on the points that change how you budget.
+Law firm advertising channels compared Channel Who it reaches How you pay Can you track signed cases?
+Google search ads People searching for a lawyer now Per click Yes, by campaign and keyword
+Facebook and Instagram ads People in your area who match an audience Per impression or result Yes, by campaign and ad
+Television A broad local audience Per spot Only roughly, by call volume
+Radio and streaming audio Commuters and local listeners Per spot Only roughly
+Billboards and transit People who pass the location Per period Only roughly
+Legal directories People comparing lawyers on a listing site Subscription or per lead Partly, by listing
+Lead vendors Whoever the vendor's own ads reach Per lead Yes, but the source is not yours
 How it works
 ## How we run advertising for a law firm
 We run the two channels where every dollar can be tracked to a signed case: [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) . The process is the same for both.

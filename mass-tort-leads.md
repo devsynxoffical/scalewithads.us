@@ -125,6 +125,16 @@ Mass tort ads are attorney advertising, so the same state bar rules apply. See [
 - Phone verification before intake
 - Reporting from lead to signed retainer
 - Ads approved by your firm
+Facebook advertising for mass torts
+## Mass tort Facebook ads: what Meta allows
+Mass tort Facebook advertising has a second set of rules on top of the state bar: Meta's own advertising standards. Two of them shape almost every mass tort campaign.
+Personal attributes. Meta does not allow ads that assert or imply that the viewer has a personal attribute, including a medical condition. Copy that speaks to the viewer as if they have a diagnosis, such as asking whether they have been diagnosed with a disease, is a common reason mass tort ads are rejected. Ads that describe the product, the case and who may qualify, in neutral terms, are the safer pattern.
+Limited health targeting. Since January 2022 Meta has removed detailed targeting options tied to sensitive topics such as health, so you cannot target people by a condition. Mass tort campaigns lean on broad audiences, location, the creative and the screening form to find claimants who meet the criteria.
+That is why screening matters more in mass torts than in any other case type: product use, dates, diagnosis and representation are checked on the form, not assumed from targeting. The state bar side is covered in our [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) guide, and the wider strategy on [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) .
+- Describe the product and the case, not the viewer's health
+- One campaign per tort, with its own criteria and form
+- Screen product use, dates, diagnosis and current lawyer
+- Your firm approves every ad against its state bar rules
 Mass Tort Leads FAQ
 ## Questions about mass tort leads.
 A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone.

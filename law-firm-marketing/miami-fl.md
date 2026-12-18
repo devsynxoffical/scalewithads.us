@@ -106,6 +106,9 @@ Hialeah, Miami Beach, Coral Gables, Doral, Homestead, Kendall, Miami Gardens, No
 - [Exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads)
 - [Los Angeles law firm marketing](https://www.scalewithads.us/law-firm-marketing/los-angeles-ca)
 - [Fort Lauderdale law firm marketing](https://www.scalewithads.us/law-firm-marketing/fort-lauderdale-fl)
+- [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers)
+- [Law firm advertising](https://www.scalewithads.us/law-firm-advertising)
+- [Attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules)
 ### Law firm marketing in other areas
 - [Texas](https://www.scalewithads.us/law-firm-marketing/texas)
 - [Houston](https://www.scalewithads.us/law-firm-marketing/houston-tx)
