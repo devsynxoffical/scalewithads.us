@@ -99,7 +99,7 @@ const config: PillarPageConfig = {
       title: ["What rules apply to", "attorney advertising?"],
       paras: [
         "Lawyer advertising is regulated state by state. Most states base their rules on the American Bar Association's Model Rules of Professional Conduct, then add their own requirements. Model Rule 7.1 bars false or misleading communications about a lawyer's services. Model Rule 7.2 covers advertising itself, and Model Rule 7.3 covers direct solicitation.",
-        <>The points below are common across states, but they are not legal advice and your state may add more. Our guide <Link href="/blog/can-lawyers-advertise-on-facebook" className={A}>can lawyers advertise on Facebook</Link> links to the official rules for four states.</>,
+        <>The points below are common across states, but they are not legal advice and your state may add more. Our guide to <Link href="/blog/attorney-advertising-rules" className={A}>attorney advertising rules</Link> compares five states from the official rules, and <Link href="/blog/can-lawyers-advertise-on-facebook" className={A}>can lawyers advertise on Facebook</Link> covers Facebook ads.</>,
       ],
       cards: [
         { icon: ShieldCheck, title: "Nothing false or misleading", text: "Every claim in the ad and on the landing page must be true and not leave a wrong impression." },

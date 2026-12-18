@@ -8,7 +8,7 @@ const PATH = "/legal-lead-generation";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Legal Lead Generation: Exclusive, Screened Attorney Leads",
+  title: "Legal Lead Generation for Law Firms: Exclusive Leads",
   description:
     "Legal lead generation from Facebook and Instagram campaigns in your own ad account. Leads are exclusive, screened and tracked to signed cases.",
   path: PATH,

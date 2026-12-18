@@ -8,7 +8,7 @@ const PATH = "/google-ads-for-lawyers";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Google Ads for Lawyers: PPC Built Around Signed Cases",
+  title: "Google Ads for Lawyers and Law Firms: PPC for Signed Cases",
   description:
     "Google Ads management for law firms in your own account: case-type campaigns, negative keywords, call tracking and reporting on signed cases.",
   path: PATH,

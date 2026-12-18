@@ -8,9 +8,9 @@ import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 const PATH = "/facebook-ads-for-lawyers";
 
 export const metadata: Metadata = pageMeta({
-  title: "Facebook Ads for Lawyers: Screened Case Leads",
+  title: "Facebook Ads for Lawyers and Law Firms: Attorney Meta Ads",
   description:
-    "Done-for-you Facebook ads for lawyers, run in your own ad account. See dated dashboards, real cost per lead and how every inquiry is screened.",
+    "Facebook ads for lawyers and law firms, run in your own ad account. Attorney Facebook ads with dated dashboards, real cost per lead and screened inquiries.",
   path: PATH,
 });
 
@@ -18,7 +18,7 @@ const config: LegalLeadPageConfig = {
   path: PATH,
   crumb: "Facebook Ads for Lawyers",
   chip: "For law firms",
-  h1: ["", "Facebook Ads for Lawyers", "That Bring Signed Cases"],
+  h1: ["", "Facebook Ads for Lawyers", "and Law Firms That Sign Cases"],
   intro: (
     <>
       Done-for-you Facebook and Instagram ads for law firms, run in <strong className="text-stone-950">your own ad account</strong>. We build the ads, landing pages, qualification and follow-up, so your intake team talks to people with real cases, not tire-kickers.
@@ -76,8 +76,8 @@ const config: LegalLeadPageConfig = {
     title: ["Can lawyers advertise", "on Facebook?"],
     paras: [
       "Yes. Lawyers and law firms in the United States can advertise on Facebook and Instagram. What changes from state to state is what the ad has to include and how prospects may be contacted, because each state bar sets its own attorney advertising rules.",
-      <>A few examples from the official rules: Illinois and California both require an ad to name at least one lawyer or law firm responsible for it. Pennsylvania requires the city or town of the office where the lawyers principally practice. Florida requires many internet ads to be filed with The Florida Bar before they run, and a targeted social ad must begin with the word &quot;advertisement&quot;. We cover these in detail for <Link href="/law-firm-marketing/florida" className="font-bold text-purple-700 underline underline-offset-4">Florida</Link>, <Link href="/law-firm-marketing/chicago-il" className="font-bold text-purple-700 underline underline-offset-4">Chicago</Link>, <Link href="/law-firm-marketing/los-angeles-ca" className="font-bold text-purple-700 underline underline-offset-4">Los Angeles</Link> and <Link href="/law-firm-marketing/philadelphia-pa" className="font-bold text-purple-700 underline underline-offset-4">Philadelphia</Link>.</>,
-      <>Facebook ads for personal injury lawyers work best when each case type has its own campaign. A car crash ad, a workplace injury ad and a mass tort ad speak to different people and need different screening questions. If you want to see how we find audiences for accident cases, watch the <Link href="/private-mastermind/personal-injury-facebook-ads" className="font-bold text-purple-700 underline underline-offset-4">personal injury Facebook ads mastermind</Link>.</>,
+      <>A few examples from the official rules: Illinois and California both require an ad to name at least one lawyer or law firm responsible for it. Pennsylvania requires the city or town of the office where the lawyers principally practice. Florida requires many internet ads to be filed with The Florida Bar before they run, and a targeted social ad must begin with the word &quot;advertisement&quot;. Our guide to <Link href="/blog/attorney-advertising-rules" className="font-bold text-purple-700 underline underline-offset-4">attorney advertising rules</Link> compares five states, and we cover them in detail for <Link href="/law-firm-marketing/florida" className="font-bold text-purple-700 underline underline-offset-4">Florida</Link>, <Link href="/law-firm-marketing/chicago-il" className="font-bold text-purple-700 underline underline-offset-4">Chicago</Link>, <Link href="/law-firm-marketing/los-angeles-ca" className="font-bold text-purple-700 underline underline-offset-4">Los Angeles</Link> and <Link href="/law-firm-marketing/philadelphia-pa" className="font-bold text-purple-700 underline underline-offset-4">Philadelphia</Link>.</>,
+      <>Facebook ads for personal injury lawyers work best when each case type has its own campaign. A car crash ad, a workplace injury ad and a mass tort ad speak to different people and need different screening questions. Facebook advertising for mass torts follows the same idea: one campaign per tort, with claimants screened against your criteria on our <Link href="/mass-tort-leads" className="font-bold text-purple-700 underline underline-offset-4">mass tort leads</Link> page. If you want to see how we find audiences for accident cases, watch the <Link href="/private-mastermind/personal-injury-facebook-ads" className="font-bold text-purple-700 underline underline-offset-4">personal injury Facebook ads mastermind</Link>.</>,
       <>Attorney Facebook ads are only half of the system. The other half is what happens after the click: screening, an instant reply and a fast call. That is covered on our <Link href="/legal-intake" className="font-bold text-purple-700 underline underline-offset-4">legal intake</Link> page, and search campaigns are covered under <Link href="/google-ads-for-lawyers" className="font-bold text-purple-700 underline underline-offset-4">Google Ads for lawyers</Link>.</>,
     ],
     list: [
@@ -110,6 +110,8 @@ const config: LegalLeadPageConfig = {
     { q: "How do I run Facebook ads for a law firm?", a: "Choose a case type, build an ad and a landing page for it, add screening questions, connect leads to your intake team in real time and track which leads become signed cases." },
     { q: "How much do Facebook ads cost for lawyers?", a: "Costs vary by case type, market and competition. Personal injury and MVA campaigns usually have higher lead costs than general practice, but they also bring much higher case values." },
     { q: "What types of law firms benefit most from Facebook ads?", a: "Personal injury, motor vehicle accident, workers comp, mass tort, family law and immigration firms often see strong results because their clients make decisions quickly after an event." },
+    { q: "Is Facebook advertising effective for lawyers and law firms?", a: "It can be, when each case type has its own campaign and every lead is screened and called fast. Our published law firm campaigns include 530 leads in 7 days at $26.93 per lead for a Texas personal injury firm. Judge it on cost per signed case, not cost per lead." },
+    { q: "Can plaintiff law firms run mass tort Facebook advertising?", a: "Yes. Mass tort Facebook advertising works best with one campaign per tort and screening on product use, dates, diagnosis and representation before intake. We do not publish mass tort results yet." },
     { q: "Are Facebook leads exclusive to my firm?", a: "Yes. Campaigns run in your own ad account, so leads come only to you and are not resold." },
   ],
   faqTitle: "Facebook ads for lawyers.",

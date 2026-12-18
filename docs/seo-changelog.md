@@ -413,3 +413,19 @@ Facts are taken only from the official rules already cited on the Texas, Florida
 | Footer link to the Google Business Profile | Every page | No link | "Google Business Profile" in the footer community column |
 
 Street address and postal code were not supplied, so they are not in the schema (TO CONFIRM). The footer copyright line ("ScaleWithAds Inc.") was not changed; legal wording is for the owner to confirm.
+
+## 2026-12-18: Top service keywords from Search Console (owner request)
+
+Data: Search Console 18 Nov to 15 Dec 2026, queries with 8+ impressions. Roofing queries excluded (not this site's lane). /personal-injury-marketing and /personal-injury-lead-generation not touched (changed 16 and 17 Dec, 7-day rule).
+
+| Change | Page | Before | After | Query evidence |
+|---|---|---|---|---|
+| Title, description, H1 cover lawyers, law firms and attorneys | /facebook-ads-for-lawyers | "Facebook Ads for Lawyers: Screened Case Leads" | "Facebook Ads for Lawyers and Law Firms: Attorney Meta Ads" | facebook ads for lawyers 149 imp pos 82; for law firms 81 pos 80; attorney facebook ads 71 pos 82 |
+| 2 FAQs (effectiveness, mass tort Facebook advertising), links to the rules guide and mass tort page | /facebook-ads-for-lawyers | 6 FAQs | 8 FAQs | is facebook advertising effective for lawyers 20 imp; plaintiff law firms mass tort facebook advertising 45 imp |
+| Title adds law firms | /google-ads-for-lawyers | "Google Ads for Lawyers: PPC Built Around Signed Cases" | "Google Ads for Lawyers and Law Firms: PPC for Signed Cases" | google ads for lawyers 136 imp pos 58; for law firms 33 pos 74 |
+| Title adds Facebook advertising, 1 FAQ | /mass-tort-leads | "Mass Tort Leads: Screened to Your Case Criteria" | "Mass Tort Leads and Facebook Advertising for Law Firms" | facebook advertising for mass torts pos 52; mass tort lead generation 24 imp |
+| Title targets law firm lead generation | /legal-lead-generation | "Legal Lead Generation: Exclusive, Screened Attorney Leads" | "Legal Lead Generation for Law Firms: Exclusive Leads" | legal lead generation pos 50; law firm lead generation pos 74 |
+| Title adds auto accident | /car-accident-leads | "Car Accident Leads for Personal Injury Attorneys" | "Car Accident and Auto Accident Leads for Attorneys" | auto accident leads 12 imp pos 59 |
+| Link to the attorney advertising rules guide | /law-firm-advertising | Linked the Facebook rules post only | Links both guides | law firm advertising 53 imp pos 49 |
+
+Recheck 15 Jan 2027 against these positions.
