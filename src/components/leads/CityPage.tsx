@@ -16,6 +16,13 @@ import { AnswerBlock, LEGAL_PRICING, PricingBlock } from "@/components/leads/Leg
 import type { Faq } from "@/lib/faqs";
 import { SITE_URL, breadcrumbJsonLd, faqJsonLd } from "@/lib/seo";
 
+
+/** Service and guide pages added to every US city and state page (not international pages). */
+const US_EXTRA_LINKS = [
+  { label: "Google Ads for lawyers", href: "/google-ads-for-lawyers" },
+  { label: "Law firm advertising", href: "/law-firm-advertising" },
+  { label: "Attorney advertising rules", href: "/blog/attorney-advertising-rules" },
+];
 export type CityPageConfig = {
   path: string;
   /** Place name shown in headings, e.g. "Los Angeles" or "Texas". */
@@ -208,7 +215,7 @@ export function CityPage({ c }: { c: CityPageConfig }) {
           <div>
             <h2 className="text-2xl sm:text-3xl font-black text-stone-950 tracking-tight uppercase font-hero">Related pages</h2>
             <ul className="mt-4 grid gap-2 sm:grid-cols-2">
-              {c.links.map((l) => (
+              {[...c.links, ...(c.siblings ? [] : US_EXTRA_LINKS.filter((x) => !c.links.some((l) => l.href === x.href)))].map((l) => (
                 <li key={l.href}>
                   <Link href={l.href} className="flex items-center gap-2 rounded-xl border border-stone-200 bg-[#FAF8F4] px-4 py-3 text-sm font-bold text-stone-800 hover:border-purple-400 hover:text-purple-700">
                     <CheckCircle2 className="w-4 h-4 text-purple-700" /> {l.label}

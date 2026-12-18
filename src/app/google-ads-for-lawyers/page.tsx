@@ -94,6 +94,25 @@ const config: PillarPageConfig = {
       },
     },
     {
+      id: "keywords",
+      eyebrow: "Keywords",
+      title: ["Google Ads keywords", "for law firms"],
+      paras: [
+        "The keywords decide who sees the ad, so they decide most of the cost. We sort every search into one of four groups before a campaign goes live, and only the first two get budget at the start.",
+        <>Search terms are reviewed every week and new negatives added, because legal searches attract job seekers, students and people looking for free forms. For the social side of the same plan, see <Link href="/facebook-ads-for-lawyers" className={A}>Facebook ads for law firms</Link>.</>,
+      ],
+      table: {
+        caption: "How we group Google Ads keywords for a personal injury firm",
+        head: ["Group", "Example searches", "What we do"],
+        rows: [
+          ["Hire now", "car accident lawyer near me, truck accident attorney in your city", "Full budget, case-type landing page"],
+          ["Case type plus area", "workers comp lawyer plus a city or county", "Budget by area your firm serves"],
+          ["Research", "how much is my car accident case worth", "Test small, or leave to content"],
+          ["Waste", "lawyer jobs, paralegal school, free legal forms", "Negative keywords from day one"],
+        ],
+      },
+    },
+    {
       id: "structure",
       eyebrow: "Campaign structure",
       title: ["How we structure", "PPC for law firms"],

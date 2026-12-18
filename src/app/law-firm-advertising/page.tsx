@@ -42,6 +42,26 @@ const config: PillarPageConfig = {
     "These are Facebook and Instagram ad campaigns we ran for law firms: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result for the dashboard.",
   sections: [
     {
+      id: "rules-by-state",
+      eyebrow: "Rules by state",
+      title: ["Law firm advertising rules", "in five big states"],
+      paras: [
+        "Every channel on this page, from TV to Facebook, falls under the same attorney advertising rules, and those rules change by state. Two of the five biggest personal injury markets make firms file ads with the bar; the other three do not in their Rule 7 series. All five require the ad to name a responsible lawyer or firm.",
+        <>The table is a summary, not legal advice. Our <Link href="/blog/attorney-advertising-rules" className={A}>attorney advertising rules</Link> guide covers each state in detail, with links to the official rules.</>,
+      ],
+      table: {
+        caption: "Law firm advertising rules in five states",
+        head: ["State", "Filing with the bar", "Label on targeted solicitations"],
+        rows: [
+          ["Texas", "Within 10 days after first use, $100 fee", "ADVERTISEMENT, first word"],
+          ["Florida", "Many ads at least 20 days before first use", "Advertisement, first in targeted social ads and texts"],
+          ["California", "None in Rules 7.1 to 7.5", "Advertisement, or similar words"],
+          ["Illinois", "None in Rules 7.1 to 7.3", "Advertising Material"],
+          ["Pennsylvania", "None in Rules 7.1 to 7.3", "No label stated in Rules 7.1 to 7.3"],
+        ],
+      },
+    },
+    {
       id: "who",
       eyebrow: "Who it is for",
       title: ["Who this page", "is for"],

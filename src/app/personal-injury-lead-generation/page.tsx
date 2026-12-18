@@ -472,6 +472,26 @@ export default function PersonalInjuryLeadGenerationPage() {
         subtitle="Live dashboards and revenue screenshots from client campaigns across industries."
         hideFeaturedProof
       />
+      <GuideBlock
+        g={{
+          eyebrow: "Lead quality",
+          title: ["What makes a good", "personal injury lead"],
+          paras: [
+            "Personal injury leads for attorneys are not equal. Two leads at the same price can be worth nothing or a signed case, depending on what was asked before the form was sent and how fast your team called.",
+            "A good PI lead has a recent incident date, an injury and some treatment, a clear story about fault, no current lawyer, and a phone number that works. It reaches your intake team within seconds and only your firm gets it.",
+            <>Where the lead comes from matters too. Shared leads are sold to several firms, exclusive vendor leads go to one firm but the vendor owns the ads, and your own campaigns give you the leads, the ads and the data. We compare these models in <Link href="/best-personal-injury-lead-generation-companies" className="font-bold text-purple-700 underline underline-offset-4">personal injury lead generation companies</Link>, and price them in <Link href="/blog/how-much-do-personal-injury-leads-cost" className="font-bold text-purple-700 underline underline-offset-4">how much personal injury leads cost</Link>.</>,
+          ],
+          list: [
+            "Incident date inside your state's limits",
+            "Injury and treatment, not only property damage",
+            "Fault story that fits your intake criteria",
+            "No lawyer already hired",
+            "Verified phone number, delivered in real time",
+            "Exclusive to your firm, never resold",
+          ],
+        }}
+      />
+
       <ClientTestimonialsSection />
 
       <GuideBlock
