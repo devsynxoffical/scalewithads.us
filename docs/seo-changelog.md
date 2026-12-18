@@ -443,3 +443,12 @@ Why: these pages rank 49 to 87 for their main queries. The top results (Clio, We
 | New section: mass tort Facebook ads and Meta's personal attributes and health targeting rules | /mass-tort-leads |
 | Title "Personal Injury Law Firm Marketing and Advertising" (was "Personal Injury Marketing Agency \| Scale With Ads"); new 90-day plan section | /personal-injury-marketing |
 | Related pages on all 18 US city and state pages now link Google Ads for lawyers, law firm advertising and the attorney advertising rules guide | /law-firm-marketing/* (US only) |
+
+## 2026-12-18 (round 3): Supporting guide for law firm advertising (owner request)
+
+| Change | Page | Evidence |
+|---|---|---|
+| New guide: 7 law firm ad templates (Facebook, Google, retargeting) and a table of attorney ad mistakes mapped to the rules | /blog/law-firm-advertising-examples | Google suggests "law firm advertising examples", "lawyer advertising examples" and "unethical attorney advertising examples" |
+| Link to the new guide | /law-firm-advertising | Supports the "law firm advertising" page (53 impressions, position 49) |
+
+Templates are clearly marked as written for the guide, not client ads. Rule references come only from sources already cited on the site.

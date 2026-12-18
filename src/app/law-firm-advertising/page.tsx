@@ -47,7 +47,7 @@ const config: PillarPageConfig = {
       title: ["Law firm advertising rules", "in five big states"],
       paras: [
         "Every channel on this page, from TV to Facebook, falls under the same attorney advertising rules, and those rules change by state. Two of the five biggest personal injury markets make firms file ads with the bar; the other three do not in their Rule 7 series. All five require the ad to name a responsible lawyer or firm.",
-        <>The table is a summary, not legal advice. Our <Link href="/blog/attorney-advertising-rules" className={A}>attorney advertising rules</Link> guide covers each state in detail, with links to the official rules.</>,
+        <>The table is a summary, not legal advice. Our <Link href="/blog/attorney-advertising-rules" className={A}>attorney advertising rules</Link> guide covers each state in detail, with links to the official rules. For ready-to-adapt templates, see our <Link href="/blog/law-firm-advertising-examples" className={A}>law firm advertising examples</Link>.</>,
       ],
       table: {
         caption: "Law firm advertising rules in five states",
