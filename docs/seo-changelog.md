@@ -429,3 +429,17 @@ Data: Search Console 18 Nov to 15 Dec 2026, queries with 8+ impressions. Roofing
 | Link to the attorney advertising rules guide | /law-firm-advertising | Linked the Facebook rules post only | Links both guides | law firm advertising 53 imp pos 49 |
 
 Recheck 15 Jan 2027 against these positions.
+
+## 2026-12-18 (round 2): Deeper content on the 6 top service pages (owner request, overrides 7-day rule)
+
+Why: these pages rank 49 to 87 for their main queries. The top results (Clio, WebFX, MyCase, FindLaw, Ruler) are step-by-step guides, so each page gained one practical section. No new metrics; only published results and official rules are used.
+
+| Change | Page |
+|---|---|
+| New section: how to set up Facebook ads for a law firm, 7 steps (objective, Instant Form vs Higher intent vs landing page, screening, targeting after Meta's 2022 sensitive-targeting removal, rules, follow-up, signed cases) | /facebook-ads-for-lawyers |
+| New section: Google Ads keyword groups for a PI firm (hire now, case type plus area, research, waste) | /google-ads-for-lawyers |
+| New section: what makes a good personal injury lead, with lead source models | /personal-injury-lead-generation |
+| New section: law firm advertising rules in five states (table) | /law-firm-advertising |
+| New section: mass tort Facebook ads and Meta's personal attributes and health targeting rules | /mass-tort-leads |
+| Title "Personal Injury Law Firm Marketing and Advertising" (was "Personal Injury Marketing Agency \| Scale With Ads"); new 90-day plan section | /personal-injury-marketing |
+| Related pages on all 18 US city and state pages now link Google Ads for lawyers, law firm advertising and the attorney advertising rules guide | /law-firm-marketing/* (US only) |

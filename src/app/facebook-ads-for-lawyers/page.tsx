@@ -89,6 +89,26 @@ const config: LegalLeadPageConfig = {
       "Screen every lead before intake calls",
     ],
   },
+  guide2: {
+    eyebrow: "Step by step",
+    title: ["How to set up Facebook ads", "for a law firm"],
+    paras: [
+      "Most attorney Facebook ads fail for the same few reasons: one ad for every case type, a form with no questions, and leads that wait hours for a call. This is the setup we use for law firm Facebook advertising, in order.",
+      "1. Pick one case type and one area. A car accident campaign in one metro is easier to judge than a general injury ad across a state. Each case type gets its own campaign, ad, form and budget.",
+      "2. Choose the Leads objective. Meta lets the lead come in through an Instant Form inside Facebook or through a landing page on your site. Instant Forms bring more volume; the Higher intent form type adds a review step that cuts accidental submissions. A landing page gives you more room to screen and explain, and needs the Meta pixel and Conversions API to report leads back to Meta.",
+      "3. Add screening questions. Ask what happened, when, where, whether the person was hurt and treated, and whether they already have a lawyer. Every question costs some volume and saves intake time.",
+      "4. Target by location first. In January 2022 Meta removed detailed targeting options tied to sensitive topics such as health, so injury interests are limited. Most of the targeting now comes from location, broad audiences, the creative itself and the screening questions.",
+      "5. Write ads that follow your state's rules. Name the responsible lawyer or firm, never promise a result, and add any label your state requires. Your firm approves every ad before launch.",
+      "6. Follow up in minutes. Send an instant text, then call. A lead from Facebook was often not searching for a lawyer an hour earlier, so speed matters more than it does with search ads.",
+      <>7. Judge the campaign on signed cases. Mark every lead with an outcome, then divide spend by signed cases. Our <Link href="/cost-per-signed-case-calculator" className="font-bold text-purple-700 underline underline-offset-4">cost per signed case calculator</Link> does the math, and our <Link href="/blog/facebook-ads-for-personal-injury-lawyers" className="font-bold text-purple-700 underline underline-offset-4">Facebook ads for personal injury lawyers</Link> guide goes deeper on each step.</>,
+    ],
+    list: [
+      "Instant Form: more leads, less screening, fast to launch",
+      "Higher intent Instant Form: a review step before submit",
+      "Landing page: more screening and trust, needs pixel and Conversions API",
+      "Same rule for all three: reply in minutes and track signed cases",
+    ],
+  },
   showCostTable: true,
   calcIntro: (
     <>

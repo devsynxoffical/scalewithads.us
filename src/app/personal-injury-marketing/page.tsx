@@ -8,7 +8,7 @@ const PATH = "/personal-injury-marketing";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Personal Injury Marketing Agency | Scale With Ads",
+  title: "Personal Injury Law Firm Marketing and Advertising",
   description:
     "A personal injury marketing agency for lawyers: Meta ads, screened case leads, fast intake follow-up and reporting on signed cases, with published results.",
   path: PATH,
@@ -41,6 +41,22 @@ const config: PillarPageConfig = {
   proofIntro:
     "Published results from our legal campaigns: 530 leads in 7 days for a Texas personal injury firm, 76 MVA leads in 5 days and 203 MVA leads in 21 days. Click a result to see the Meta Ads dashboard.",
   sections: [
+    {
+      id: "90-day-plan",
+      eyebrow: "The first 90 days",
+      title: ["A 90-day personal injury", "marketing plan"],
+      paras: [
+        "Personal injury marketing works best as one system, not a set of separate vendors. This is the order we build it in for a new client, so each step has the data it needs from the one before.",
+        <>Every step is approved by your firm against your state&apos;s <Link href="/blog/attorney-advertising-rules" className={A}>attorney advertising rules</Link>, and paid search can be added through <Link href="/google-ads-for-lawyers" className={A}>Google Ads for lawyers</Link> once intake is ready for it.</>,
+      ],
+      steps: [
+        { title: "Days 1 to 14: foundations", text: "Pick case types and areas, set up tracking from ad to signed case, and write screening questions with your intake team." },
+        { title: "Days 14 to 21: launch", text: "One Facebook and Instagram campaign per case type, each with its own ad, form or landing page and budget." },
+        { title: "Days 21 to 45: intake speed", text: "Instant text replies, call within minutes, and every lead marked with an outcome so the data is clean." },
+        { title: "Days 45 to 60: first read", text: "Compare case types on cost per signed case, not cost per lead, and move budget toward what signs." },
+        { title: "Days 60 to 90: scale or add", text: "Raise budget on the case types that sign, test new creative, and decide whether search ads should join." },
+      ],
+    },
     {
       id: "system",
       eyebrow: "The system",

@@ -106,6 +106,22 @@ const config: LegalLeadPageConfig = {
     { icon: Crosshair, title: "Optimize on signed cases", text: "Budget moves toward the audiences and ads producing signed retainers." },
   ],
   compliance: "Your firm reviews and approves every ad, landing page and questionnaire before launch, so they can be checked against your state bar's advertising rules. We have not yet published mass tort case studies; our published legal results come from MVA and personal injury campaigns.",
+  guide2: {
+    eyebrow: "Facebook advertising for mass torts",
+    title: ["Mass tort Facebook ads:", "what Meta allows"],
+    paras: [
+      "Mass tort Facebook advertising has a second set of rules on top of the state bar: Meta's own advertising standards. Two of them shape almost every mass tort campaign.",
+      "Personal attributes. Meta does not allow ads that assert or imply that the viewer has a personal attribute, including a medical condition. Copy that speaks to the viewer as if they have a diagnosis, such as asking whether they have been diagnosed with a disease, is a common reason mass tort ads are rejected. Ads that describe the product, the case and who may qualify, in neutral terms, are the safer pattern.",
+      "Limited health targeting. Since January 2022 Meta has removed detailed targeting options tied to sensitive topics such as health, so you cannot target people by a condition. Mass tort campaigns lean on broad audiences, location, the creative and the screening form to find claimants who meet the criteria.",
+      <>That is why screening matters more in mass torts than in any other case type: product use, dates, diagnosis and representation are checked on the form, not assumed from targeting. The state bar side is covered in our <Link href="/blog/attorney-advertising-rules" className="font-bold text-purple-700 underline underline-offset-4">attorney advertising rules</Link> guide, and the wider strategy on <Link href="/facebook-ads-for-lawyers" className="font-bold text-purple-700 underline underline-offset-4">Facebook ads for lawyers</Link>.</>,
+    ],
+    list: [
+      "Describe the product and the case, not the viewer's health",
+      "One campaign per tort, with its own criteria and form",
+      "Screen product use, dates, diagnosis and current lawyer",
+      "Your firm approves every ad against its state bar rules",
+    ],
+  },
   faqs: [
     { q: "What is a mass tort?", a: "A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone." },
     { q: "Can mass tort firms use Facebook advertising?", a: "Yes. Plaintiff firms can run mass tort Facebook advertising in their own ad account, with one campaign per tort and every claimant screened against the case criteria before intake. The firm approves every ad against its state bar rules." },
