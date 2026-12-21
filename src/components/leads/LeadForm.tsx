@@ -142,11 +142,18 @@ export function LeadForm({
         {state !== "sending" && <ArrowRight className="h-4 w-4" />}
       </button>
 
+      <a
+        href={WHATSAPP}
+        target="_blank"
+        rel="noopener noreferrer"
+        data-wa="form"
+        className="mt-3 inline-flex w-full items-center justify-center gap-2 rounded-full border-2 border-emerald-600 bg-emerald-50 px-7 py-3.5 text-sm font-black uppercase tracking-wider text-emerald-800 transition-colors hover:bg-emerald-600 hover:text-white"
+      >
+        <MessageCircle className="h-4 w-4" /> Or chat on WhatsApp
+      </a>
+
       <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs font-semibold text-stone-500">
         <span className="inline-flex items-center gap-1"><Lock className="h-3.5 w-3.5" /> Your details stay private</span>
-        <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1 hover:text-emerald-700">
-          <MessageCircle className="h-3.5 w-3.5" /> Prefer WhatsApp?
-        </a>
       </div>
     </form>
   );

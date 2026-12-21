@@ -40,7 +40,14 @@ export function Analytics() {
         link_url: href,
       };
       if (/^\/contact(\b|[?#]|$)/.test(href) || /scalewithads\.us\/contact/.test(href)) track("book_call_click", params);
-      else if (/wa\.me\//.test(href)) track("whatsapp_click", params);
+      else if (/wa\.me\//.test(href)) {
+        const place = a.getAttribute("data-wa") || (a.closest("footer") ? "footer" : "link");
+        track("whatsapp_click", { ...params, button_location: place });
+        // Private click counter on our own server (api/wa.php), independent of GA4 and ad blockers.
+        try {
+          navigator.sendBeacon?.("/api/wa", new Blob([JSON.stringify({ page: params.page_path, place })], { type: "application/json" }));
+        } catch {}
+      }
       else if (/^mailto:/.test(href)) track("email_click", params);
       else if (/^tel:/.test(href)) track("call_click", params);
     };

@@ -452,3 +452,14 @@ Why: these pages rank 49 to 87 for their main queries. The top results (Clio, We
 | Link to the new guide | /law-firm-advertising | Supports the "law firm advertising" page (53 impressions, position 49) |
 
 Templates are clearly marked as written for the guide, not client ads. Rule references come only from sources already cited on the site.
+
+## 2026-12-21: WhatsApp button and click counter (owner request)
+
+| Change | Where |
+|---|---|
+| Full-width "Or chat on WhatsApp" button under every lead form (was a small text link) | All pages with the lead form: city, state and country pages, service and industry pages, blog posts |
+| Floating WhatsApp button tagged so clicks can be told apart | All pages |
+| GA4 event whatsapp_click now carries button_location (floating, form, footer, link) | All pages |
+| Server click counter: /api/wa logs each human click (page and button), skips bots, sends a daily summary email; optional private stats page behind a key | Hostinger /api |
+
+No prices, offers or copy changed. Click log files are blocked from public access.
