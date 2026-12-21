@@ -1,2 +1,4 @@
 api/config.php
 api/leads.log
+api/wa-clicks.log
+api/wa-state.json

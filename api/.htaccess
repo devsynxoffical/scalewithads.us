@@ -1,4 +1,4 @@
-# Keep the lead log and settings private.
-<FilesMatch "\.(log)$|^config(\.sample)?\.php$">
+# Keep the lead log, WhatsApp click log and settings private.
+<FilesMatch "\.(log)$|^config(\.sample)?\.php$|^wa-state\.json$">
   Require all denied
 </FilesMatch>

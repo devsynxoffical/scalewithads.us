@@ -46,6 +46,9 @@ RewriteRule ^features/?$ /tracking-and-attribution [R=301,L]
 # Lead form endpoint
 RewriteRule ^api/lead/?$ api/lead.php [L]
 
+# WhatsApp click counter
+RewriteRule ^api/wa/?$ api/wa.php [L]
+
 # Public read-only MCP server for AI agents
 RewriteRule ^mcp/?$ api/mcp.php [L]
 
