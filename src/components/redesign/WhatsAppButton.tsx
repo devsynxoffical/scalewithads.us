@@ -50,6 +50,7 @@ export function WhatsAppButton() {
         target="_blank"
         rel="noopener noreferrer"
         aria-label="Chat on WhatsApp"
+        data-wa="floating"
         className="group relative flex items-center justify-center w-14 h-14 rounded-full bg-gradient-to-tr from-emerald-600 to-green-500 text-white shadow-[0_10px_25px_rgba(37,211,102,0.4)] border-2 border-white/40 hover:shadow-[0_15px_35px_rgba(37,211,102,0.6)] transition-shadow select-none"
       >
         <span className="absolute inset-0 rounded-full bg-emerald-500 animate-ping opacity-30 pointer-events-none" />

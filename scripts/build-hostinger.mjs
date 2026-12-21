@@ -48,6 +48,9 @@ ${redirects}
 # Lead form endpoint
 RewriteRule ^api/lead/?$ api/lead.php [L]
 
+# WhatsApp click counter
+RewriteRule ^api/wa/?$ api/wa.php [L]
+
 # Public read-only MCP server for AI agents
 RewriteRule ^mcp/?$ api/mcp.php [L]
 
@@ -190,5 +193,5 @@ AddCharset utf-8 .md .txt
 }
 
 // Server-only files that must never be overwritten by a deploy.
-writeFileSync("out/.gitignore", "api/config.php\napi/leads.log\n");
+writeFileSync("out/.gitignore", "api/config.php\napi/leads.log\napi/wa-clicks.log\napi/wa-state.json\n");
 console.log("\nHostinger build ready in ./out");
