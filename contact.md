@@ -16,7 +16,7 @@ Calendar not loading? [Open it in a new tab](https://calendar.google.com/calenda
 Not ready to book?
 ## Send us your details instead
 Tell us about your business and we'll reply within one business day with next steps. No call needed.
-Prefer email? Write to hello@scalewithads.us .
+Prefer email? Write to hello@scalewithads.us . Or call us in the US on +1 (331) 284-3670 .
 ✦ PROVEN TRACK RECORD
 ## Don't Take Our Word For It... see what our clients have achieved.
 Real revenue dashboards, verified Meta Ads ROI, and client case studies.
