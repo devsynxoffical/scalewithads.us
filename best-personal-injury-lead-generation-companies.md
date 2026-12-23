@@ -68,6 +68,15 @@ Running campaigns in your own account is not right for every firm. A different p
 - You want a small test before committing to any ad budget
 - You prefer not to approve ads and landing pages yourself
 - You only take a handful of cases a month and do not need a system
+PI leads by case type
+## Personal injury leads by case type
+PI leads are not all the same. Each case type reaches different people, needs different screening questions and has a different cost per signed case, so compare providers on the case types your firm actually takes.
+See how we run each one: [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) , [truck accident leads](https://www.scalewithads.us/truck-accident-leads) , [workers comp leads](https://www.scalewithads.us/workers-comp-leads) and [mass tort leads](https://www.scalewithads.us/mass-tort-leads) .
+Personal injury lead types and what to screen for Case type Who the ads reach Key screening questions
+Car accident (MVA) People recently hurt in a car crash Crash date, injury, treatment, fault, representation
+Truck accident People hurt in a crash with a commercial truck Commercial vehicle, state, injury, representation
+Workers comp Workers hurt on the job, often after a denied claim Work injury, reported, claim status, representation
+Mass tort People who used a named product or drug Product use, diagnosis, dates, representation
 Red flags
 ## Red flags when buying personal injury leads
 These warning signs apply to every type of provider. For pricing, see [how much MVA leads cost](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost) .
@@ -109,6 +118,7 @@ Advertising rules for attorneys vary by state. All campaigns are built to follow
 PI Lead Generation Companies FAQ
 ## Questions about PI lead generation companies.
 The best one depends on your firm. Compare providers by type (shared, exclusive vendor, pay per signed case or ads in your own account) and score each on exclusivity, screening, verification, speed, ownership, compliance, reporting and proof.
+PI leads are inquiries from people who were injured, for example in a car or truck accident or at work, and want to speak with a personal injury lawyer. Good PI leads are screened for the incident, injuries, treatment and existing representation before your intake team calls.
 They can work for firms that call instantly and want low-cost volume, but the same person may be sold to several firms. Compare them with exclusive leads on cost per signed case.
 A lead vendor runs its own ads and sells you the leads. An agency like ours runs ads in your firm's account, so you own the source, the data and the history.
 It depends on the model, state and case type. In our own published Meta ads campaigns, legal leads cost $17.13 to $26.93 each. Ask every provider for cost per signed case.
