@@ -92,6 +92,25 @@ const config: PillarPageConfig = {
       ],
     },
     {
+      id: "case-types",
+      eyebrow: "PI leads by case type",
+      title: ["Personal injury leads", "by case type"],
+      paras: [
+        "PI leads are not all the same. Each case type reaches different people, needs different screening questions and has a different cost per signed case, so compare providers on the case types your firm actually takes.",
+        <>See how we run each one: <Link href="/exclusive-mva-leads" className={A}>exclusive MVA leads</Link>, <Link href="/truck-accident-leads" className={A}>truck accident leads</Link>, <Link href="/workers-comp-leads" className={A}>workers comp leads</Link> and <Link href="/mass-tort-leads" className={A}>mass tort leads</Link>.</>,
+      ],
+      table: {
+        caption: "Personal injury lead types and what to screen for",
+        head: ["Case type", "Who the ads reach", "Key screening questions"],
+        rows: [
+          ["Car accident (MVA)", "People recently hurt in a car crash", "Crash date, injury, treatment, fault, representation"],
+          ["Truck accident", "People hurt in a crash with a commercial truck", "Commercial vehicle, state, injury, representation"],
+          ["Workers comp", "Workers hurt on the job, often after a denied claim", "Work injury, reported, claim status, representation"],
+          ["Mass tort", "People who used a named product or drug", "Product use, diagnosis, dates, representation"],
+        ],
+      },
+    },
+    {
       id: "red-flags",
       eyebrow: "Red flags",
       title: ["Red flags when buying", "personal injury leads"],
@@ -129,6 +148,7 @@ const config: PillarPageConfig = {
   ],
   faqs: [
     { q: "Who are the best personal injury lead generation companies?", a: "The best one depends on your firm. Compare providers by type (shared, exclusive vendor, pay per signed case or ads in your own account) and score each on exclusivity, screening, verification, speed, ownership, compliance, reporting and proof." },
+    { q: "What are PI leads?", a: "PI leads are inquiries from people who were injured, for example in a car or truck accident or at work, and want to speak with a personal injury lawyer. Good PI leads are screened for the incident, injuries, treatment and existing representation before your intake team calls." },
     { q: "Are shared personal injury leads worth it?", a: "They can work for firms that call instantly and want low-cost volume, but the same person may be sold to several firms. Compare them with exclusive leads on cost per signed case." },
     { q: "What is the difference between a lead vendor and a marketing agency?", a: "A lead vendor runs its own ads and sells you the leads. An agency like ours runs ads in your firm's account, so you own the source, the data and the history." },
     { q: "How much do personal injury leads cost?", a: "It depends on the model, state and case type. In our own published Meta ads campaigns, legal leads cost $17.13 to $26.93 each. Ask every provider for cost per signed case." },

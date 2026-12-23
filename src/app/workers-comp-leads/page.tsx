@@ -8,7 +8,7 @@ import { LEGAL_PRICING, SHARED_FACTS } from "@/components/leads/LegalBlocks";
 const PATH = "/workers-comp-leads";
 
 export const metadata: Metadata = pageMeta({
-  title: "Workers Comp Leads for Attorneys",
+  title: "Workers Comp Leads for Attorneys: Exclusive and Screened",
   description:
     "Exclusive workers' compensation leads for attorneys from Meta ads in your own account, screened for work injury, reporting and representation.",
   path: PATH,
@@ -87,6 +87,22 @@ const config: LegalLeadPageConfig = {
       "Reply in seconds and call within minutes",
     ],
   },
+  guide2: {
+    eyebrow: "Buying leads",
+    title: ["Exclusive vs shared", "workers comp leads"],
+    paras: [
+      "Workers comp leads are sold in two ways. Shared leads go to several firms at once, so the firm that calls first usually wins the case. Exclusive leads go to one firm only. They cost more per lead, but nobody else is calling the same injured worker.",
+      "With our model you do not buy leads at all. The ads run in your firm's own Meta ad account, so every workers comp lead is exclusive, the data stays with your firm and you can see what each lead and each signed case cost.",
+      "Before you buy workers compensation leads from anyone, ask these questions:",
+    ],
+    list: [
+      "Is each lead sent to my firm only?",
+      "Does the form confirm a work injury, a reported claim and no current lawyer?",
+      "Are leads from the states I am licensed in?",
+      "How fast is each lead delivered, and is the phone number verified?",
+      "Who owns the ads and the lead data if we stop?",
+    ],
+  },
   steps: [
     { icon: Crosshair, title: "Audience research", text: "Industries, job types and areas mapped for the states you practice in." },
     { icon: Megaphone, title: "Ads & landing pages", text: "Work-injury ads and pages, approved by your firm before launch." },
@@ -98,6 +114,8 @@ const config: LegalLeadPageConfig = {
   faqs: [
     { q: "What are workers comp leads?", a: "Workers' comp leads are inquiries from people injured at work who want help with a workers' compensation claim, often after a claim was denied, delayed or reduced." },
     { q: "How do lawyers find workers comp leads?", a: "Most firms rely on referrals, search ads, lead vendors or social media ads. Facebook and Instagram ads in the firm's own ad account reach injured workers directly, and every lead is screened for a work injury, a reported claim and existing representation before it reaches intake." },
+    { q: "Can I buy workers comp leads?", a: "Yes. Lead vendors sell workers comp leads per lead, and some share each lead with several firms. We do not sell leads. We run workers comp campaigns in your firm's own Meta ad account, so every lead is exclusive to your firm." },
+    { q: "Are workers comp leads different from personal injury leads?", a: "Yes. A workers comp lead was hurt on the job and usually claims benefits from the employer's insurer, while a personal injury lead usually claims against someone at fault, such as another driver. The screening questions and the ads are different for each." },
     { q: "Are these workers' comp leads exclusive?", a: "Yes. The ads run in your firm's own ad account and every inquiry goes only to your intake team." },
     { q: "How are leads qualified?", a: "Every form asks whether the injury happened at work, whether it was reported, the status of the claim, treatment and whether the person already has a lawyer. Your firm sets the final questions." },
     { q: "How much do workers' comp leads cost?", a: "It depends on your state, audience and offer. You pay Meta directly for ad spend plus our fee, and you can estimate your cost per signed case with the calculator on this page." },

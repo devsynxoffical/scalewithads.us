@@ -487,3 +487,10 @@ WhatsApp stays on +91 82877 82334. Calls to the US number are tracked as call_cl
 | Video schema uploadDate given a timezone (Search Console warning) | /private-mastermind/personal-injury-facebook-ads |
 
 All figures are from published dashboards already on the site. Ops notes in seo-ops/.
+
+## 2026-12-23 evening: SEO run
+
+| Change | Page |
+|---|---|
+| "PI leads by case type" section, FAQ "What are PI leads?" | /best-personal-injury-lead-generation-companies |
+| Title "Workers Comp Leads for Attorneys: Exclusive and Screened", exclusive vs shared section with checklist, 2 FAQs | /workers-comp-leads |
