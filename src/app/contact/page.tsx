@@ -63,7 +63,7 @@ export default function ContactPage() {
               <p className="font-mono text-xs font-black uppercase tracking-widest text-purple-700">Not ready to book?</p>
               <h2 className="mt-3 text-3xl sm:text-4xl font-black text-stone-950 tracking-tight uppercase font-hero leading-tight">Send us your details instead</h2>
               <p className="mt-4 text-[16px] text-stone-600 leading-relaxed">Tell us about your business and we&apos;ll reply within one business day with next steps. No call needed.</p>
-              <p className="mt-4 text-[16px] text-stone-600 leading-relaxed">Prefer email? Write to <a href="mailto:hello@scalewithads.us" className="font-bold text-purple-700 underline underline-offset-4">hello@scalewithads.us</a>.</p>
+              <p className="mt-4 text-[16px] text-stone-600 leading-relaxed">Prefer email? Write to <a href="mailto:hello@scalewithads.us" className="font-bold text-purple-700 underline underline-offset-4">hello@scalewithads.us</a>. Or call us in the US on <a href="tel:+13312843670" className="font-bold text-purple-700 underline underline-offset-4">+1 (331) 284-3670</a>.</p>
             </div>
             <LeadForm industry="General" title="Send your details" submitLabel="Send" />
           </div>

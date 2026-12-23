@@ -463,3 +463,15 @@ Templates are clearly marked as written for the guide, not client ads. Rule refe
 | Server click counter: /api/wa logs each human click (page and button), skips bots, sends a daily summary email; optional private stats page behind a key | Hostinger /api |
 
 No prices, offers or copy changed. Click log files are blocked from public access.
+
+## 2026-12-23: US phone number added (owner request)
+
+| Change | Where |
+|---|---|
+| Floating call button now calls +1 (331) 284-3670 (was the India number) | All pages |
+| "US: +1 (331) 284-3670" call link in the footer | All pages |
+| "Call +1 (331) 284-3670" link under every lead form, and in the form error message | All pages with the lead form |
+| US number added to the contact page text | /contact |
+| Organization schema telephone and sales contact point use the US number; India number kept as the WhatsApp contact point | All pages |
+
+WhatsApp stays on +91 82877 82334. Calls to the US number are tracked as call_click.
