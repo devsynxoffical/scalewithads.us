@@ -146,12 +146,25 @@ Most attorney Facebook ads fail for the same few reasons: one ad for every case 
 - Higher intent Instant Form: a review step before submit
 - Landing page: more screening and trust, needs pixel and Conversions API
 - Same rule for all three: reply in minutes and track signed cases
+Cost and choosing an agency
+## How much do Facebook ads cost for lawyers?
+Facebook ads for lawyers have two costs: the ad spend you pay Meta and the fee for whoever runs the campaign. With us, the ad spend goes straight to Meta from your firm's own ad account, and our management fee is scoped on the strategy call. There is no per-lead price and no markup on ad spend.
+Our published law firm campaigns ran at $17.13 per lead (76 MVA leads in 5 days on $1,301.63 of spend), $18.69 per lead (203 MVA leads in 21 days across 5 campaigns) and $26.93 per lead (530 leads in 7 days for a Texas personal injury firm on $14,270 of spend). Cost per lead moves with the state, the case type, how tight the screening is and how many firms compete for the same people.
+The number to plan around is cost per signed case: ad spend divided by the cases your firm signs. Enter your own numbers in the [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) , and see [law firm advertising examples](https://www.scalewithads.us/blog/law-firm-advertising-examples) for the ad structure behind these results.
+If you are comparing Facebook ad agencies for lawyers, ask each one the questions below. The answers show who owns your data, how leads are screened and whether you can check the results yourself.
+- Do the ads run in our firm's own ad account?
+- Are leads exclusive, or sold to other firms too?
+- Can we see dated dashboards from real law firm campaigns?
+- Do you report cost per signed case, not only cost per lead?
+- Who approves each ad against our state bar rules?
+- How fast does a new lead get a text and a call?
 Facebook Ads for Lawyers FAQ
 ## Questions about Facebook ads for lawyers.
 Yes. Facebook and Instagram reach people shortly after an accident or injury, often before they search for a lawyer. With strong screening and fast intake, they can produce signed cases at a predictable cost.
 Yes. Lawyers in the US can advertise on Facebook, but ads must follow their state bar's advertising rules, which can cover claims, testimonials and disclaimers. Campaigns should be reviewed with those rules in mind.
 Choose a case type, build an ad and a landing page for it, add screening questions, connect leads to your intake team in real time and track which leads become signed cases.
-Costs vary by case type, market and competition. Personal injury and MVA campaigns usually have higher lead costs than general practice, but they also bring much higher case values.
+Your firm pays Meta directly for ad spend, plus a management fee scoped on the strategy call. Our published law firm campaigns ran at $17.13 to $26.93 per lead. Cost varies by state, case type, screening and competition, so plan around cost per signed case.
+Ask whether the ads run in your firm's own ad account, whether leads are exclusive, whether they can show dated dashboards from real law firm campaigns, and whether they report cost per signed case. Your firm should approve every ad before it runs.
 Personal injury, motor vehicle accident, workers comp, mass tort, family law and immigration firms often see strong results because their clients make decisions quickly after an event.
 It can be, when each case type has its own campaign and every lead is screened and called fast. Our published law firm campaigns include 530 leads in 7 days at $26.93 per lead for a Texas personal injury firm. Judge it on cost per signed case, not cost per lead.
 Yes. Mass tort Facebook advertising works best with one campaign per tort and screening on product use, dates, diagnosis and representation before intake. We do not publish mass tort results yet.

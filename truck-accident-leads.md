@@ -1,6 +1,6 @@
 ---
-title: "Truck Accident Leads for Personal Injury Attorneys"
-description: "Truck accident leads for personal injury attorneys: exclusive commercial vehicle case inquiries from your own Meta ads, screened before intake."
+title: "Truck Accident Leads for Attorneys: 18-Wheeler Cases"
+description: "Exclusive truck accident leads for personal injury attorneys: 18-wheeler and commercial vehicle cases from your own Meta ads. How pricing and screening work."
 url: https://www.scalewithads.us/truck-accident-leads
 ---
 
@@ -17,7 +17,7 @@ Multi-Industry Experience
 Proven Client Acquisition Framework
 100% Done-For-You
 In short
-Last updated: November 30, 2026
+Last updated: December 23, 2026
 ## What are truck accident leads?
 Truck accident leads are people injured in a crash with a commercial truck, such as an 18-wheeler, delivery truck or other company vehicle, who want to speak to a personal injury attorney. A qualified lead has a recent crash, an injury, medical treatment and no lawyer yet. The best ones are exclusive to one firm and called within minutes.
 Who it is for
@@ -80,6 +80,43 @@ The date is recent and inside the filing deadline for your state.
 The person was hurt and has seen a doctor or received treatment.
 ### No lawyer yet
 They have not already signed with another firm.
+Pricing
+## How pricing works for truck accident leads
+There is no per-lead price. Your firm pays Meta directly for ad spend in its own ad account, plus our management fee, which is scoped on the strategy call based on your states, case types and budget. That means every truck lead is yours alone and you see exactly what each one cost.
+We have not published a truck-only campaign yet. Our published accident campaigns ran at $17.13, $18.69 and $26.93 per lead. A truck campaign reaches a smaller group of people than a car accident campaign and screens more tightly, so its cost per lead can be higher. What matters is the cost per signed truck case.
+- 01
+### Set the budget
+You choose a monthly ad budget, paid straight to Meta from your firm's card.
+- 02
+### Agree the fee
+Our management fee is fixed on the strategy call before anything launches.
+- 03
+### Track every lead
+Each lead is tagged as a truck case and given an outcome by your intake team.
+- 04
+### Report cost per signed case
+Ad spend divided by signed truck cases, so you can compare us with any vendor.
+Qualification steps
+## From click to intake call: the qualification steps
+Every truck lead goes through the same steps before your intake team calls. Your firm can add or remove questions, and the same flow runs on our [legal intake](https://www.scalewithads.us/legal-intake) setup.
+- 01
+### 1. Vehicle check
+Was a commercial truck, semi, 18-wheeler or company vehicle involved?
+- 02
+### 2. Crash date and state
+When and where it happened, so the case fits your states and filing deadlines.
+- 03
+### 3. Injury and treatment
+Whether the person was hurt and has seen a doctor.
+- 04
+### 4. Representation
+Whether they already have a lawyer. If yes, the lead is filtered out.
+- 05
+### 5. Phone verification
+The number is confirmed, and an automatic text goes out within seconds.
+- 06
+### 6. Intake call
+The lead reaches your intake team in real time, tagged as a truck case, ready for a call in minutes.
 Buy or build
 ## Should you buy truck accident leads or generate your own?
 Lead vendors sell truck accident leads per lead, and some sell the same lead to several firms. That is fast, but you race other firms to the phone and own nothing when you stop paying.
@@ -105,6 +142,8 @@ Truck Accident Leads FAQ
 Truck accident leads are inquiries from people injured in a crash with a commercial truck, such as an 18-wheeler, delivery truck or other company vehicle, who want to speak to a personal injury attorney. Firms either buy them from lead vendors or generate them with their own advertising, which keeps every lead exclusive.
 Yes. The campaigns run in your law firm's own Meta ad account, and every inquiry is sent straight to your intake team. No lead is shared with or resold to another firm, and the ads, landing pages and lead data stay with your firm if we stop working together.
 It depends on your state, competition and how tightly you screen. We have not published a truck-only campaign. Our published accident campaigns ran at $17.13 to $26.93 per lead, and a truck campaign reaches a smaller group of people, so its cost per lead can differ. Compare sources on cost per signed case, not price per lead.
+Lead vendors sell 18-wheeler and semi truck leads per lead, and some sell the same lead to more than one firm. We do not sell leads. We run truck campaigns in your firm's own Meta ad account, so every 18-wheeler lead is exclusive to your firm and the data stays with you.
+There is no per-lead price. Your firm pays Meta directly for ad spend in its own ad account, plus a management fee scoped on the strategy call. We report cost per lead and cost per signed truck case, so you can compare the campaign with any other source.
 Every lead answers questions about the type of vehicle involved, the crash date, injuries, medical treatment, fault and whether they already have a lawyer. Phone numbers can be verified with a one-time code. Your firm sets the final questions, so only the cases you want reach your intake team.
 Yes, and they should. A truck campaign has its own ads, landing page, screening form, budget and reporting. That keeps car accident inquiries out of the truck pipeline and lets you see exactly what a truck lead and a signed truck case cost your firm.
 Campaigns typically go live 14 to 21 days after the kickoff call. That time covers case criteria, audience research, ad and landing page creation, your firm's approval of every asset, and the follow-up and tracking setup. Leads start once the ads are approved and running.

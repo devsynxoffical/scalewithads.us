@@ -35,7 +35,7 @@ Yes, lawyers can advertise on Facebook. See what Florida, California, Illinois a
 ### [Attorney Advertising Rules in Texas, Florida, California, Illinois and Pennsylvania](https://www.scalewithads.us/blog/attorney-advertising-rules)
 Attorney advertising rules in 5 states from the official sources: required names, filing, labels, past results, fee claims, solicitation and lead generators.
 [Read article](https://www.scalewithads.us/blog/attorney-advertising-rules)
-[Legal Marketing](https://www.scalewithads.us/blog/law-firm-advertising-examples) December 18, 2026 6 min read
+[Legal Marketing](https://www.scalewithads.us/blog/law-firm-advertising-examples) December 18, 2026 7 min read
 ### [Law Firm Advertising Examples: 7 Ad Templates for Personal Injury Firms](https://www.scalewithads.us/blog/law-firm-advertising-examples)
 Law firm advertising examples you can adapt: Facebook, Google and retargeting ad templates for personal injury firms, plus the ad mistakes that break bar rules.
 [Read article](https://www.scalewithads.us/blog/law-firm-advertising-examples)
@@ -67,9 +67,9 @@ How to choose a law firm name: the 5 common naming styles, the ethics rules a na
 ### [How to Find Hidden Facebook Interests Your Competitors Aren't Targeting](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
 A practical workflow for finding hidden Facebook interests in Ads Manager, building tighter interest stacks and testing them without wasting budget.
 [Read article](https://www.scalewithads.us/blog/find-hidden-facebook-interests)
-[Funnels](https://www.scalewithads.us/blog/low-ticket-offer-funnel) November 16, 2026 4 min read
+[Funnels](https://www.scalewithads.us/blog/low-ticket-offer-funnel) November 16, 2026 6 min read
 ### [Low-Ticket Offer Funnel: How It Works, With an $847K Example](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
-How a low-ticket offer funnel works, from ad to order bump, upsell and high-ticket backend, plus the numbers from our $847K Meta Ads case study.
+How a low ticket offer funnel works: the 5 steps from ad to high-ticket backend, how to price the offer, low vs high ticket, and our $847K Meta Ads example.
 [Read article](https://www.scalewithads.us/blog/low-ticket-offer-funnel)
 [Creative](https://www.scalewithads.us/blog/vsl-script-structure) November 16, 2026 4 min read
 ### [VSL Script Structure: An 8-Part Framework for High-Ticket Offers](https://www.scalewithads.us/blog/vsl-script-structure)
