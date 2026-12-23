@@ -48,6 +48,7 @@ export type LegalLeadPageConfig = {
   keyFacts?: [string, string][];
   guide?: GuideConfig;
   guide2?: GuideConfig;
+  guide3?: GuideConfig;
   calcIntro?: ReactNode;
   steps: Card[];
   compliance: string;
@@ -215,6 +216,7 @@ export function LegalLeadPage({ c }: { c: LegalLeadPageConfig }) {
 
       {c.guide && <GuideBlock g={c.guide} />}
       {c.guide2 && <GuideBlock g={c.guide2} />}
+      {c.guide3 && <GuideBlock g={c.guide3} />}
 
       <FaqSection faqs={c.faqs} eyebrow={`${c.crumb} FAQ`} title={<>Questions about <span className="font-serif italic animate-purple-gradient">{c.faqTitle}</span></>} />
 

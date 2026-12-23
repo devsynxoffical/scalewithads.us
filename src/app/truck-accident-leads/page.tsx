@@ -9,15 +9,15 @@ const PATH = "/truck-accident-leads";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Truck Accident Leads for Personal Injury Attorneys",
+  title: "Truck Accident Leads for Attorneys: 18-Wheeler Cases",
   description:
-    "Truck accident leads for personal injury attorneys: exclusive commercial vehicle case inquiries from your own Meta ads, screened before intake.",
+    "Exclusive truck accident leads for personal injury attorneys: 18-wheeler and commercial vehicle cases from your own Meta ads. How pricing and screening work.",
   path: PATH,
 });
 
 const config: PillarPageConfig = {
   path: PATH,
-  updated: "2026-11-30",
+  updated: "2026-12-23",
   parent: ["Exclusive MVA Leads", "/exclusive-mva-leads"],
   crumb: "Truck Accident Leads",
   chip: "For personal injury attorneys",
@@ -105,6 +105,37 @@ const config: PillarPageConfig = {
       ],
     },
     {
+      id: "pricing",
+      eyebrow: "Pricing",
+      title: ["How pricing works for", "truck accident leads"],
+      paras: [
+        "There is no per-lead price. Your firm pays Meta directly for ad spend in its own ad account, plus our management fee, which is scoped on the strategy call based on your states, case types and budget. That means every truck lead is yours alone and you see exactly what each one cost.",
+        "We have not published a truck-only campaign yet. Our published accident campaigns ran at $17.13, $18.69 and $26.93 per lead. A truck campaign reaches a smaller group of people than a car accident campaign and screens more tightly, so its cost per lead can be higher. What matters is the cost per signed truck case.",
+      ],
+      steps: [
+        { title: "Set the budget", text: "You choose a monthly ad budget, paid straight to Meta from your firm's card." },
+        { title: "Agree the fee", text: "Our management fee is fixed on the strategy call before anything launches." },
+        { title: "Track every lead", text: "Each lead is tagged as a truck case and given an outcome by your intake team." },
+        { title: "Report cost per signed case", text: "Ad spend divided by signed truck cases, so you can compare us with any vendor." },
+      ],
+    },
+    {
+      id: "qualification",
+      eyebrow: "Qualification steps",
+      title: ["From click to intake call:", "the qualification steps"],
+      paras: [
+        <>Every truck lead goes through the same steps before your intake team calls. Your firm can add or remove questions, and the same flow runs on our <Link href="/legal-intake" className={A}>legal intake</Link> setup.</>,
+      ],
+      steps: [
+        { title: "1. Vehicle check", text: "Was a commercial truck, semi, 18-wheeler or company vehicle involved?" },
+        { title: "2. Crash date and state", text: "When and where it happened, so the case fits your states and filing deadlines." },
+        { title: "3. Injury and treatment", text: "Whether the person was hurt and has seen a doctor." },
+        { title: "4. Representation", text: "Whether they already have a lawyer. If yes, the lead is filtered out." },
+        { title: "5. Phone verification", text: "The number is confirmed, and an automatic text goes out within seconds." },
+        { title: "6. Intake call", text: "The lead reaches your intake team in real time, tagged as a truck case, ready for a call in minutes." },
+      ],
+    },
+    {
       id: "alternative",
       eyebrow: "Buy or build",
       title: ["Should you buy truck accident leads", "or generate your own?"],
@@ -125,6 +156,8 @@ const config: PillarPageConfig = {
     { q: "What are truck accident leads?", a: "Truck accident leads are inquiries from people injured in a crash with a commercial truck, such as an 18-wheeler, delivery truck or other company vehicle, who want to speak to a personal injury attorney. Firms either buy them from lead vendors or generate them with their own advertising, which keeps every lead exclusive." },
     { q: "Are your truck accident leads exclusive?", a: "Yes. The campaigns run in your law firm's own Meta ad account, and every inquiry is sent straight to your intake team. No lead is shared with or resold to another firm, and the ads, landing pages and lead data stay with your firm if we stop working together." },
     { q: "How much do truck accident leads cost?", a: "It depends on your state, competition and how tightly you screen. We have not published a truck-only campaign. Our published accident campaigns ran at $17.13 to $26.93 per lead, and a truck campaign reaches a smaller group of people, so its cost per lead can differ. Compare sources on cost per signed case, not price per lead." },
+    { q: "Can I buy 18-wheeler accident leads?", a: "Lead vendors sell 18-wheeler and semi truck leads per lead, and some sell the same lead to more than one firm. We do not sell leads. We run truck campaigns in your firm's own Meta ad account, so every 18-wheeler lead is exclusive to your firm and the data stays with you." },
+    { q: "How does pricing work for truck accident leads?", a: "There is no per-lead price. Your firm pays Meta directly for ad spend in its own ad account, plus a management fee scoped on the strategy call. We report cost per lead and cost per signed truck case, so you can compare the campaign with any other source." },
     { q: "How do you screen truck accident leads?", a: "Every lead answers questions about the type of vehicle involved, the crash date, injuries, medical treatment, fault and whether they already have a lawyer. Phone numbers can be verified with a one-time code. Your firm sets the final questions, so only the cases you want reach your intake team." },
     { q: "Can truck accidents run as a separate campaign?", a: "Yes, and they should. A truck campaign has its own ads, landing page, screening form, budget and reporting. That keeps car accident inquiries out of the truck pipeline and lets you see exactly what a truck lead and a signed truck case cost your firm." },
     { q: "How fast can a truck accident campaign start?", a: "Campaigns typically go live 14 to 21 days after the kickoff call. That time covers case criteria, audience research, ad and landing page creation, your firm's approval of every asset, and the follow-up and tracking setup. Leads start once the ads are approved and running." },
