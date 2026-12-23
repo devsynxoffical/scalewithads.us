@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import { ArrowRight, CalendarCheck, CheckCircle2, Loader2, Lock, MessageCircle } from "lucide-react";
+import { ArrowRight, CalendarCheck, CheckCircle2, Loader2, Lock, MessageCircle, Phone } from "lucide-react";
 
 const BUDGETS = ["Under $3,000 / month", "$3,000 to $10,000 / month", "$10,000 to $30,000 / month", "$30,000+ / month", "Not sure yet"];
 /** Declarative WebMCP attributes (not yet in React's types, so they are passed as plain attributes). */
@@ -127,7 +127,7 @@ export function LeadForm({
       {state === "error" && (
         <p role="alert" className="mt-4 rounded-xl border border-red-200 bg-red-50 px-4 py-3 text-sm font-semibold text-red-700">
           {error} You can also <Link href="/contact" className="underline">book a call</Link>,{" "}
-          <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="underline">message us on WhatsApp</a>, or email{" "}
+          <a href={WHATSAPP} target="_blank" rel="noopener noreferrer" className="underline">message us on WhatsApp</a>, call <a href="tel:+13312843670" className="underline">+1 (331) 284-3670</a>, or email{" "}
           <a href="mailto:hello@scalewithads.us" className="underline">hello@scalewithads.us</a>.
         </p>
       )}
@@ -154,6 +154,7 @@ export function LeadForm({
 
       <div className="mt-4 flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-xs font-semibold text-stone-500">
         <span className="inline-flex items-center gap-1"><Lock className="h-3.5 w-3.5" /> Your details stay private</span>
+        <a href="tel:+13312843670" className="inline-flex items-center gap-1 hover:text-purple-700"><Phone className="h-3.5 w-3.5" /> Call +1 (331) 284-3670</a>
       </div>
     </form>
   );

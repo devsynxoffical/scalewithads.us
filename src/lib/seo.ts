@@ -85,8 +85,8 @@ export const SITE_JSONLD = {
         "https://www.youtube.com/@scalewithadsus",
         "https://www.facebook.com/groups/scalewithmetaads",
       ],
-      // Published on every page as the WhatsApp contact number.
-      telephone: "+91-82877-82334",
+      // US phone (owner supplied, 23 Dec 2026), on the floating call button of every page.
+      telephone: "+1-331-284-3670",
       email: "hello@scalewithads.us",
       areaServed: { "@type": "Country", name: "United States" },
       // Parent company and its Google Business Profile (owner supplied, 17 Dec 2026).
@@ -105,15 +105,24 @@ export const SITE_JSONLD = {
         hasMap: "https://share.google/mzNtE3dN27B7hNJGo",
         sameAs: ["https://www.google.com/search?kgmid=/g/11_08tnv0t", "https://share.google/mzNtE3dN27B7hNJGo"],
       },
-      contactPoint: {
-        "@type": "ContactPoint",
-        contactType: "sales",
-        telephone: "+91-82877-82334",
-        email: "hello@scalewithads.us",
-        url: `${SITE_URL}/contact`,
-        availableLanguage: ["English"],
-        areaServed: "US",
-      },
+      contactPoint: [
+        {
+          "@type": "ContactPoint",
+          contactType: "sales",
+          telephone: "+1-331-284-3670",
+          email: "hello@scalewithads.us",
+          url: `${SITE_URL}/contact`,
+          availableLanguage: ["English"],
+          areaServed: "US",
+        },
+        {
+          "@type": "ContactPoint",
+          contactType: "customer support",
+          telephone: "+91-82877-82334",
+          description: "WhatsApp",
+          availableLanguage: ["English"],
+        },
+      ],
     },
     {
       "@type": "WebSite",

@@ -186,6 +186,12 @@ export function EditorialFooter() {
                   <ArrowUpRight className="w-3.5 h-3.5 text-purple-600" />
                 </a>
                 <a
+                  href="tel:+13312843670"
+                  className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors"
+                >
+                  <span>US: +1 (331) 284-3670</span>
+                </a>
+                <a
                   href="mailto:hello@scalewithads.us"
                   className="flex items-center gap-1 text-stone-600 hover:text-purple-700 transition-colors break-all"
                 >

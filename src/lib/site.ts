@@ -4,7 +4,7 @@ export const site = {
   url: "https://scalewithads.com",
   bookCallUrl: "/contact",
   email: "hello@scalewithads.us",
-  phone: "+1 (800) 555-0148",
+  phone: "+1 (331) 284-3670",
   founded: 2013,
   location: {
     addressLocality: "Phoenix",
