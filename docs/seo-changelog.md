@@ -475,3 +475,15 @@ No prices, offers or copy changed. Click log files are blocked from public acces
 | Organization schema telephone and sales contact point use the US number; India number kept as the WhatsApp contact point | All pages |
 
 WhatsApp stays on +91 82877 82334. Calls to the US number are tracked as call_click.
+
+## 2026-12-23: Daily SEO round 1 (owner request, overrides 7-day rule for the 4 named pages)
+
+| Change | Page |
+|---|---|
+| Title "Low Ticket Offer Funnel: Steps, Pricing, $847K Example", new description, direct answer, build steps, pricing, low vs high ticket table, 2 FAQs | /blog/low-ticket-offer-funnel |
+| Direct answer, table of published law firm campaign results, CTA to Facebook ads for lawyers, 1 FAQ | /blog/law-firm-advertising-examples |
+| Title "Truck Accident Leads for Attorneys: 18-Wheeler Cases", new description, pricing section, qualification steps, 2 FAQs | /truck-accident-leads |
+| Section on what Facebook ads cost for lawyers (published cost per lead) and how to choose an agency; cost FAQ rewritten; agency FAQ | /facebook-ads-for-lawyers |
+| Video schema uploadDate given a timezone (Search Console warning) | /private-mastermind/personal-injury-facebook-ads |
+
+All figures are from published dashboards already on the site. Ops notes in seo-ops/.

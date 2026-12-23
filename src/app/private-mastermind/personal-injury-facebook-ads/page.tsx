@@ -87,7 +87,7 @@ export default function PersonalInjuryFacebookAdsMastermindPage() {
             name: VIDEO_TITLE,
             description: "A 1-hour 33-minute mastermind on finding hidden Facebook audiences for personal injury cases (car, motorcycle, 18-wheeler and rideshare accidents) with the Sniper Method.",
             thumbnailUrl: `${SITE_URL}${POSTER}`,
-            uploadDate: "2026-11-11",
+            uploadDate: "2026-11-11T00:00:00Z",
             duration: "PT1H33M56S",
             embedUrl: `https://player.vimeo.com/video/${VIMEO_ID}`,
             url,

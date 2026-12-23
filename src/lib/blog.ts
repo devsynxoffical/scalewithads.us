@@ -163,12 +163,12 @@ export const POSTS: Post[] = [
   {
     slug: "low-ticket-offer-funnel",
     title: "Low-Ticket Offer Funnel: How It Works, With an $847K Example",
-    metaTitle: "Low-Ticket Offer Funnel: Structure & $847K Example",
+    metaTitle: "Low Ticket Offer Funnel: Steps, Pricing, $847K Example",
     description:
-      "How a low-ticket offer funnel works, from ad to order bump, upsell and high-ticket backend, plus the numbers from our $847K Meta Ads case study.",
+      "How a low ticket offer funnel works: the 5 steps from ad to high-ticket backend, how to price the offer, low vs high ticket, and our $847K Meta Ads example.",
     category: "Funnels",
     datePublished: "2026-11-16",
-    dateModified: "2026-11-18",
+    dateModified: "2026-12-23",
     primaryKeyword: "low ticket offer funnel",
     related: { label: "Read the full $847K case study", href: "/low-ticket-funnel-case-study" },
     faqs: [
@@ -185,6 +185,14 @@ export const POSTS: Post[] = [
         a: "Not necessarily. A front end that roughly pays back ad spend lets you scale traffic, and a front-end ROAS below break-even can still work if the backend converts.",
       },
       {
+        q: "How much should a low-ticket offer cost?",
+        a: "Low enough that a stranger buys on impulse after one ad and one sales page, and high enough to cover part of the ad cost. In our $847K case study the front-end offer was $27. Test the price with real traffic rather than guessing.",
+      },
+      {
+        q: "What is the difference between a low ticket and a high ticket funnel?",
+        a: "A low ticket funnel sells a small product to cold traffic first and earns most of its profit from upsells and a backend offer. A high ticket funnel sends people straight to an application or sales call for an expensive offer.",
+      },
+      {
         q: "When is a low-ticket funnel the wrong choice?",
         a: "When you have no natural high-ticket backend, or when buyers need a consultation before they will spend anything. A lead-generation funnel that books calls directly is usually a better fit then.",
       },
@@ -192,7 +200,7 @@ export const POSTS: Post[] = [
     body: [
       {
         type: "p",
-        text: "A low-ticket offer funnel sells a small, inexpensive product to cold traffic first, then offers more valuable products to the people who buy. The goal of the front end is not profit; it's to turn ad spend into paying customers as cheaply as possible, so the rest of the funnel can do the earning.",
+        text: "A low ticket offer funnel sells a small, inexpensive product to cold traffic first, then offers order bumps, upsells and a high-ticket backend to the people who buy. The front end is not built for profit. Its job is to turn ad spend into paying customers as cheaply as possible, so the backend can do the earning.",
       },
       { type: "h2", text: "What is a low-ticket offer?" },
       {
@@ -213,6 +221,35 @@ export const POSTS: Post[] = [
       {
         type: "p",
         text: "Each step raises average order value (AOV). When the front end plus bumps and upsells roughly pays back the ad spend, you can scale traffic while the backend produces the profit.",
+      },
+      { type: "h2", text: "How to build a low-ticket funnel, step by step" },
+      {
+        type: "ol",
+        items: [
+          "Pick the backend first: the high-ticket program or service the funnel should feed.",
+          "Create a front-end offer that solves one small, urgent part of the same problem.",
+          "Write one sales page or VSL for that offer, with a single buy button.",
+          "Add an order bump on checkout and one upsell that is the obvious next step.",
+          "Set up purchase tracking with the Meta pixel and Conversions API before spending.",
+          "Launch a focused set of ad hooks, then scale only what holds its return.",
+        ],
+      },
+      { type: "h2", text: "How to price a low-ticket offer" },
+      {
+        type: "p",
+        text: "Price the offer so a stranger can say yes without a long decision, and so the front end plus bumps and upsells pays back a large part of the ad spend. In our case study the front-end offer was $27, and one-click upsells raised average order value by 64%. Treat any starting price as a test: the cost per purchase and the upsell take rate will tell you whether to move it.",
+      },
+      { type: "h2", text: "Low ticket funnel vs high ticket funnel" },
+      {
+        type: "table",
+        caption: "Low ticket and high ticket funnels compared",
+        head: ["", "Low ticket funnel", "High ticket funnel"],
+        rows: [
+          ["First step for a cold visitor", "Buy a small product", "Apply or book a call"],
+          ["Where the profit comes from", "Upsells and the backend offer", "The main sale"],
+          ["Sales calls", "Only for buyers who move to the backend", "Needed for most sales"],
+          ["Best fit", "Offers with a natural next step", "Buyers who need a consultation first"],
+        ],
       },
       { type: "h2", text: "The numbers to track" },
       {
@@ -786,7 +823,7 @@ export const POSTS: Post[] = [
       "Law firm advertising examples you can adapt: Facebook, Google and retargeting ad templates for personal injury firms, plus the ad mistakes that break bar rules.",
     category: "Legal Marketing",
     datePublished: "2026-12-18",
-    dateModified: "2026-12-18",
+    dateModified: "2026-12-23",
     primaryKeyword: "law firm advertising examples",
     related: { label: "See law firm advertising", href: "/law-firm-advertising" },
     faqs: [
@@ -803,11 +840,16 @@ export const POSTS: Post[] = [
         a: "Yes, they are written to be adapted. Replace every bracket with your own details, remove anything that is not true for your firm, and have a lawyer at your firm check the final ad against your state bar's rules before it runs.",
       },
       {
+        q: "Are there real results from law firm Facebook ads?",
+        a: "Yes. Our published law firm campaigns include 530 leads in 7 days at $26.93 per lead for a Texas personal injury firm, 76 MVA leads in 5 days at $17.13 per lead and 203 MVA leads in 21 days at $18.69 per lead. Each figure comes from a dated Meta Ads dashboard.",
+      },
+      {
         q: "Which type of ad works best for a personal injury firm?",
         a: "It depends on the moment. Google search ads reach people already looking for a lawyer. Facebook and Instagram ads reach people earlier, often before they search, and need screening questions. Many firms run both and compare them on cost per signed case.",
       },
     ],
     body: [
+      { type: "p", text: "Good law firm advertising examples share one structure: a hook that names the reader's situation, a short body, one clear next step and the details the state bar requires, such as the responsible lawyer and office location. Below are 7 templates for Facebook, Google and retargeting, the real results our law firm campaigns produced, and the mistakes that break bar rules." },
       { type: "h2", text: "How to use these law firm advertising examples" },
       { type: "p", text: "These are templates we wrote for this guide, not ads copied from client accounts. Each one shows the structure we use for personal injury firms: a hook that names the situation, a short body, one clear next step and the details state bars require. Replace every [bracket] with your own facts, delete anything that is not true for your firm, and have a lawyer at your firm approve the final version. This is not legal advice." },
       { type: "callout", title: "Before you run any example", text: "Check your state's rules first. Our guide to [attorney advertising rules](/blog/attorney-advertising-rules) compares Texas, Florida, California, Illinois and Pennsylvania, with links to the official rules." },
@@ -831,6 +873,19 @@ export const POSTS: Post[] = [
       { type: "h3", text: "7. Follow-up ad for people who visited but did not call" },
       { type: "ul", items: ["Primary text: Still have questions after your accident? [Firm Name] answers calls and messages from [hours]. Tap to finish your short form or call [phone].", "Headline: Questions about your case?", "Audience: people who visited your accident pages in the last 30 days and did not submit a form", "Keep it general: no mention of the person's injury or case"] },
       { type: "p", text: "For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](/facebook-ads-for-lawyers) and [Google Ads for lawyers](/google-ads-for-lawyers)." },
+      { type: "h2", text: "Real results from law firm ads built this way" },
+      { type: "p", text: "The templates above follow the same structure as the campaigns we run for personal injury firms. These are real results from those campaigns, each read from a dated Meta Ads dashboard. Past results do not guarantee future results; cost depends on state, case type and intake speed." },
+      {
+        type: "table",
+        caption: "Published law firm Meta Ads results",
+        head: ["Campaign", "Leads", "Cost per lead", "Ad spend", "Dates"],
+        rows: [
+          ["Texas personal injury firm", "530 in 7 days", "$26.93", "$14,270", "Jun 1 to Jun 7, 2026"],
+          ["MVA campaign", "76 in 5 days", "$17.13", "$1,301.63", "Jul 27 to Jul 31, 2026"],
+          ["MVA, 5 campaigns", "203 in 21 days", "$18.69", "$3,793.86", "Jul 1 to Jul 21, 2026"],
+        ],
+      },
+      { type: "callout", title: "Want ads like these run for your firm?", text: "We build and run [Facebook ads for lawyers](/facebook-ads-for-lawyers) in your firm's own ad account: one campaign per case type, screening on every lead and reporting on cost per signed case." },
       { type: "h2", text: "Attorney advertising examples that break the rules" },
       { type: "p", text: "These are patterns, not real ads, drawn from the official rules in the five states we cover. Each one can turn a working campaign into a bar complaint." },
       {
