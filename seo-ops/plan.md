@@ -1,6 +1,6 @@
 # SEO plan: scalewithads.us
 
-Daily run at 17:09 Asia/Karachi. Rules: docs/seo-changelog.md and the standing rules of the SEO chat. No page edited twice in 7 days, except bug fixes and internal links.
+Daily run at 10:10 Asia/Karachi (from 24 Dec). Step 1 each day: write seo-ops/daily/YYYY-MM-DD-prompt.md. Live check: node seo-ops/livecheck.js /path ... (screenshots to SHOT_DIR). Rules: docs/seo-changelog.md and the standing rules of the SEO chat. No page edited twice in 7 days, except bug fixes and internal links.
 
 ## Approved cleanup actions
 - Keep the sitemap to 200 pages that are indexable. Checked 23 Dec: 78 URLs, all 200, none redirect.
