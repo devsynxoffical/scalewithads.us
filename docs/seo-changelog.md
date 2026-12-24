@@ -509,3 +509,10 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 |---|---|
 | WhatsApp number +1 (331) 284-3670 with message "Hello Scale With Ads, I found you on scalewithads.us and I would like to know more about getting leads for my law firm." | Floating button, footer, lead forms (src/lib/whatsapp.ts) |
 | WhatsApp contact point in Organization schema and agent facts | src/lib/seo.ts, src/lib/agent-facts.json |
+
+## 2026-12-24 evening: SEO run
+
+| Change | Page |
+|---|---|
+| Sections on legal lead cost and a good cost per signed case, 1 FAQ | /cost-per-signed-case-calculator |
+| Title "Facebook Ads for Personal Injury Lawyers: 7-Step Guide", example ad, budget section, 1 FAQ | /blog/facebook-ads-for-personal-injury-lawyers |
