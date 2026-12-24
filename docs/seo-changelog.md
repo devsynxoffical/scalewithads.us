@@ -502,3 +502,10 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Sections on mass tort cases and mass tort PPC, 2 FAQs | /blog/what-is-a-mass-tort |
 | Internal link to the mass tort guide | /mass-tort-leads |
 | Title "Exclusive MVA Leads for Attorneys", FAQ "Can I buy MVA leads?" | /exclusive-mva-leads |
+
+## 2026-12-24: WhatsApp moved to the US number (owner request)
+
+| Change | Where |
+|---|---|
+| WhatsApp number +1 (331) 284-3670 with message "Hello Scale With Ads, I found you on scalewithads.us and I would like to know more about getting leads for my law firm." | Floating button, footer, lead forms (src/lib/whatsapp.ts) |
+| WhatsApp contact point in Organization schema and agent facts | src/lib/seo.ts, src/lib/agent-facts.json |

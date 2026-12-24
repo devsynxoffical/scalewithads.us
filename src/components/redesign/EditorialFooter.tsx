@@ -4,6 +4,7 @@ import React from "react";
 import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 import { PreferredSourceButton } from "@/components/seo/PreferredSourceButton";
+import { WHATSAPP_URL } from "@/lib/whatsapp";
 import Image from "next/image";
 
 export function EditorialFooter() {
@@ -198,7 +199,7 @@ export function EditorialFooter() {
                   <span>hello@scalewithads.us</span>
                 </a>
                 <a
-                  href="https://wa.me/918287782334?text=Hi%2C%20I%20would%20like%20to%20learn%20more%20about%20ScaleWithAds"
+                  href={WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-1 text-emerald-700 font-extrabold hover:text-emerald-600 transition-colors"

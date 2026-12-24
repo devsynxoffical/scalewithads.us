@@ -118,7 +118,7 @@ export const SITE_JSONLD = {
         {
           "@type": "ContactPoint",
           contactType: "customer support",
-          telephone: "+91-82877-82334",
+          telephone: "+1-331-284-3670",
           description: "WhatsApp",
           availableLanguage: ["English"],
         },
