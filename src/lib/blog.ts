@@ -910,12 +910,12 @@ export const POSTS: Post[] = [
   {
     slug: "facebook-ads-for-personal-injury-lawyers",
     title: "How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps",
-    metaTitle: "How to Run Facebook Ads for Personal Injury Lawyers",
+    metaTitle: "Facebook Ads for Personal Injury Lawyers: 7-Step Guide",
     description:
       "7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.",
     category: "Legal Marketing",
     datePublished: "2026-11-30",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-24",
     primaryKeyword: "how to run facebook ads for personal injury lawyers",
     related: { label: "See Facebook ads for lawyers", href: "/facebook-ads-for-lawyers" },
     faqs: [
@@ -934,6 +934,10 @@ export const POSTS: Post[] = [
       {
         q: "Should personal injury ads use lead forms or a landing page?",
         a: "Either can work. Instant forms are faster to fill in, while a landing page gives more room to explain and screen. What matters most is that the form asks qualifying questions and that the lead gets a reply right away.",
+      },
+      {
+        q: "Do Facebook ads for personal injury lawyers also run on Instagram?",
+        a: "Yes. Campaigns built in Meta Ads Manager can show on Facebook, Instagram and Messenger from one ad account. Most personal injury firms let Meta choose the placements at first, then check which ones produce signed cases and move budget toward them.",
       },
       {
         q: "How long before Facebook ads bring personal injury cases?",
@@ -966,6 +970,20 @@ export const POSTS: Post[] = [
       { type: "p", text: "A good personal injury ad does three things. It names the situation, for example a crash in the last few weeks. It explains the next step in plain words. And it tells the person who is speaking, by naming the law firm. Short video usually works well, but test image ads too." },
       { type: "ul", items: ["Describe the situation, not your firm's history.", "Explain what happens after they fill in the form.", "Name the responsible lawyer or law firm.", "Never promise or predict a result or a settlement amount.", "Use a disclaimer if you mention past results or a client's story."] },
       { type: "callout", title: "Check your state's rules first", text: "Attorney advertising is regulated by each state bar. Some states require a label, a named office location or filing before an ad runs. Read [can lawyers advertise on Facebook](/blog/can-lawyers-advertise-on-facebook) for four states we have checked against the official rules." },
+      { type: "h2", text: "Example: a car accident ad" },
+      { type: "p", text: "Here is an example of how the pieces fit together for one case type. It is an illustration of the structure, not a real ad or a result." },
+      {
+        type: "table",
+        caption: "Example structure of a personal injury Facebook ad",
+        head: ["Part", "Example"],
+        rows: [
+          ["Situation", "Hurt in a car crash in the last 30 days?"],
+          ["Next step", "Answer 5 short questions and a member of our team will call you."],
+          ["Who is speaking", "The name of the law firm and the responsible attorney"],
+          ["What it avoids", "Any promise of money, a result or a settlement amount"],
+          ["Where it goes", "A short form that asks the screening questions in step 4"],
+        ],
+      },
       { type: "h2", text: "Step 4: Screen every click" },
       { type: "p", text: "Without screening, a campaign fills intake with people who were not injured, were at fault or already have a lawyer. A short form fixes that. Ask only what your team would ask on the first call." },
       { type: "ol", items: ["What happened, and when?", "Were you injured?", "Have you seen a doctor or had treatment?", "Who was at fault?", "Do you already have a lawyer?", "What is the best number and time to reach you?"] },
@@ -973,6 +991,8 @@ export const POSTS: Post[] = [
       { type: "p", text: "An injured person who fills in one form often fills in several. An automatic text and email, sent the moment the form is submitted, tells them your firm is paying attention. A call from intake within minutes, with their answers on screen, usually decides who signs the client. This follow-up system is covered in detail on our [legal intake](/legal-intake) page." },
       { type: "h2", text: "Step 7: Track signed cases, not clicks" },
       { type: "p", text: "Cost per lead tells you what a form fill costs. It does not tell you what a client costs. Mark every lead with an outcome, then divide what you spent by the cases you signed. In our published campaigns, a Texas personal injury firm received 530 leads in 7 days at $26.93 per lead, and two accident campaigns ran at $17.13 and $18.69 per lead. Those are lead costs from specific campaigns, not a forecast for yours. Read [how much personal injury leads cost](/blog/how-much-do-personal-injury-leads-cost) for how to work out cost per signed case." },
+      { type: "h2", text: "How much to budget for a first campaign" },
+      { type: "p", text: "Set the first budget by how many leads your intake team can call quickly, not by what you hope to sign. Divide the monthly budget by a realistic cost per lead to see how many leads to expect, then check that your team can call every one within minutes. Our published accident campaigns ran at $17.13 to $26.93 per lead; your cost will depend on your state, case type and screening. The [cost per signed case calculator](/cost-per-signed-case-calculator) turns those numbers into a cost per client." },
       { type: "h2", text: "Common mistakes" },
       { type: "ul", items: ["One ad for every case type.", "Forms that ask only for a name and phone number.", "Leads that sit in an inbox for hours.", "Judging the campaign on cost per lead alone.", "Skipping the state bar check on ads and landing pages.", "Running ads in someone else's ad account, so you keep nothing if you stop."] },
       { type: "h2", text: "Key takeaways" },
