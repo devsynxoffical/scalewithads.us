@@ -8,7 +8,7 @@ url: https://www.scalewithads.us/blog/what-is-a-mass-tort
 Legal Marketing
 # Mass Tort: What It Is and How It Works for Law Firms
 Mass tort explained in plain English: what it is, how it differs from a class action, how the cases move through court and how law firms find claimants.
-Scale With Ads™ Team December 2, 2026 5 min read
+Scale With Ads™ Team December 2, 2026 Updated December 24, 2026 7 min read
 Legal Marketing
 In this guide
 - 01 What is a mass tort?
@@ -16,10 +16,12 @@ In this guide
 - 03 Mass tort vs class action
 - 04 How does a mass tort move through court?
 - 05 What kinds of claims become mass torts?
-- 06 How do law firms take on mass tort cases?
-- 07 What does mass tort marketing cost?
-- 08 Key takeaways
-- 09 Frequently asked questions
+- 06 What are mass tort cases?
+- 07 How do law firms take on mass tort cases?
+- 08 Mass tort PPC and social ads
+- 09 What does mass tort marketing cost?
+- 10 Key takeaways
+- 11 Frequently asked questions
 ## What is a mass tort?
 A mass tort is a set of individual lawsuits filed by many people who claim the same product, drug, medical device or event injured them. The claims share facts and defendants, so courts usually manage them together. Each plaintiff keeps a separate case, and each result depends on that person's own injuries.
 This guide is written for law firm owners and marketing staff who are thinking about adding mass tort work. It covers how the cases are organized, how they differ from class actions and how firms reach claimants. If you already know the basics and want inquiries, see our [mass tort leads](https://www.scalewithads.us/mass-tort-leads) page.
@@ -51,6 +53,13 @@ Mass torts usually arise where one product or exposure reached a large number of
 - Consumer products
 - Chemical and environmental exposure
 - Large accidents and disasters
+## What are mass tort cases?
+Mass tort cases are the individual claims inside a mass tort. Each one belongs to a single person, so each has to stand on its own facts, even when hundreds of similar cases sit in the same court.
+For a case to qualify, the claimant usually has to show three things:
+- 1 Use or exposure: they used the product or drug, had the device, or were exposed to the hazard, within the dates the litigation covers.
+- 2 Injury: they were diagnosed with an injury that the litigation is about.
+- 3 Connection: the injury is linked to the use or exposure, usually through medical records.
+Firms also check that the claim is within the filing deadline for the claimant's state and that the person does not already have a lawyer for it. These checks are why mass tort intake asks more questions than a typical injury call.
 ## How do law firms take on mass tort cases?
 A firm that wants mass tort cases has to do three things well: reach people who may qualify, screen them against the criteria for that tort and sign them before another firm does. The screening step matters more here than in most practice areas, because the criteria are specific.
 - 1 Pick one tort and write down the qualifying criteria with your attorneys.
@@ -59,6 +68,9 @@ A firm that wants mass tort cases has to do three things well: reach people who 
 - 4 Follow up within minutes by text, email and phone.
 - 5 Track each inquiry to a signed retainer, and record why others were declined.
 Mass tort advertising is still attorney advertising. The rules that apply to any lawyer ad apply here, including the ban on false or misleading statements. Our [law firm advertising](https://www.scalewithads.us/law-firm-advertising) page lists the rules that are common across states.
+## Mass tort PPC and social ads
+Most mass tort claimants are found with paid ads. Search ads, often called mass tort PPC, reach people who are already looking for information about a product or a diagnosis. Social ads on Facebook and Instagram reach people before they search, based on age, location and interests that fit the tort.
+Both work the same way after the click: a landing page about one tort, a form that asks the criteria, and fast follow-up. See [mass tort leads](https://www.scalewithads.us/mass-tort-leads) for how we run these campaigns in a firm's own ad account, and [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) for the wider setup.
 ## What does mass tort marketing cost?
 We have not published a mass tort campaign result, so we do not quote a cost per lead or cost per case for this practice area. Costs depend on the tort, how strict the criteria are and how many firms are advertising for the same claimants at the same time.
 What we can say is how to compare sources. Use cost per signed case, not cost per lead. A cheap lead that fails the criteria costs more than an expensive one that signs. For how the pieces of a firm's marketing fit together, see [law firm marketing](https://www.scalewithads.us/law-firm-marketing) .
@@ -77,6 +89,10 @@ What is multidistrict litigation?
 Multidistrict litigation, often shortened to MDL, is a federal procedure under 28 U.S.C. section 1407. The Judicial Panel on Multidistrict Litigation can transfer similar federal cases to one judge for coordinated pretrial proceedings. Many large mass torts are handled this way before cases settle or return for trial.
 How do law firms find mass tort clients?
 Firms advertise to people who may have used a product or been exposed to a hazard, then screen each inquiry against the criteria for that tort. Common channels are social media ads, search ads and television. Some firms buy leads or signed cases from vendors, and some co-counsel with other firms.
+What are mass tort cases?
+Mass tort cases are individual injury claims brought by people who say the same product, drug, medical device or exposure harmed them. Each claimant must show they used the product or were exposed, that they were injured and that the two are connected. The cases are often grouped in one court.
+What is mass tort PPC?
+Mass tort PPC means paid ads, on search engines or social media, that reach people who may qualify for a mass tort claim. The ad leads to a form that asks the tort's criteria before intake calls. Results are judged on cost per signed retainer, not on clicks or leads.
 Are mass tort ads regulated?
 Yes. Mass tort ads are attorney advertising, so each state bar's rules apply. Ads must not be false or misleading and should not promise an outcome. Advertising platforms also have their own policies. The firm is responsible for approving every ad, even when an agency creates and manages it.
 Found this useful?
@@ -93,10 +109,12 @@ In this guide
 - 03 Mass tort vs class action
 - 04 How does a mass tort move through court?
 - 05 What kinds of claims become mass torts?
-- 06 How do law firms take on mass tort cases?
-- 07 What does mass tort marketing cost?
-- 08 Key takeaways
-- 09 Frequently asked questions
+- 06 What are mass tort cases?
+- 07 How do law firms take on mass tort cases?
+- 08 Mass tort PPC and social ads
+- 09 What does mass tort marketing cost?
+- 10 Key takeaways
+- 11 Frequently asked questions
 [Related See mass tort leads Open](https://www.scalewithads.us/mass-tort-leads) Free strategy call
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)

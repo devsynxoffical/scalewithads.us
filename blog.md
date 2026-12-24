@@ -43,7 +43,7 @@ Law firm advertising examples you can adapt: Facebook, Google and retargeting ad
 ### [How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.
 [Read article](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
-[Legal Marketing](https://www.scalewithads.us/blog/what-is-a-mass-tort) December 2, 2026 5 min read
+[Legal Marketing](https://www.scalewithads.us/blog/what-is-a-mass-tort) December 2, 2026 7 min read
 ### [Mass Tort: What It Is and How It Works for Law Firms](https://www.scalewithads.us/blog/what-is-a-mass-tort)
 Mass tort explained in plain English: what it is, how it differs from a class action, how the cases move through court and how law firms find claimants.
 [Read article](https://www.scalewithads.us/blog/what-is-a-mass-tort)

@@ -1,5 +1,5 @@
 ---
-title: "Exclusive MVA Leads (Motor Vehicle Accident)"
+title: "Exclusive MVA Leads for Attorneys"
 description: "Exclusive MVA leads for PI attorneys from your own campaigns. Screened, verified and delivered in minutes. Real results like 76 MVA leads in 5 days."
 url: https://www.scalewithads.us/exclusive-mva-leads
 ---
@@ -181,6 +181,7 @@ MVA leads are people who were recently in a motor vehicle accident and are looki
 Prices vary by state, exclusivity and screening. Shared leads cost less but are sold to several firms. Exclusive, screened leads cost more per lead but usually produce more signed cases.
 Yes. Campaigns run in your own ad account, so every lead goes only to your firm.
 Leads answer questions about accident date, injuries, treatment, fault and whether they have an attorney, and phone numbers can be verified with a one-time code.
+Lead vendors sell MVA leads per lead, and some send the same lead to several firms. We do not sell leads. We run motor vehicle accident campaigns in your firm's own Meta ad account, so every MVA lead is exclusive to your firm and the data stays with you.
 In real time. Your intake team receives the lead within seconds, and the claimant gets an automatic text within minutes.
 MVA covers all motor vehicle accidents, including cars, trucks, motorcycles and rideshare. Car accident leads are one part of that group.
 ## Get MVA leads no other firm is calling
