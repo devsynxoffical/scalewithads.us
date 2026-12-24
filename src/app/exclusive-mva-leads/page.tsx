@@ -41,7 +41,7 @@ import { SITE_URL, breadcrumbJsonLd, faqJsonLd, pageMeta } from "@/lib/seo";
 const PATH = "/exclusive-mva-leads";
 
 export const metadata: Metadata = pageMeta({
-  title: "Exclusive MVA Leads (Motor Vehicle Accident)",
+  title: "Exclusive MVA Leads for Attorneys",
   description:
     "Exclusive MVA leads for PI attorneys from your own campaigns. Screened, verified and delivered in minutes. Real results like 76 MVA leads in 5 days.",
   path: PATH,
@@ -102,6 +102,10 @@ const faqs: Faq[] = [
   {
     q: "How are MVA leads screened?",
     a: "Leads answer questions about accident date, injuries, treatment, fault and whether they have an attorney, and phone numbers can be verified with a one-time code.",
+  },
+  {
+    q: "Can I buy MVA leads?",
+    a: "Lead vendors sell MVA leads per lead, and some send the same lead to several firms. We do not sell leads. We run motor vehicle accident campaigns in your firm's own Meta ad account, so every MVA lead is exclusive to your firm and the data stays with you.",
   },
   {
     q: "How fast are leads delivered?",

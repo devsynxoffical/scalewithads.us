@@ -14,7 +14,7 @@ export const GUIDE_POSTS: Post[] = [
       "Mass tort explained in plain English: what it is, how it differs from a class action, how the cases move through court and how law firms find claimants.",
     category: "Legal Marketing",
     datePublished: "2026-12-02",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-24",
     primaryKeyword: "mass tort",
     related: { label: "See mass tort leads", href: "/mass-tort-leads" },
     faqs: [
@@ -33,6 +33,14 @@ export const GUIDE_POSTS: Post[] = [
       {
         q: "How do law firms find mass tort clients?",
         a: "Firms advertise to people who may have used a product or been exposed to a hazard, then screen each inquiry against the criteria for that tort. Common channels are social media ads, search ads and television. Some firms buy leads or signed cases from vendors, and some co-counsel with other firms.",
+      },
+      {
+        q: "What are mass tort cases?",
+        a: "Mass tort cases are individual injury claims brought by people who say the same product, drug, medical device or exposure harmed them. Each claimant must show they used the product or were exposed, that they were injured and that the two are connected. The cases are often grouped in one court.",
+      },
+      {
+        q: "What is mass tort PPC?",
+        a: "Mass tort PPC means paid ads, on search engines or social media, that reach people who may qualify for a mass tort claim. The ad leads to a form that asks the tort's criteria before intake calls. Results are judged on cost per signed retainer, not on clicks or leads.",
       },
       {
         q: "Are mass tort ads regulated?",
@@ -86,6 +94,18 @@ export const GUIDE_POSTS: Post[] = [
           "Large accidents and disasters",
         ],
       },
+      { type: "h2", text: "What are mass tort cases?" },
+      { type: "p", text: "Mass tort cases are the individual claims inside a mass tort. Each one belongs to a single person, so each has to stand on its own facts, even when hundreds of similar cases sit in the same court." },
+      { type: "p", text: "For a case to qualify, the claimant usually has to show three things:" },
+      {
+        type: "ol",
+        items: [
+          "Use or exposure: they used the product or drug, had the device, or were exposed to the hazard, within the dates the litigation covers.",
+          "Injury: they were diagnosed with an injury that the litigation is about.",
+          "Connection: the injury is linked to the use or exposure, usually through medical records.",
+        ],
+      },
+      { type: "p", text: "Firms also check that the claim is within the filing deadline for the claimant's state and that the person does not already have a lawyer for it. These checks are why mass tort intake asks more questions than a typical injury call." },
       { type: "h2", text: "How do law firms take on mass tort cases?" },
       { type: "p", text: "A firm that wants mass tort cases has to do three things well: reach people who may qualify, screen them against the criteria for that tort and sign them before another firm does. The screening step matters more here than in most practice areas, because the criteria are specific." },
       {
@@ -99,6 +119,9 @@ export const GUIDE_POSTS: Post[] = [
         ],
       },
       { type: "p", text: "Mass tort advertising is still attorney advertising. The rules that apply to any lawyer ad apply here, including the ban on false or misleading statements. Our [law firm advertising](/law-firm-advertising) page lists the rules that are common across states." },
+      { type: "h2", text: "Mass tort PPC and social ads" },
+      { type: "p", text: "Most mass tort claimants are found with paid ads. Search ads, often called mass tort PPC, reach people who are already looking for information about a product or a diagnosis. Social ads on Facebook and Instagram reach people before they search, based on age, location and interests that fit the tort." },
+      { type: "p", text: "Both work the same way after the click: a landing page about one tort, a form that asks the criteria, and fast follow-up. See [mass tort leads](/mass-tort-leads) for how we run these campaigns in a firm's own ad account, and [Facebook ads for lawyers](/facebook-ads-for-lawyers) for the wider setup." },
       { type: "h2", text: "What does mass tort marketing cost?" },
       { type: "p", text: "We have not published a mass tort campaign result, so we do not quote a cost per lead or cost per case for this practice area. Costs depend on the tort, how strict the criteria are and how many firms are advertising for the same claimants at the same time." },
       { type: "p", text: "What we can say is how to compare sources. Use cost per signed case, not cost per lead. A cheap lead that fails the criteria costs more than an expensive one that signs. For how the pieces of a firm's marketing fit together, see [law firm marketing](/law-firm-marketing)." },
