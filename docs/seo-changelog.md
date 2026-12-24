@@ -494,3 +494,11 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 |---|---|
 | "PI leads by case type" section, FAQ "What are PI leads?" | /best-personal-injury-lead-generation-companies |
 | Title "Workers Comp Leads for Attorneys: Exclusive and Screened", exclusive vs shared section with checklist, 2 FAQs | /workers-comp-leads |
+
+## 2026-12-24 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Sections on mass tort cases and mass tort PPC, 2 FAQs | /blog/what-is-a-mass-tort |
+| Internal link to the mass tort guide | /mass-tort-leads |
+| Title "Exclusive MVA Leads for Attorneys", FAQ "Can I buy MVA leads?" | /exclusive-mva-leads |
