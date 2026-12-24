@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
+import { WHATSAPP_URL } from "@/lib/whatsapp";
 import { ArrowRight, CalendarCheck, CheckCircle2, Loader2, Lock, MessageCircle, Phone } from "lucide-react";
 
 const BUDGETS = ["Under $3,000 / month", "$3,000 to $10,000 / month", "$10,000 to $30,000 / month", "$30,000+ / month", "Not sure yet"];
@@ -9,7 +10,7 @@ const BUDGETS = ["Under $3,000 / month", "$3,000 to $10,000 / month", "$10,000 t
 const webmcp = (toolname: string, tooldescription: string) => ({ toolname, tooldescription }) as Record<string, string>;
 const param = (toolparamdescription: string) => ({ toolparamdescription }) as Record<string, string>;
 
-const WHATSAPP = "https://wa.me/918287782334?text=" + encodeURIComponent("Hi, I'd like to talk about getting leads from Meta Ads.");
+const WHATSAPP = WHATSAPP_URL;
 
 type Props = {
   /** Sent with the lead so you know which offer it came from. */
