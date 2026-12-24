@@ -1,5 +1,5 @@
 ---
-title: "How to Run Facebook Ads for Personal Injury Lawyers"
+title: "Facebook Ads for Personal Injury Lawyers: 7-Step Guide"
 description: "7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases."
 url: https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers
 ---
@@ -8,7 +8,7 @@ url: https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers
 Legal Marketing
 # How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.
-Scale With Ads™ Team November 30, 2026 6 min read
+Scale With Ads™ Team November 30, 2026 Updated December 24, 2026 7 min read
 Legal Marketing
 In this guide
 - 01 How do you run Facebook ads for personal injury lawyers?
@@ -16,12 +16,14 @@ In this guide
 - 03 Step 1: Choose one case type
 - 04 Step 2: Research the audience
 - 05 Step 3: Write ads for one situation
-- 06 Step 4: Screen every click
-- 07 Step 5 and 6: Reply in seconds, call in minutes
-- 08 Step 7: Track signed cases, not clicks
-- 09 Common mistakes
-- 10 Key takeaways
-- 11 Frequently asked questions
+- 06 Example: a car accident ad
+- 07 Step 4: Screen every click
+- 08 Step 5 and 6: Reply in seconds, call in minutes
+- 09 Step 7: Track signed cases, not clicks
+- 10 How much to budget for a first campaign
+- 11 Common mistakes
+- 12 Key takeaways
+- 13 Frequently asked questions
 ## How do you run Facebook ads for personal injury lawyers?
 You run Facebook ads for a personal injury firm in seven steps: choose one case type, research the audience, write an ad for that situation, screen every click with a short form, reply in seconds, call in minutes and track each lead to a signed case. If you would rather have this built and run for you, see our [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) service.
 ## The 7 steps at a glance
@@ -46,6 +48,14 @@ A good personal injury ad does three things. It names the situation, for example
 - Use a disclaimer if you mention past results or a client's story.
 Check your state's rules first
 Attorney advertising is regulated by each state bar. Some states require a label, a named office location or filing before an ad runs. Read [can lawyers advertise on Facebook](https://www.scalewithads.us/blog/can-lawyers-advertise-on-facebook) for four states we have checked against the official rules.
+## Example: a car accident ad
+Here is an example of how the pieces fit together for one case type. It is an illustration of the structure, not a real ad or a result.
+Example structure of a personal injury Facebook ad Part Example
+Situation Hurt in a car crash in the last 30 days?
+Next step Answer 5 short questions and a member of our team will call you.
+Who is speaking The name of the law firm and the responsible attorney
+What it avoids Any promise of money, a result or a settlement amount
+Where it goes A short form that asks the screening questions in step 4
 ## Step 4: Screen every click
 Without screening, a campaign fills intake with people who were not injured, were at fault or already have a lawyer. A short form fixes that. Ask only what your team would ask on the first call.
 - 1 What happened, and when?
@@ -58,6 +68,8 @@ Without screening, a campaign fills intake with people who were not injured, wer
 An injured person who fills in one form often fills in several. An automatic text and email, sent the moment the form is submitted, tells them your firm is paying attention. A call from intake within minutes, with their answers on screen, usually decides who signs the client. This follow-up system is covered in detail on our [legal intake](https://www.scalewithads.us/legal-intake) page.
 ## Step 7: Track signed cases, not clicks
 Cost per lead tells you what a form fill costs. It does not tell you what a client costs. Mark every lead with an outcome, then divide what you spent by the cases you signed. In our published campaigns, a Texas personal injury firm received 530 leads in 7 days at $26.93 per lead, and two accident campaigns ran at $17.13 and $18.69 per lead. Those are lead costs from specific campaigns, not a forecast for yours. Read [how much personal injury leads cost](https://www.scalewithads.us/blog/how-much-do-personal-injury-leads-cost) for how to work out cost per signed case.
+## How much to budget for a first campaign
+Set the first budget by how many leads your intake team can call quickly, not by what you hope to sign. Divide the monthly budget by a realistic cost per lead to see how many leads to expect, then check that your team can call every one within minutes. Our published accident campaigns ran at $17.13 to $26.93 per lead; your cost will depend on your state, case type and screening. The [cost per signed case calculator](https://www.scalewithads.us/cost-per-signed-case-calculator) turns those numbers into a cost per client.
 ## Common mistakes
 - One ad for every case type.
 - Forms that ask only for a name and phone number.
@@ -80,6 +92,8 @@ What should a personal injury Facebook ad say?
 It should speak to one situation, such as a recent car crash, explain the next step in plain words and name the responsible law firm. It must not promise or predict a result, and it has to follow your state bar's advertising rules.
 Should personal injury ads use lead forms or a landing page?
 Either can work. Instant forms are faster to fill in, while a landing page gives more room to explain and screen. What matters most is that the form asks qualifying questions and that the lead gets a reply right away.
+Do Facebook ads for personal injury lawyers also run on Instagram?
+Yes. Campaigns built in Meta Ads Manager can show on Facebook, Instagram and Messenger from one ad account. Most personal injury firms let Meta choose the placements at first, then check which ones produce signed cases and move budget toward them.
 How long before Facebook ads bring personal injury cases?
 Leads can start soon after the ads are approved and running. Signed cases take longer, because they depend on how fast your team calls, how well leads are screened and how long your sign-up process takes.
 Found this useful?
@@ -96,12 +110,14 @@ In this guide
 - 03 Step 1: Choose one case type
 - 04 Step 2: Research the audience
 - 05 Step 3: Write ads for one situation
-- 06 Step 4: Screen every click
-- 07 Step 5 and 6: Reply in seconds, call in minutes
-- 08 Step 7: Track signed cases, not clicks
-- 09 Common mistakes
-- 10 Key takeaways
-- 11 Frequently asked questions
+- 06 Example: a car accident ad
+- 07 Step 4: Screen every click
+- 08 Step 5 and 6: Reply in seconds, call in minutes
+- 09 Step 7: Track signed cases, not clicks
+- 10 How much to budget for a first campaign
+- 11 Common mistakes
+- 12 Key takeaways
+- 13 Frequently asked questions
 [Related See Facebook ads for lawyers Open](https://www.scalewithads.us/facebook-ads-for-lawyers) Free strategy call
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)

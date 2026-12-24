@@ -39,7 +39,7 @@ Attorney advertising rules in 5 states from the official sources: required names
 ### [Law Firm Advertising Examples: 7 Ad Templates for Personal Injury Firms](https://www.scalewithads.us/blog/law-firm-advertising-examples)
 Law firm advertising examples you can adapt: Facebook, Google and retargeting ad templates for personal injury firms, plus the ad mistakes that break bar rules.
 [Read article](https://www.scalewithads.us/blog/law-firm-advertising-examples)
-[Legal Marketing](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) November 30, 2026 6 min read
+[Legal Marketing](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) November 30, 2026 7 min read
 ### [How to Run Facebook Ads for Personal Injury Lawyers: 7 Steps](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)
 7 steps to run Facebook ads for personal injury lawyers: case types, audiences, ad creative, screening forms, follow-up and tracking signed cases.
 [Read article](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers)

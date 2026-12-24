@@ -17,7 +17,7 @@ Multi-Industry Experience
 Proven Client Acquisition Framework
 100% Done-For-You
 In short
-Last updated: November 30, 2026
+Last updated: December 24, 2026
 ## How do you calculate cost per signed case?
 Divide what you spent on a lead source by the number of cases you signed from it in the same period. For example, 50 leads at $100 each is $5,000. If 7 percent sign, that is 3.5 cases, so each signed case costs about $1,429. The same result comes from dividing the price per lead by the sign rate.
 ## The calculator
@@ -102,6 +102,30 @@ Run the calculator once for each source you use, such as a vendor, search ads an
 - Exclusive leads can cost more each and still cost less per case
 - Compare sources over the same time period
 - Count only cases that actually signed
+Lead cost
+## What does a legal lead cost?
+A legal lead can cost a few dollars or several hundred, depending on the case type, the state, the channel and whether the lead is shared or exclusive. Serious injury cases in competitive cities cost the most to reach.
+In our own published Meta ads campaigns for law firms, leads cost $17.13 (76 MVA leads in 5 days), $18.69 (203 MVA leads in 21 days) and $26.93 (530 leads in 7 days for a Texas personal injury firm). Those are results from specific campaigns, not a quote for yours. Put your own price per lead into the calculator above, and see [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) for how those campaigns were run.
+- Case type: serious injury and truck cases cost more to reach than minor ones
+- State and city: more competing firms means higher prices
+- Exclusive or shared: a lead sold to one firm costs more than a shared one
+- Screening: more qualifying questions mean fewer, better leads
+Benchmarks
+## What is a good cost per signed case?
+A good cost per signed case is one your firm can afford with room to spare. Work it out from your own numbers rather than from someone else's benchmark:
+Take the average fee your firm earns from that case type, then decide what share of it you are willing to spend to sign the client. The fee multiplied by that share is your highest acceptable cost per signed case. Anything below it makes money; anything above it needs a better sign rate or a cheaper source.
+- 01
+### 1. Average fee
+What your firm earns, on average, from one case of this type.
+- 02
+### 2. Marketing share
+The share of that fee you are willing to spend to sign the client.
+- 03
+### 3. Your limit
+Fee multiplied by that share is your highest acceptable cost per signed case.
+- 04
+### 4. Compare
+Run the calculator for each source and keep the ones below your limit.
 Who it is for
 ## Who should use this calculator
 Any firm that pays for leads or advertising can use it. If you would like the number lowered for you, see [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) and [legal lead generation](https://www.scalewithads.us/legal-lead-generation) .
@@ -122,6 +146,7 @@ Cost Per Signed Case Calculator FAQ
 Cost per signed case is the total amount a law firm spends on a lead source divided by the number of clients it signs from that source in the same period. It includes every lead you paid for, signed or not, so it shows what one new client really costs.
 Multiply your price per lead by the number of leads to get total spend. Multiply the number of leads by your sign rate to get signed cases. Then divide total spend by signed cases. A shortcut gives the same answer: divide the price per lead by the sign rate.
 There is no single good number. It depends on your case type, your state and what a typical case is worth to your firm. A cost that is fine for a serious injury case may be too high for a small claim. Compare it with your own average case value.
+It depends on the case type, state, channel and whether the lead is exclusive. In our own published Meta ads campaigns for law firms, leads cost $17.13, $18.69 and $26.93 each. Compare sources on cost per signed case, not on price per lead alone.
 The sign rate is the share of leads that become signed clients, shown as a percentage. If your firm receives 100 leads in a month and signs 8 of them, the sign rate is 8 percent. It reflects lead quality, screening and how quickly your intake team follows up.
 Yes. For advertising, use your cost per lead in place of a vendor's price: divide the month's ad spend, plus any agency fee, by the number of leads. The rest of the calculation is the same, which makes it a fair way to compare channels and vendors.
 The calculator is free and needs no sign-up. It runs in your browser, and the figures you enter are not saved or sent to us. If you want us to review your numbers with you, use the form on this page to request a call.
