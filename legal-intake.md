@@ -1,6 +1,6 @@
 ---
-title: "Legal Intake System for Law Firms | Scale With Ads"
-description: "Legal intake for law firms: instant follow-up, screening questions, CRM routing and signed-case tracking, built into every Meta ads lead campaign."
+title: "Legal Intake Services for Law Firms | Scale With Ads"
+description: "Legal intake services for law firms: instant follow-up, screening questions, CRM routing and signed-case tracking, built into every Meta ads lead campaign."
 url: https://www.scalewithads.us/legal-intake
 ---
 
@@ -107,6 +107,8 @@ Legal Intake FAQ
 It is the process a law firm uses to respond to a potential client, collect the facts of their matter, decide whether to take it and move them to a signed agreement.
 As fast as possible. An automatic text and email within seconds, and a call within minutes, give your firm the best chance to speak to the person before another firm does.
 No. We send leads into the CRM or intake tool your firm already uses, tagged by case type and source. If you have none, we set up a simple pipeline.
+It is a setup, not a call center or a new software subscription. We build the screening forms, instant text and email, routing and outcome tracking into your lead campaigns, and your own intake team makes the calls in the CRM you already use.
+Yes. The same steps work at any volume: screening before the call, an instant reply, routing by case type and a follow-up sequence for unreached leads. Higher-volume firms gain the most, because fewer leads are lost between the form and the first call.
 Your firm. Screening questions filter out obvious mismatches, but your intake team and attorneys decide which matters to accept.
 What happened and when, where it happened, injuries and treatment, whether the person already has a lawyer and the best time to call. Your firm sets the final questions.
 Track time to first contact, contact rate, qualified rate, sign rate and cost per signed case every week, by campaign.

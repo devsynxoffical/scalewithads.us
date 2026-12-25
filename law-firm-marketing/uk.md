@@ -1,5 +1,5 @@
 ---
-title: "Law Firm Marketing in the UK: Meta Ads Within SRA Rules"
+title: "Law Firm Marketing in the UK: Solicitor Advertising Within SRA Rules"
 description: "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA rules, the referral fee ban and the CAP Code."
 url: https://www.scalewithads.us/law-firm-marketing/uk
 ---
@@ -80,6 +80,7 @@ Link clicks
 “ 76 MVA Leads in Just 5 Days... While Most Law Firms Are Still Complaining That Meta Ads Don't Work. ” Gaurav Kapoor, Co-Founder Past results from published client dashboards. Results vary by state, case type and offer; they are not a guarantee.
 How we work
 ## How we run campaigns for UK firms
+Advertising for solicitors usually means two paid channels. Search ads reach people already looking for a solicitor. Paid social on Facebook and Instagram reaches a broad audience before they search, as long as it stays non-intrusive and non-targeted at individuals. Both send people to your own form, and both are judged on signed clients.
 Ads go to broad audiences on Facebook and Instagram, never as direct messages to individuals, and people contact your firm through your own form. Charges and no win, no fee terms are stated accurately, and your landing pages show your SRA number and digital badge.
 Campaigns run in your own Meta ad account. Our fee is a management fee for the marketing, not a payment per lead or per claim, so it is not tied to the number of referrals.
 Enquiries are screened, followed up fast and tracked to signed clients. Read about [legal intake](https://www.scalewithads.us/legal-intake) and [tracking and attribution](https://www.scalewithads.us/tracking-and-attribution) .
@@ -119,6 +120,7 @@ For personal injury work, the SRA says paying for each lead is likely to suggest
 Under paragraph 8.8 of the SRA Code, publicity must be accurate and not misleading, including about charges. The CAP non-broadcast code, enforced by the ASA, also covers online ads.
 Firms must show their SRA number and the SRA digital badge prominently on their website under Transparency Rule 4.1, mandatory since 25 November 2019.
 Cold calling, door knocking, directly targeted online messaging, oversight of third-party lead generators, and making the risks of no win, no fee clear.
+Yes, within SRA guidance. Paid social ads on Facebook and Instagram are allowed when they are non-intrusive and non-targeted, publicity is accurate and not misleading, and people choose to contact the firm themselves through its own form.
 Not yet published. Our published legal results are US campaigns, including 530 leads in 7 days for a Texas personal injury firm.
 ## Get a campaign plan for the UK
 We review your case types, your market and what the SRA allows before we write a single ad. Past results do not guarantee future results.

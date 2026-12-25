@@ -1,5 +1,5 @@
 ---
-title: "Intake Specialist: Role, Skills and Duties"
+title: "Intake Specialist: Role, Skills and Job Description"
 description: "What a law firm intake specialist does, the skills the job needs, a first call checklist and how to measure intake so more leads become signed cases."
 url: https://www.scalewithads.us/blog/intake-specialist
 ---
@@ -8,18 +8,19 @@ url: https://www.scalewithads.us/blog/intake-specialist
 Legal Intake
 # Intake Specialist: Role, Skills and Duties at a Law Firm
 What a law firm intake specialist does, the skills the job needs, a first call checklist and how to measure intake so more leads become signed cases.
-Scale With Ads™ Team December 2, 2026 5 min read
+Scale With Ads™ Team December 2, 2026 Updated December 25, 2026 6 min read
 Legal Intake
 In this guide
 - 01 What is an intake specialist?
 - 02 What does an intake specialist do each day?
 - 03 What skills does the job need?
-- 04 A first call checklist
-- 05 Why does intake decide what marketing costs?
-- 06 How do you measure an intake specialist?
-- 07 In-house, outsourced or automated?
-- 08 Key takeaways
-- 09 Frequently asked questions
+- 04 Intake specialist job description
+- 05 A first call checklist
+- 06 Why does intake decide what marketing costs?
+- 07 How do you measure an intake specialist?
+- 08 In-house, outsourced or automated?
+- 09 Key takeaways
+- 10 Frequently asked questions
 ## What is an intake specialist?
 An intake specialist is the person at a law firm who handles first contact with potential new clients. The specialist answers calls and form inquiries, asks screening questions, records the facts and moves qualified people to an attorney or a signed agreement. In a busy firm, this role decides how many leads become cases.
 The same job title exists in healthcare and social services. This guide covers the legal version. It is for firm owners who are hiring for the role, and for marketing managers who want more of their leads to sign. For the system behind the role, see our [legal intake](https://www.scalewithads.us/legal-intake) page.
@@ -42,6 +43,15 @@ Accuracy Attorneys rely on the notes to decide
 Persistence Many people are reached on a later attempt
 Discipline with scripts Every lead should hear the same questions
 Knowing the limits Staff who are not lawyers must not give legal advice
+## Intake specialist job description
+Use this as a starting point for a legal intake specialist job description. Adjust it to your practice areas, hours and tools.
+- Answer new inquiries by phone, text, chat and web form, within minutes during business hours.
+- Ask the firm's screening questions and record the answers in the CRM.
+- Check conflicts and whether the matter fits the firm's case criteria, and pass it to an attorney.
+- Book consultations and send retainer paperwork when an attorney approves the case.
+- Follow up with people who did not answer, on a set schedule.
+- Mark every inquiry as signed, declined or lost, with the reason.
+- Never give legal advice or tell a caller whether they have a case.
 ## A first call checklist
 A simple structure keeps calls short and makes notes comparable from one specialist to the next. Adapt the questions to your practice area with your attorneys.
 - 1 Thank the person and confirm their name and best phone number.
@@ -81,6 +91,8 @@ What does an intake specialist do?
 An intake specialist is the first person a potential client speaks to at a law firm. The specialist answers new inquiries, asks screening questions, records the facts, checks whether the matter fits the firm's criteria and moves qualified people toward a consultation or a signed agreement.
 Is an intake specialist the same as a receptionist?
 No. A receptionist routes calls and greets visitors. An intake specialist owns the conversation with a potential new client from first contact to hand-off. That includes screening, collecting details, following up with people who did not answer and keeping records the attorneys and marketing team can use.
+What goes in a law firm intake specialist job description?
+A law firm intake specialist job description usually covers answering new inquiries by phone, text and web form, asking screening questions, recording facts in the CRM, following up with people who did not answer, booking consultations and reporting on outcomes. It should also state that the role does not give legal advice.
 Can an intake specialist give legal advice?
 No. An intake specialist who is not a lawyer should not give legal advice or tell a caller whether they have a case. The role is to gather facts, explain the firm's process and pass the matter to an attorney. Firms should train staff on this boundary and supervise it.
 How fast should an intake specialist respond to a new lead?
@@ -99,12 +111,13 @@ In this guide
 - 01 What is an intake specialist?
 - 02 What does an intake specialist do each day?
 - 03 What skills does the job need?
-- 04 A first call checklist
-- 05 Why does intake decide what marketing costs?
-- 06 How do you measure an intake specialist?
-- 07 In-house, outsourced or automated?
-- 08 Key takeaways
-- 09 Frequently asked questions
+- 04 Intake specialist job description
+- 05 A first call checklist
+- 06 Why does intake decide what marketing costs?
+- 07 How do you measure an intake specialist?
+- 08 In-house, outsourced or automated?
+- 09 Key takeaways
+- 10 Frequently asked questions
 [Related See legal intake Open](https://www.scalewithads.us/legal-intake) Free strategy call
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)

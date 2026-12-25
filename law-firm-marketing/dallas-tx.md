@@ -1,6 +1,6 @@
 ---
 title: "Personal Injury Law Firm Marketing in Dallas, TX"
-description: "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW."
+description: "Personal injury lawyer advertising for Dallas firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW."
 url: https://www.scalewithads.us/law-firm-marketing/dallas-tx
 ---
 
@@ -133,6 +133,7 @@ The State Bar of Texas 2025-26 profile lists 17,719 active attorneys in Dallas C
 Yes, if the claims are truthful and not misleading. If an advertised verdict was later reduced, reversed or settled for less, Rule 7.01(g) requires each ad to state what the client actually received, with equal or greater prominence.
 Rule 7.02 requires every ad to name a lawyer responsible for its content and that lawyer's primary practice location. If an ad mentions contingent fees, it must say whether the client will pay other expenses, such as litigation costs. All content must be truthful and not misleading under Rule 7.01.
 Usually, yes. Under Rule 7.04, non-exempt ads must be filed with the State Bar of Texas Advertising Review Committee within 10 days after first use, with a $100 fee. Firms can ask for optional pre-approval at least 30 days before the ad runs. Website pages other than the homepage are exempt.
+Yes. Campaign areas are set to the cities your firm serves, such as Irving, Garland, Richardson, Plano, Frisco and Arlington, so budget is not spent in counties where you do not take cases.
 Yes. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results.
 ## Get a campaign plan for Dallas
 We review your case types, your market and what your state bar allows before we write a single ad. Past results do not guarantee future results.

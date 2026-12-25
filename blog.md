@@ -47,7 +47,7 @@ Law firm advertising examples you can adapt: Facebook, Google and retargeting ad
 ### [Mass Tort: What It Is and How It Works for Law Firms](https://www.scalewithads.us/blog/what-is-a-mass-tort)
 Mass tort explained in plain English: what it is, how it differs from a class action, how the cases move through court and how law firms find claimants.
 [Read article](https://www.scalewithads.us/blog/what-is-a-mass-tort)
-[Legal Intake](https://www.scalewithads.us/blog/intake-specialist) December 2, 2026 5 min read
+[Legal Intake](https://www.scalewithads.us/blog/intake-specialist) December 2, 2026 6 min read
 ### [Intake Specialist: Role, Skills and Duties at a Law Firm](https://www.scalewithads.us/blog/intake-specialist)
 What a law firm intake specialist does, the skills the job needs, a first call checklist and how to measure intake so more leads become signed cases.
 [Read article](https://www.scalewithads.us/blog/intake-specialist)
