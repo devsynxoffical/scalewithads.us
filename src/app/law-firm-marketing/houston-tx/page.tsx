@@ -76,6 +76,7 @@ const config: CityPageConfig = {
     paras: [
       "Greater Houston covers several counties. We map your case types to the parts of Harris, Fort Bend, Montgomery, Brazoria and Galveston counties your firm actually takes cases from, and run English and Spanish ads where your intake team can serve both.",
       "With 324 board certified personal injury trial lawyers in Harris County alone, claims about results and expertise must be exact. We keep ads to truthful, verifiable statements, include the responsible lawyer and practice location, and prepare each ad for filing with the State Bar.",
+      <>Many Houston firms also want search ads. Google Ads catch people who are already searching for a lawyer, while Facebook and Instagram ads reach injured people before they search. We run <Link href="/google-ads-for-lawyers" className={A}>Google Ads for lawyers</Link> in your own account too; see <Link href="/facebook-ads-vs-google-ads-for-lawyers" className={A}>Facebook ads vs Google Ads for lawyers</Link> for how to split a budget.</>,
       <>Each inquiry is screened, gets an instant reply and is tracked to a signed case. See <Link href="/legal-intake" className={A}>legal intake</Link> or the rest of <Link href="/law-firm-marketing/texas" className={A}>Texas</Link>.</>,
     ],
   },
@@ -98,6 +99,7 @@ const config: CityPageConfig = {
     TX_FAQ.filing,
     TX_FAQ.content,
     TX_FAQ.leads,
+    { q: "Do you run Google Ads for Houston personal injury firms?", a: "Yes. We run Google Ads in your firm's own account, alongside or instead of Facebook and Instagram ads. Search ads reach people already looking for a lawyer, and social ads reach injured people before they search. Both are judged on cost per signed case." },
     { q: "Do you have results from Texas firms?", a: "Yes. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results." },
   ],
 };

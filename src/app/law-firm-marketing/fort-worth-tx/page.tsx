@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Personal Injury Law Firm Marketing in Fort Worth, TX",
   description:
-    "Law firm marketing for Fort Worth personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads in Tarrant County.",
+    "Fort Worth lawyer marketing for personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Tarrant County.",
   path: PATH,
 });
 
@@ -97,6 +97,7 @@ const config: CityPageConfig = {
     TX_FAQ.results,
     TX_FAQ.content,
     TX_FAQ.filing,
+    { q: "Do Fort Worth campaigns cover the rest of Tarrant County?", a: "Yes. Campaign areas are set to the cities your firm serves, such as Arlington, Grand Prairie, Mansfield, North Richland Hills, Keller and Burleson, and can be kept out of Dallas County if you do not take cases there." },
     { q: "Do you have results from Fort Worth firms?", a: "Not yet published. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results." },
   ],
 };
