@@ -1,6 +1,6 @@
 ---
 title: "Personal Injury Leads and Lead Generation for Lawyers"
-description: "Exclusive personal injury leads screened before intake. One campaign per case type, real results and a lead system your firm owns. Get a plan."
+description: "Exclusive personal injury leads for attorneys, screened before intake. One campaign per case type, real results and a lead system your firm owns."
 url: https://www.scalewithads.us/personal-injury-lead-generation
 ---
 
@@ -194,6 +194,8 @@ The main sources are referrals, SEO, Google Ads, TV and radio, lead vendors and 
 They are leads generated only for your firm and never resold. Because no other firm is calling, contact and sign rates are higher than with shared leads.
 Each lead answers questions about accident date, injury type, medical treatment, fault and whether they already have an attorney. Numbers can be verified with a one-time code.
 Prices vary by state, case type and exclusivity. Shared leads cost less per lead but convert worse. Track cost per signed case to compare sources fairly.
+No. We do not sell pay per call leads. Our campaigns produce screened form leads in your own ad account, each person gets an automatic text within seconds, and your intake team is alerted to call within minutes, with the screening answers in front of them.
+No. We do not sell leads. We build and run personal injury campaigns in your firm's own Meta ad account, so every lead is exclusive to your firm, never resold, and the ads and data stay with you if you stop.
 Exclusive leads, transparent reporting, campaigns in your own ad account, real screening, compliance with bar rules and published results.
 ## Get a PI lead plan for your firm
 Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
