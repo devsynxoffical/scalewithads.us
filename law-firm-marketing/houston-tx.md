@@ -82,6 +82,7 @@ How we work
 ## How we run campaigns for Houston firms
 Greater Houston covers several counties. We map your case types to the parts of Harris, Fort Bend, Montgomery, Brazoria and Galveston counties your firm actually takes cases from, and run English and Spanish ads where your intake team can serve both.
 With 324 board certified personal injury trial lawyers in Harris County alone, claims about results and expertise must be exact. We keep ads to truthful, verifiable statements, include the responsible lawyer and practice location, and prepare each ad for filing with the State Bar.
+Many Houston firms also want search ads. Google Ads catch people who are already searching for a lawyer, while Facebook and Instagram ads reach injured people before they search. We run [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) in your own account too; see [Facebook ads vs Google Ads for lawyers](https://www.scalewithads.us/facebook-ads-vs-google-ads-for-lawyers) for how to split a budget.
 Each inquiry is screened, gets an instant reply and is tracked to a signed case. See [legal intake](https://www.scalewithads.us/legal-intake) or the rest of [Texas](https://www.scalewithads.us/law-firm-marketing/texas) .
 Pricing model
 ## How you pay
@@ -133,6 +134,7 @@ The State Bar of Texas 2025-26 profile lists 25,911 active attorneys in Harris C
 Usually, yes. Under Rule 7.04, non-exempt ads must be filed with the State Bar of Texas Advertising Review Committee within 10 days after first use, with a $100 fee. Firms can ask for optional pre-approval at least 30 days before the ad runs. Website pages other than the homepage are exempt.
 Rule 7.02 requires every ad to name a lawyer responsible for its content and that lawyer's primary practice location. If an ad mentions contingent fees, it must say whether the client will pay other expenses, such as litigation costs. All content must be truthful and not misleading under Rule 7.01.
 Yes, within limits. Rule 7.03 bars paying non-lawyers for referrals but allows reasonable advertising fees. Comment 13 permits paying lead generators only if they do not recommend the lawyer or imply the referral is free or based on analyzing the case, and payment complies with Rule 5.04.
+Yes. We run Google Ads in your firm's own account, alongside or instead of Facebook and Instagram ads. Search ads reach people already looking for a lawyer, and social ads reach injured people before they search. Both are judged on cost per signed case.
 Yes. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results.
 ## Get a campaign plan for Houston
 We review your case types, your market and what your state bar allows before we write a single ad. Past results do not guarantee future results.

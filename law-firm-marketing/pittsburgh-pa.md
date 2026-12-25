@@ -1,6 +1,6 @@
 ---
-title: "Personal Injury Law Firm Marketing in Pittsburgh, PA"
-description: "Law firm marketing for Pittsburgh personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads."
+title: "Personal Injury Law Firm Marketing in Pittsburgh and Western PA"
+description: "Lawyer marketing for Pittsburgh and Western PA personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads."
 url: https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa
 ---
 
@@ -126,6 +126,7 @@ The Disciplinary Board of the Supreme Court of Pennsylvania reports 8,688 active
 Yes, within limits. The comments to Pennsylvania Rule 7.2 allow paying a lead generator only if it does not recommend the lawyer, does not suggest the referral is unpaid, and does not claim to have analyzed the person's legal problem.
 Generally no. The comments to Rule 7.3 say a communication directed to the general public, such as an Internet banner ad or a website, is not a solicitation. Text messages, however, count as live person-to-person contact.
 No. Rule 7.2(j) bars advertising a practice limited to particular cases unless they are a principal part of the firm's practice, and bars advertising as a pretext to refer cases to other lawyers.
+Yes. Campaigns can cover Pittsburgh, Allegheny County or the Western Pennsylvania counties your firm serves, such as Washington, Butler, Westmoreland and Beaver counties, with each ad naming a responsible lawyer or firm.
 Not yet published. Our published legal results are national campaigns, including 530 leads in 7 days for a Texas personal injury firm.
 ## Get a campaign plan for Pittsburgh
 We review your case types, your market and what your state bar allows before we write a single ad. Past results do not guarantee future results.
