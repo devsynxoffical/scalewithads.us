@@ -40,7 +40,7 @@ const PATH = "/personal-injury-lead-generation";
 export const metadata: Metadata = pageMeta({
   title: "Personal Injury Leads and Lead Generation for Lawyers",
   description:
-    "Exclusive personal injury leads screened before intake. One campaign per case type, real results and a lead system your firm owns. Get a plan.",
+    "Exclusive personal injury leads for attorneys, screened before intake. One campaign per case type, real results and a lead system your firm owns.",
   path: PATH,
 });
 
@@ -96,6 +96,14 @@ const faqs: Faq[] = [
   {
     q: "How much do personal injury leads cost?",
     a: "Prices vary by state, case type and exclusivity. Shared leads cost less per lead but convert worse. Track cost per signed case to compare sources fairly.",
+  },
+  {
+    q: "Do you offer live call personal injury leads?",
+    a: "No. We do not sell pay per call leads. Our campaigns produce screened form leads in your own ad account, each person gets an automatic text within seconds, and your intake team is alerted to call within minutes, with the screening answers in front of them.",
+  },
+  {
+    q: "Can I buy personal injury leads from you?",
+    a: "No. We do not sell leads. We build and run personal injury campaigns in your firm's own Meta ad account, so every lead is exclusive to your firm, never resold, and the ads and data stay with you if you stop.",
   },
   {
     q: "What makes a good personal injury lead generation company?",

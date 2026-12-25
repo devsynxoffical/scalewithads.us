@@ -535,3 +535,10 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Title and description "Legal Intake Services", 2 FAQs | /legal-intake |
 | Job description section, FAQ, title | /blog/intake-specialist |
 | Name examples table, FAQ, title | /blog/law-firm-names |
+
+## 2026-12-25 evening: SEO run
+
+| Change | Page |
+|---|---|
+| Vetted leads section, FAQ | /mass-tort-leads |
+| Description, 2 FAQs (live call leads, buying leads) | /personal-injury-lead-generation |
