@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Personal Injury Law Firm Marketing in Dallas, TX",
   description:
-    "Law firm marketing for Dallas personal injury firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW.",
+    "Personal injury lawyer advertising for Dallas firms: Meta ads in your own ad account, State Bar of Texas compliant, screened leads across DFW.",
   path: PATH,
 });
 
@@ -97,6 +97,7 @@ const config: CityPageConfig = {
     TX_FAQ.results,
     TX_FAQ.content,
     TX_FAQ.filing,
+    { q: "Do Dallas campaigns cover Plano, Frisco and the rest of DFW?", a: "Yes. Campaign areas are set to the cities your firm serves, such as Irving, Garland, Richardson, Plano, Frisco and Arlington, so budget is not spent in counties where you do not take cases." },
     { q: "Do you have results from Texas firms?", a: "Yes. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results." },
   ],
 };

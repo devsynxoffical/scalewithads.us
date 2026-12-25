@@ -13,7 +13,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 export const metadata: Metadata = pageMeta({
   title: "Personal Injury Law Firm Marketing in Orlando, FL",
   description:
-    "Law firm marketing for Orlando personal injury firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Orange County.",
+    "Orlando lawyer marketing for personal injury firms: Meta ads in English and Spanish, Florida Bar compliant, screened leads across Orange County.",
   path: PATH,
 });
 
@@ -107,6 +107,7 @@ const config: CityPageConfig = {
     { q: "Can Orlando firms run Facebook ads in Spanish?", a: "Yes. Under Rule 4-7.12(c), if an ad uses a language other than English, the required disclosures must also appear in that language. A single line saying the firm speaks Spanish does not trigger the requirement on its own." },
     { q: "Can an Orlando ad offer a gift card to people who call?", a: "No. Rule 4-7.15(d) bars ads that offer an economic incentive, such as a give-away, to hire the lawyer or review the ad, and Rule 4-7.15(c) bars using a celebrity's voice or image." },
     { q: "Which Orlando crash cases are worth their own campaign?", a: "Orange County recorded 550 motorcycle crashes, 582 bicyclist crashes and 2,828 commercial motor vehicle crashes in 2024, according to FLHSMV. Each involves different injuries and questions, so separate campaigns with their own screening usually work better." },
+    { q: "Do Orlando campaigns cover Kissimmee and Seminole County?", a: "Yes. Campaign areas follow the places your firm serves, such as Kissimmee, Winter Park, Sanford, Altamonte Springs, Lake Nona and Clermont, across Orange, Osceola and Seminole counties." },
     { q: "Do you have results from Orlando firms?", a: "Not yet published. Our published legal results are national campaigns, including 530 leads in 7 days for a Texas personal injury firm." },
   ],
 };

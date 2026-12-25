@@ -14,7 +14,7 @@ const CRASH = "https://www.flhsmv.gov/pdf/crashreports/2024-Crash-Report.pdf";
 export const metadata: Metadata = pageMeta({
   title: "Personal Injury Law Firm Marketing in Tampa, FL",
   description:
-    "Law firm marketing for Tampa personal injury firms: Meta ads in your own ad account, Florida Bar compliant, screened leads across Tampa Bay.",
+    "Personal injury marketing for Tampa law firms: Meta ads in your own ad account, Florida Bar compliant, screened leads across Tampa Bay.",
   path: PATH,
 });
 
@@ -108,6 +108,7 @@ const config: CityPageConfig = {
     { q: "Can Tampa lawyers call themselves experts in Facebook ads?", a: "Only with care. A lawyer who is not board certified cannot claim certification, and any claim to specialize or be an expert must be objectively verifiable under Rule 4-7.14." },
     { q: "Does changing a Florida ad mean filing it again?", a: "Yes. Board of Governors policy says any change of any kind makes a new advertisement with a new filing fee. Since July 1, 2026 the fee is $250 if filed on time and $750 if late." },
     { q: "Are bicycle accident cases growing in Hillsborough County?", a: "FLHSMV reports 687 bicyclist crashes in Hillsborough County in 2024, up 14.12% from 602 in 2023, with 649 bicyclist injuries and 17 deaths." },
+    { q: "Do Tampa campaigns cover St. Petersburg and Clearwater?", a: "Yes. Campaign areas are set to the parts of Tampa Bay your firm serves, such as St. Petersburg, Clearwater, Brandon, Riverview, Wesley Chapel and Lakeland, across Hillsborough, Pinellas and Pasco counties." },
     { q: "Do you have results from Tampa firms?", a: "Not yet published. Our published legal results are national campaigns, including 530 leads in 7 days for a Texas personal injury firm." },
   ],
 };

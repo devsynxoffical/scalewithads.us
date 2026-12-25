@@ -8,9 +8,9 @@ const PATH = "/legal-intake";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Legal Intake System for Law Firms | Scale With Ads",
+  title: "Legal Intake Services for Law Firms | Scale With Ads",
   description:
-    "Legal intake for law firms: instant follow-up, screening questions, CRM routing and signed-case tracking, built into every Meta ads lead campaign.",
+    "Legal intake services for law firms: instant follow-up, screening questions, CRM routing and signed-case tracking, built into every Meta ads lead campaign.",
   path: PATH,
 });
 
@@ -131,6 +131,8 @@ const config: PillarPageConfig = {
     { q: "What is legal intake?", a: "It is the process a law firm uses to respond to a potential client, collect the facts of their matter, decide whether to take it and move them to a signed agreement." },
     { q: "How fast should a law firm respond to a new lead?", a: "As fast as possible. An automatic text and email within seconds, and a call within minutes, give your firm the best chance to speak to the person before another firm does." },
     { q: "Do you replace our intake software?", a: "No. We send leads into the CRM or intake tool your firm already uses, tagged by case type and source. If you have none, we set up a simple pipeline." },
+    { q: "Is this a legal intake service or intake software?", a: "It is a setup, not a call center or a new software subscription. We build the screening forms, instant text and email, routing and outcome tracking into your lead campaigns, and your own intake team makes the calls in the CRM you already use." },
+    { q: "Does this work for mid-size and high-volume law firms?", a: "Yes. The same steps work at any volume: screening before the call, an instant reply, routing by case type and a follow-up sequence for unreached leads. Higher-volume firms gain the most, because fewer leads are lost between the form and the first call." },
     { q: "Who makes the call on whether to take a case?", a: "Your firm. Screening questions filter out obvious mismatches, but your intake team and attorneys decide which matters to accept." },
     { q: "What should a law firm intake form ask?", a: "What happened and when, where it happened, injuries and treatment, whether the person already has a lawyer and the best time to call. Your firm sets the final questions." },
     { q: "How do we know if intake is working?", a: "Track time to first contact, contact rate, qualified rate, sign rate and cost per signed case every week, by campaign." },

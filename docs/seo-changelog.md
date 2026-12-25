@@ -524,3 +524,14 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Google Ads vs Facebook ads paragraph, Google Ads FAQ | /law-firm-marketing/houston-tx |
 | Description with "lawyer marketing", Tarrant County FAQ | /law-firm-marketing/fort-worth-tx |
 | Title "Personal Injury Law Firm Marketing in Pittsburgh and Western PA", description, Western PA FAQ | /law-firm-marketing/pittsburgh-pa |
+
+## 2026-12-25: Pages that dropped (owner request, 7-day rule waived)
+
+| Change | Page |
+|---|---|
+| Title starts with the brand name | / |
+| Description with query wording, coverage FAQ | /law-firm-marketing/tampa-fl, /law-firm-marketing/orlando-fl, /law-firm-marketing/dallas-tx |
+| Title names solicitor advertising, paid social paragraph, FAQ | /law-firm-marketing/uk |
+| Title and description "Legal Intake Services", 2 FAQs | /legal-intake |
+| Job description section, FAQ, title | /blog/intake-specialist |
+| Name examples table, FAQ, title | /blog/law-firm-names |
