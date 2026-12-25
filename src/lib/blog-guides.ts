@@ -141,12 +141,12 @@ export const GUIDE_POSTS: Post[] = [
   {
     slug: "intake-specialist",
     title: "Intake Specialist: Role, Skills and Duties at a Law Firm",
-    metaTitle: "Intake Specialist: Role, Skills and Duties",
+    metaTitle: "Intake Specialist: Role, Skills and Job Description",
     description:
       "What a law firm intake specialist does, the skills the job needs, a first call checklist and how to measure intake so more leads become signed cases.",
     category: "Legal Intake",
     datePublished: "2026-12-02",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-25",
     primaryKeyword: "intake specialist",
     related: { label: "See legal intake", href: "/legal-intake" },
     faqs: [
@@ -157,6 +157,10 @@ export const GUIDE_POSTS: Post[] = [
       {
         q: "Is an intake specialist the same as a receptionist?",
         a: "No. A receptionist routes calls and greets visitors. An intake specialist owns the conversation with a potential new client from first contact to hand-off. That includes screening, collecting details, following up with people who did not answer and keeping records the attorneys and marketing team can use.",
+      },
+      {
+        q: "What goes in a law firm intake specialist job description?",
+        a: "A law firm intake specialist job description usually covers answering new inquiries by phone, text and web form, asking screening questions, recording facts in the CRM, following up with people who did not answer, booking consultations and reporting on outcomes. It should also state that the role does not give legal advice.",
       },
       {
         q: "Can an intake specialist give legal advice?",
@@ -203,6 +207,20 @@ export const GUIDE_POSTS: Post[] = [
           ["Persistence", "Many people are reached on a later attempt"],
           ["Discipline with scripts", "Every lead should hear the same questions"],
           ["Knowing the limits", "Staff who are not lawyers must not give legal advice"],
+        ],
+      },
+      { type: "h2", text: "Intake specialist job description" },
+      { type: "p", text: "Use this as a starting point for a legal intake specialist job description. Adjust it to your practice areas, hours and tools." },
+      {
+        type: "ul",
+        items: [
+          "Answer new inquiries by phone, text, chat and web form, within minutes during business hours.",
+          "Ask the firm's screening questions and record the answers in the CRM.",
+          "Check conflicts and whether the matter fits the firm's case criteria, and pass it to an attorney.",
+          "Book consultations and send retainer paperwork when an attorney approves the case.",
+          "Follow up with people who did not answer, on a set schedule.",
+          "Mark every inquiry as signed, declined or lost, with the reason.",
+          "Never give legal advice or tell a caller whether they have a case.",
         ],
       },
       { type: "h2", text: "A first call checklist" },
@@ -501,18 +519,22 @@ export const GUIDE_POSTS: Post[] = [
   {
     slug: "law-firm-names",
     title: "Law Firm Names: Rules, Ideas and How to Choose One",
-    metaTitle: "Law Firm Names: Rules, Ideas and How to Choose",
+    metaTitle: "Law Firm Names: Examples, Rules and How to Choose",
     description:
       "How to choose a law firm name: the 5 common naming styles, the ethics rules a name must follow, an 8 step process and the mistakes to avoid.",
     category: "Legal Marketing",
     datePublished: "2026-12-02",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-25",
     primaryKeyword: "law firm names",
     related: { label: "See law firm marketing", href: "/law-firm-marketing" },
     faqs: [
       {
         q: "How do I choose a law firm name?",
         a: "Start with the rules in your state, then decide between a surname name and a trade name. Check that the name is accurate, easy to say and spell, available as a web address and not already used by another firm. Ask a few people outside the firm to repeat it back.",
+      },
+      {
+        q: "What are some examples of law firm names?",
+        a: "Most law firm names follow a few patterns: one or more surnames, such as Surname and Surname; a surname plus a word like Law, Law Group or Legal; a practice area, such as Surname Injury Law; or a place, such as City Injury Lawyers. Any name must be truthful and not misleading under your state's rules.",
       },
       {
         q: "Can a law firm use a trade name?",
@@ -535,6 +557,20 @@ export const GUIDE_POSTS: Post[] = [
       { type: "h2", text: "How do you choose a law firm name?" },
       { type: "p", text: "Law firm names have to do two jobs. They must follow your state's professional conduct rules, which bar any name that is false or misleading. They must also be easy for a stranger to remember, say and search for. Start with the rules, then choose between a surname and a trade name." },
       { type: "p", text: "This guide is for lawyers opening a firm, and for existing firms thinking about a change. It covers the common styles, the rules and a process for deciding. The name is one part of the brand. For the rest, read our guide to [law firm branding](/blog/law-firm-branding)." },
+      { type: "h2", text: "Law firm name examples" },
+      { type: "p", text: "These examples show the patterns, using placeholders instead of real firms. Swap in your own surnames, practice area or city, then check the result against your state's rules." },
+      {
+        type: "table",
+        caption: "Law firm name patterns with examples",
+        head: ["Pattern", "Example", "Works best when"],
+        rows: [
+          ["Surnames", "[Surname] and [Surname]", "The founding lawyers want their names on the door"],
+          ["Surname plus firm word", "[Surname] Law Group", "A solo or small firm wants a name that can grow"],
+          ["Practice area", "[Surname] Injury Law", "The firm does one kind of work"],
+          ["Place", "[City] Injury Lawyers", "The firm serves one area and the name is not misleading"],
+          ["Descriptive trade name", "[Descriptive word] Injury Law", "Your state allows trade names and the name is truthful"],
+        ],
+      },
       { type: "h2", text: "The 5 common styles of law firm names" },
       { type: "p", text: "Almost every firm name fits one of five styles. None is best for every firm. The table shows the trade-offs." },
       {

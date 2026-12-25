@@ -17,7 +17,7 @@ const DFT = "https://www.gov.uk/government/statistics/reported-road-casualties-g
 const OIC = "https://www.officialinjuryclaim.org.uk/media/32mhbxbj/oic-july-september-2026-data-publication.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in the UK: Meta Ads Within SRA Rules",
+  title: "Law Firm Marketing in the UK: Solicitor Advertising Within SRA Rules",
   description:
     "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA rules, the referral fee ban and the CAP Code.",
   path: PATH,
@@ -90,6 +90,7 @@ const config: CityPageConfig = {
   approach: {
     title: "How we run campaigns for UK firms",
     paras: [
+      "Advertising for solicitors usually means two paid channels. Search ads reach people already looking for a solicitor. Paid social on Facebook and Instagram reaches a broad audience before they search, as long as it stays non-intrusive and non-targeted at individuals. Both send people to your own form, and both are judged on signed clients.",
       "Ads go to broad audiences on Facebook and Instagram, never as direct messages to individuals, and people contact your firm through your own form. Charges and no win, no fee terms are stated accurately, and your landing pages show your SRA number and digital badge.",
       "Campaigns run in your own Meta ad account. Our fee is a management fee for the marketing, not a payment per lead or per claim, so it is not tied to the number of referrals.",
       <>Enquiries are screened, followed up fast and tracked to signed clients. Read about <Link href="/legal-intake" className={A}>legal intake</Link> and <Link href="/tracking-and-attribution" className={A}>tracking and attribution</Link>.</>,
@@ -121,6 +122,7 @@ const config: CityPageConfig = {
     { q: "What must law firm ads say?", a: "Under paragraph 8.8 of the SRA Code, publicity must be accurate and not misleading, including about charges. The CAP non-broadcast code, enforced by the ASA, also covers online ads." },
     { q: "Do our landing pages need the SRA badge?", a: "Firms must show their SRA number and the SRA digital badge prominently on their website under Transparency Rule 4.1, mandatory since 25 November 2019." },
     { q: "What did the SRA's December 2024 warning notice cover?", a: "Cold calling, door knocking, directly targeted online messaging, oversight of third-party lead generators, and making the risks of no win, no fee clear." },
+    { q: "Is paid social advertising allowed for solicitors?", a: "Yes, within SRA guidance. Paid social ads on Facebook and Instagram are allowed when they are non-intrusive and non-targeted, publicity is accurate and not misleading, and people choose to contact the firm themselves through its own form." },
     { q: "Do you have results from UK firms?", a: "Not yet published. Our published legal results are US campaigns, including 530 leads in 7 days for a Texas personal injury firm." },
   ],
 };
