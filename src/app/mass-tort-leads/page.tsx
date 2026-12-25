@@ -122,7 +122,23 @@ const config: LegalLeadPageConfig = {
       "Your firm approves every ad against its state bar rules",
     ],
   },
+  guide3: {
+    eyebrow: "Vetted leads",
+    title: ["Vetted mass tort leads:", "what verification covers"],
+    paras: [
+      "Lead sellers use words like vetted, qualified and verified for very different checks. Before you compare offers, ask exactly what was checked and when. For our campaigns, every claimant goes through these checks before reaching your intake team.",
+      "What we do not do is collect or review medical records. Record retrieval and the final eligibility decision stay with your firm, because only your attorneys can decide whether a claimant fits the tort.",
+    ],
+    list: [
+      "Criteria match: product use or exposure, dates and diagnosis, against the criteria your firm sets",
+      "State: where the claimant lives, so claims match the states you take",
+      "Representation: whether they already signed with another firm",
+      "Phone verification: the number is confirmed before the lead is sent",
+      "Exclusivity: the claimant goes only to your firm, never resold",
+    ],
+  },
   faqs: [
+    { q: "What are vetted mass tort leads?", a: "Vetted mass tort leads are claimants who have already been checked against a tort's criteria, such as product use, dates, diagnosis, state and whether they have a lawyer, before they reach intake. Ask every provider exactly which checks were done, because the word is used loosely." },
     { q: "What is a mass tort?", a: "A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone." },
     { q: "Can mass tort firms use Facebook advertising?", a: "Yes. Plaintiff firms can run mass tort Facebook advertising in their own ad account, with one campaign per tort and every claimant screened against the case criteria before intake. The firm approves every ad against its state bar rules." },
     { q: "What is a mass tort lead?", a: "A mass tort lead is a person who may qualify for a specific mass tort, such as a defective product or drug case, and has asked to speak to a law firm. A good lead has already been screened against the case criteria." },

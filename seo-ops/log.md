@@ -8,3 +8,4 @@
 | 2026-12-24 pm | Evening run | 2 pages improved; see seo-ops/daily/2026-12-24-pm.md |
 | 2026-12-25 am | Morning run | 3 city pages improved; see seo-ops/daily/2026-12-25-am.md |
 | 2026-12-25 | Dropped pages (owner request) | 8 pages; see seo-ops/daily/2026-12-25-dropped-pages.md |
+| 2026-12-25 pm | Evening run | 2 money pages improved; see seo-ops/daily/2026-12-25-pm.md |
