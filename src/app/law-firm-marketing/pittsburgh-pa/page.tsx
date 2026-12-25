@@ -9,9 +9,9 @@ const RULES = "https://www.padisciplinaryboard.org/for-attorneys/rules/rule/3/th
 const REPORT = "https://www.padisciplinaryboard.org/Storage/media/pdfs/20260319/145428-2025annualreport.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Personal Injury Law Firm Marketing in Pittsburgh, PA",
+  title: "Personal Injury Law Firm Marketing in Pittsburgh and Western PA",
   description:
-    "Law firm marketing for Pittsburgh personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads.",
+    "Lawyer marketing for Pittsburgh and Western PA personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads.",
   path: PATH,
 });
 
@@ -102,6 +102,7 @@ const config: CityPageConfig = {
     { q: "Can a Pittsburgh law firm pay for personal injury leads?", a: "Yes, within limits. The comments to Pennsylvania Rule 7.2 allow paying a lead generator only if it does not recommend the lawyer, does not suggest the referral is unpaid, and does not claim to have analyzed the person's legal problem." },
     { q: "Is a Facebook ad a solicitation under Pennsylvania rules?", a: "Generally no. The comments to Rule 7.3 say a communication directed to the general public, such as an Internet banner ad or a website, is not a solicitation. Text messages, however, count as live person-to-person contact." },
     { q: "Can a Pittsburgh firm advertise for cases it plans to refer out?", a: "No. Rule 7.2(j) bars advertising a practice limited to particular cases unless they are a principal part of the firm's practice, and bars advertising as a pretext to refer cases to other lawyers." },
+    { q: "Do you cover law firms across Western Pennsylvania?", a: "Yes. Campaigns can cover Pittsburgh, Allegheny County or the Western Pennsylvania counties your firm serves, such as Washington, Butler, Westmoreland and Beaver counties, with each ad naming a responsible lawyer or firm." },
     { q: "Do you have results from Pittsburgh firms?", a: "Not yet published. Our published legal results are national campaigns, including 530 leads in 7 days for a Texas personal injury firm." },
   ],
 };

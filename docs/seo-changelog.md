@@ -516,3 +516,11 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 |---|---|
 | Sections on legal lead cost and a good cost per signed case, 1 FAQ | /cost-per-signed-case-calculator |
 | Title "Facebook Ads for Personal Injury Lawyers: 7-Step Guide", example ad, budget section, 1 FAQ | /blog/facebook-ads-for-personal-injury-lawyers |
+
+## 2026-12-25 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Google Ads vs Facebook ads paragraph, Google Ads FAQ | /law-firm-marketing/houston-tx |
+| Description with "lawyer marketing", Tarrant County FAQ | /law-firm-marketing/fort-worth-tx |
+| Title "Personal Injury Law Firm Marketing in Pittsburgh and Western PA", description, Western PA FAQ | /law-firm-marketing/pittsburgh-pa |

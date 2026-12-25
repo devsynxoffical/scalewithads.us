@@ -6,3 +6,4 @@
 | 2026-12-23 pm | Evening run | 2 pages improved; see seo-ops/daily/2026-12-23-pm.md |
 | 2026-12-24 am | Morning run | 2 pages improved, 1 internal link; see seo-ops/daily/2026-12-24-am.md |
 | 2026-12-24 pm | Evening run | 2 pages improved; see seo-ops/daily/2026-12-24-pm.md |
+| 2026-12-25 am | Morning run | 3 city pages improved; see seo-ops/daily/2026-12-25-am.md |
