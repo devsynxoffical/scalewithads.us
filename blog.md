@@ -15,7 +15,7 @@ Featured guide
 How much MVA leads cost under each pricing model, what drives the price, our published cost per lead, and how to find your cost per signed case.
 By Scale With Ads™ Team [Read article](https://www.scalewithads.us/blog/how-much-do-mva-leads-cost)
 ## More guides
-[Legal Marketing](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) November 23, 2026 3 min read
+[Legal Marketing](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) November 23, 2026 4 min read
 ### [How to Get Workers' Comp Leads: A Practical Guide for Attorneys](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)
 Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
 [Read article](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)

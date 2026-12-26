@@ -8,16 +8,17 @@ url: https://www.scalewithads.us/blog/how-to-get-workers-comp-leads
 Legal Marketing
 # How to Get Workers' Comp Leads: A Practical Guide for Attorneys
 Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
-Scale With Ads™ Team November 23, 2026 Updated November 29, 2026 3 min read
+Scale With Ads™ Team November 23, 2026 Updated December 26, 2026 4 min read
 Legal Marketing
 In this guide
 - 01 Where workers' comp leads come from
 - 02 Reaching injured workers with Meta Ads
 - 03 The questions that qualify a workers' comp lead
-- 04 Follow-up and tracking
-- 05 Common mistakes
-- 06 Key takeaways
-- 07 Frequently asked questions
+- 04 Should you buy workers' comp case leads?
+- 05 Follow-up and tracking
+- 06 Common mistakes
+- 07 Key takeaways
+- 08 Frequently asked questions
 Workers' compensation cases come from people who were hurt on the job and are now dealing with an employer's insurer. Many only look for a lawyer after a claim is denied, delayed or cut off. This guide covers where those leads come from and how to generate them yourself. If you would rather have them generated for your firm, see our [workers comp leads](https://www.scalewithads.us/workers-comp-leads) service.
 ## Where workers' comp leads come from
 - Referrals from past clients, doctors and other attorneys.
@@ -33,6 +34,14 @@ You cannot target people by injury or medical condition on Meta, and you should 
 - 4 Are you receiving medical treatment?
 - 5 Do you already have a lawyer?
 Short, specific questions keep form completion high while filtering out people your intake team cannot help.
+## Should you buy workers' comp case leads?
+You can buy workers' comp case leads from lead sellers, but check what you are paying for. Shared leads are sold to several firms, so the injured worker may already be talking to another lawyer by the time you call. Exclusive leads go to one firm only.
+- How was the lead generated, and what did the ad say?
+- Is the lead exclusive to your firm, or shared?
+- Which screening questions did the worker answer?
+- Which state was the injury in?
+- How old is the lead when you receive it?
+The other route is to build your own campaign in your firm's ad account, so every lead is exclusive and you own the data. See our [workers comp leads](https://www.scalewithads.us/workers-comp-leads) service for how we set that up.
 ## Follow-up and tracking
 Injured workers often contact more than one firm. An instant text and email, and a call within minutes, make a large difference. Track every lead from first contact to signed case, so budget moves toward the audiences and ads that produce cases, not just form fills.
 ## Common mistakes
@@ -49,6 +58,10 @@ Injured workers often contact more than one firm. An instant text and email, and
 ## Frequently asked questions
 How do attorneys get workers' comp leads?
 Through referrals, search, social ads and lead vendors. Social ads let a firm reach workers in high-injury jobs before they search, and a short form screens for a work injury, reporting, claim status and representation before intake calls.
+How do you generate workers' compensation leads for attorneys?
+Run ads to workers in the jobs and industries where injuries are common, in the areas your firm serves. Send clicks to a short form that asks whether they were hurt at work, reported it, had a claim denied or delayed and already have a lawyer, then reply within seconds and call within minutes.
+Can you buy workers' comp case leads?
+Yes, from lead sellers, but ask whether each lead is exclusive or shared, how it was generated, which screening questions were answered and how old it is. Shared leads go to several firms. Building your own campaign keeps every lead exclusive to your firm.
 Can you target injured workers on Facebook?
 Meta removed many sensitive targeting options, including health-related ones, so you cannot target people by injury. Instead, campaigns reach workers by job, industry and location, and the ad and form do the qualifying.
 What questions should a workers' comp lead form ask?
@@ -67,10 +80,11 @@ In this guide
 - 01 Where workers' comp leads come from
 - 02 Reaching injured workers with Meta Ads
 - 03 The questions that qualify a workers' comp lead
-- 04 Follow-up and tracking
-- 05 Common mistakes
-- 06 Key takeaways
-- 07 Frequently asked questions
+- 04 Should you buy workers' comp case leads?
+- 05 Follow-up and tracking
+- 06 Common mistakes
+- 07 Key takeaways
+- 08 Frequently asked questions
 [Related Get workers comp leads Open](https://www.scalewithads.us/workers-comp-leads) Free strategy call
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
