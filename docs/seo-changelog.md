@@ -542,3 +542,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 |---|---|
 | Vetted leads section, FAQ | /mass-tort-leads |
 | Description, 2 FAQs (live call leads, buying leads) | /personal-injury-lead-generation |
+
+## 2026-12-26 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Description, FAQ on what we do and do not offer (intent fix) | /law-firm-marketing/austin-tx |
