@@ -548,3 +548,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Description, FAQ on what we do and do not offer (intent fix) | /law-firm-marketing/austin-tx |
+
+## 2026-12-26: Indexing fix, internal links
+
+| Change | Page |
+|---|---|
+| Text link to /blog/find-hidden-facebook-interests | /blog/law-firm-advertising-examples, /blog/can-lawyers-advertise-on-facebook |

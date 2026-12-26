@@ -725,6 +725,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "A checklist before you launch a law firm Facebook ad" },
       { type: "ol", items: ["Read your state bar's current advertising rules.", "Put the responsible lawyer or firm, and the office location if required, in the ad.", "Remove any promise or prediction about results.", "Add disclaimers to past results and testimonials where needed.", "Check whether your state requires filing or a label.", "Only text or message people who asked to be contacted.", "Have a lawyer at your firm approve the final ad and landing page."] },
       { type: "callout", title: "Other states", text: "This guide covers four states we have read from the official source. For Texas and every channel, not only Facebook, read our guide to [attorney advertising rules](/blog/attorney-advertising-rules). Rules in other states differ, so check with your own state bar before you run ads." },
+      { type: "p", text: "Once your ads follow the rules, the next question is who sees them. Our guide on [how to find hidden Facebook interests](/blog/find-hidden-facebook-interests) shows how to research audiences beyond the crowded legal interests." },
       { type: "h2", text: "Key takeaways" },
       { type: "ul", items: ["Lawyers can advertise on Facebook in the United States.", "State bars set the rules, and they differ on filing, labels and required details.", "Never promise outcomes, and be careful with testimonials and past results.", "See how we run compliant campaigns in [Facebook ads for lawyers](/facebook-ads-for-lawyers) and [personal injury marketing](/personal-injury-marketing)."] },
     ],
@@ -872,7 +873,7 @@ export const POSTS: Post[] = [
       { type: "h2", text: "Retargeting ad example" },
       { type: "h3", text: "7. Follow-up ad for people who visited but did not call" },
       { type: "ul", items: ["Primary text: Still have questions after your accident? [Firm Name] answers calls and messages from [hours]. Tap to finish your short form or call [phone].", "Headline: Questions about your case?", "Audience: people who visited your accident pages in the last 30 days and did not submit a form", "Keep it general: no mention of the person's injury or case"] },
-      { type: "p", text: "For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](/facebook-ads-for-lawyers) and [Google Ads for lawyers](/google-ads-for-lawyers)." },
+      { type: "p", text: "For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](/facebook-ads-for-lawyers) and [Google Ads for lawyers](/google-ads-for-lawyers). To choose who sees the Facebook examples, see [how to find hidden Facebook interests](/blog/find-hidden-facebook-interests)." },
       { type: "h2", text: "Real results from law firm ads built this way" },
       { type: "p", text: "The templates above follow the same structure as the campaigns we run for personal injury firms. These are real results from those campaigns, each read from a dated Meta Ads dashboard. Past results do not guarantee future results; cost depends on state, case type and intake speed." },
       {
