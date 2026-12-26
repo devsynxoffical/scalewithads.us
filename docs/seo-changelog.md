@@ -554,3 +554,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Text link to /blog/find-hidden-facebook-interests | /blog/law-firm-advertising-examples, /blog/can-lawyers-advertise-on-facebook |
+
+## 2026-12-26 evening: SEO run
+
+| Change | Page |
+|---|---|
+| Buying case leads section, 2 FAQs | /blog/how-to-get-workers-comp-leads |
