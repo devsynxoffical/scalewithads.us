@@ -1,6 +1,6 @@
 ---
 title: "Personal Injury Law Firm Marketing in Austin, TX"
-description: "Law firm marketing for Austin personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County."
+description: "Personal injury lawyer advertising agency for Austin firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County."
 url: https://www.scalewithads.us/law-firm-marketing/austin-tx
 ---
 
@@ -133,6 +133,7 @@ The State Bar of Texas 2025-26 profile lists 11,667 active attorneys in Travis C
 Yes, within limits. Rule 7.03 bars paying non-lawyers for referrals but allows reasonable advertising fees. Comment 13 permits paying lead generators only if they do not recommend the lawyer or imply the referral is free or based on analyzing the case, and payment complies with Rule 5.04.
 Rule 7.02 requires every ad to name a lawyer responsible for its content and that lawyer's primary practice location. If an ad mentions contingent fees, it must say whether the client will pay other expenses, such as litigation costs. All content must be truthful and not misleading under Rule 7.01.
 Usually, yes. Under Rule 7.04, non-exempt ads must be filed with the State Bar of Texas Advertising Review Committee within 10 days after first use, with a $100 fee. Firms can ask for optional pre-approval at least 30 days before the ad runs. Website pages other than the homepage are exempt.
+No. We run paid Facebook and Instagram ads for Austin personal injury firms, with the landing pages, screening forms and instant follow-up that turn clicks into cases. We do not post organic content, send email newsletters or build full firm websites.
 Not yet published. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results.
 ## Get a campaign plan for Austin
 We review your case types, your market and what your state bar allows before we write a single ad. Past results do not guarantee future results.
