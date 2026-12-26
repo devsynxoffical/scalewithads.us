@@ -65,7 +65,7 @@ Google responsive search ads take headlines of up to 30 characters and descripti
 - Headline: Questions about your case?
 - Audience: people who visited your accident pages in the last 30 days and did not submit a form
 - Keep it general: no mention of the person's injury or case
-For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) .
+For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) . To choose who sees the Facebook examples, see [how to find hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) .
 ## Real results from law firm ads built this way
 The templates above follow the same structure as the campaigns we run for personal injury firms. These are real results from those campaigns, each read from a dated Meta Ads dashboard. Past results do not guarantee future results; cost depends on state, case type and intake speed.
 Published law firm Meta Ads results Campaign Leads Cost per lead Ad spend Dates

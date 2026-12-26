@@ -53,6 +53,7 @@ Pennsylvania's Rule 7.2 is detailed about content. Paid endorsements must be dis
 - 7 Have a lawyer at your firm approve the final ad and landing page.
 Other states
 This guide covers four states we have read from the official source. For Texas and every channel, not only Facebook, read our guide to [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) . Rules in other states differ, so check with your own state bar before you run ads.
+Once your ads follow the rules, the next question is who sees them. Our guide on [how to find hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) shows how to research audiences beyond the crowded legal interests.
 ## Key takeaways
 - Lawyers can advertise on Facebook in the United States.
 - State bars set the rules, and they differ on filing, labels and required details.

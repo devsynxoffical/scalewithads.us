@@ -9470,6 +9470,7 @@ Pennsylvania's Rule 7.2 is detailed about content. Paid endorsements must be dis
 - 7 Have a lawyer at your firm approve the final ad and landing page.
 Other states
 This guide covers four states we have read from the official source. For Texas and every channel, not only Facebook, read our guide to [attorney advertising rules](https://www.scalewithads.us/blog/attorney-advertising-rules) . Rules in other states differ, so check with your own state bar before you run ads.
+Once your ads follow the rules, the next question is who sees them. Our guide on [how to find hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) shows how to research audiences beyond the crowded legal interests.
 ## Key takeaways
 - Lawyers can advertise on Facebook in the United States.
 - State bars set the rules, and they differ on filing, labels and required details.
@@ -9700,7 +9701,7 @@ Google responsive search ads take headlines of up to 30 characters and descripti
 - Headline: Questions about your case?
 - Audience: people who visited your accident pages in the last 30 days and did not submit a form
 - Keep it general: no mention of the person's injury or case
-For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) .
+For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) . To choose who sees the Facebook examples, see [how to find hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) .
 ## Real results from law firm ads built this way
 The templates above follow the same structure as the campaigns we run for personal injury firms. These are real results from those campaigns, each read from a dated Meta Ads dashboard. Past results do not guarantee future results; cost depends on state, case type and intake speed.
 Published law firm Meta Ads results Campaign Leads Cost per lead Ad spend Dates
