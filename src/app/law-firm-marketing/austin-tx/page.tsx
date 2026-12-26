@@ -10,7 +10,7 @@ const A = "font-bold text-purple-700 underline underline-offset-4";
 export const metadata: Metadata = pageMeta({
   title: "Personal Injury Law Firm Marketing in Austin, TX",
   description:
-    "Law firm marketing for Austin personal injury firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County.",
+    "Personal injury lawyer advertising agency for Austin firms: Meta ads in your own account, State Bar of Texas compliant, screened leads across Travis County.",
   path: PATH,
 });
 
@@ -97,6 +97,7 @@ const config: CityPageConfig = {
     TX_FAQ.leads,
     TX_FAQ.content,
     TX_FAQ.filing,
+    { q: "Do you offer social media management or email marketing for Austin law firms?", a: "No. We run paid Facebook and Instagram ads for Austin personal injury firms, with the landing pages, screening forms and instant follow-up that turn clicks into cases. We do not post organic content, send email newsletters or build full firm websites." },
     { q: "Do you have results from Austin firms?", a: "Not yet published. Our published results include 530 leads in 7 days for a Texas personal injury firm. Past results do not guarantee future results." },
   ],
 };
