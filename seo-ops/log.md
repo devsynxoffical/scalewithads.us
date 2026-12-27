@@ -12,3 +12,4 @@
 | 2026-12-26 am | Morning run | Austin intent fix; see seo-ops/daily/2026-12-26-am.md |
 | 2026-12-26 | Internal links (indexing fix) | 2 links to /blog/find-hidden-facebook-interests |
 | 2026-12-26 pm | Evening run | Workers comp guide improved; see seo-ops/daily/2026-12-26-pm.md |
+| 2026-12-27 am | Morning run | Pay per lead page improved; see seo-ops/daily/2026-12-27-am.md |
