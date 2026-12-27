@@ -560,3 +560,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Buying case leads section, 2 FAQs | /blog/how-to-get-workers-comp-leads |
+
+## 2026-12-27 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Title, description, contract FAQ | /pay-per-lead-for-attorneys |

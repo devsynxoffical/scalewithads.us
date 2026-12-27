@@ -8,9 +8,9 @@ const PATH = "/pay-per-lead-for-attorneys";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Pay Per Lead for Attorneys: How It Works",
+  title: "Pay Per Lead for Attorneys: Pricing and What to Ask",
   description:
-    "Pay per lead for attorneys explained: how it works, what you pay for, shared vs exclusive leads, and how it compares with running your own campaigns.",
+    "Pay per lead for attorneys explained: how pricing works, what a contract should say, shared vs exclusive leads, and how it compares with your own campaigns.",
   path: PATH,
 });
 
@@ -129,6 +129,7 @@ const config: PillarPageConfig = {
   faqs: [
     { q: "What is pay per lead for attorneys?", a: "It is a pricing model where a law firm pays a fixed price for every lead a vendor delivers. The vendor runs the advertising and owns the lead source. The firm is billed for each lead whether or not that person becomes a client, so results depend heavily on lead quality and follow-up speed." },
     { q: "How much do attorneys pay per lead?", a: "Prices vary widely by case type, state, exclusivity and how well leads are screened, so we do not quote vendor prices. For comparison, our own published campaigns, run in clients' ad accounts, cost $17.13 to $26.93 per lead. The number that matters is cost per signed case." },
+    { q: "What should a pay per lead contract for attorneys include?", a: "Put the key terms in writing: the case types and areas you will pay for, whether each lead is exclusive or shared and with how many firms, the screening questions every lead must answer, how fast leads are delivered, what counts as a bad lead and how credits work, any monthly cap, and how you can cancel." },
     { q: "Is pay per lead legal for lawyers?", a: "Lawyers can generally pay for advertising and lead generation, but each state bar regulates how. Rules cover what the ads say, how leads are obtained and how the provider is paid. Illinois, for example, addresses lead generators directly in its Rule 7.2. Check your own state bar's rules before you sign." },
     { q: "What is the difference between pay per lead and pay per call?", a: "With pay per lead you pay for each form submission that meets the agreed criteria. With pay per call you pay for each inbound phone call that lasts longer than a set time. Calls are often warmer, but you still pay for calls that turn out not to be cases." },
     { q: "Are shared leads worth buying?", a: "They can be, for a firm that calls within seconds and wants low-cost volume. The same person is contacted by several firms, so the first good conversation usually wins. Compare shared and exclusive leads on what each signed case costs, not on the price of one lead." },
