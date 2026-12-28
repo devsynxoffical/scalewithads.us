@@ -14,3 +14,4 @@
 | 2026-12-26 pm | Evening run | Workers comp guide improved; see seo-ops/daily/2026-12-26-pm.md |
 | 2026-12-27 am | Morning run | Pay per lead page improved; see seo-ops/daily/2026-12-27-am.md |
 | 2026-12-27 pm | Evening run | No changes: nothing eligible with demand; see seo-ops/daily/2026-12-27-pm.md |
+| 2026-12-28 am | Morning run (Monday positions) | PI Facebook ads mastermind page; see seo-ops/daily/2026-12-28-am.md |

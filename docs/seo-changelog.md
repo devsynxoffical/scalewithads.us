@@ -566,3 +566,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Title, description, contract FAQ | /pay-per-lead-for-attorneys |
+
+## 2026-12-28 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Description, link to written guide | /private-mastermind/personal-injury-facebook-ads |

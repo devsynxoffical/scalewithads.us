@@ -22,7 +22,7 @@ const VIMEO_ID = "1245761641";
 const POSTER = "/images/mastermind/personal-injury-sniper-method.jpg";
 const VIDEO_TITLE = "Personal Injury Facebook Ads: Sniper Method Mastermind";
 const DESCRIPTION =
-  "Sniper Method mastermind for PI law firms and agencies: find hidden Facebook audiences for car, motorcycle, 18-wheeler and rideshare accident cases.";
+  "Personal injury Facebook ads mastermind for law firms and agencies: the Sniper Method for hidden audiences in car, motorcycle, truck and rideshare cases.";
 
 export const metadata: Metadata = {
   ...pageMeta({ title: "Personal Injury Facebook Ads: Sniper Method Mastermind", description: DESCRIPTION, path: PATH }),
@@ -177,7 +177,7 @@ export default function PersonalInjuryFacebookAdsMastermindPage() {
               Whether you run a personal injury law firm or manage Facebook ads for attorneys, finding untapped audiences can help you:
             </p>
             <p className="mt-5 text-sm text-stone-600 leading-relaxed">
-              See how we apply it in our <Link href="/exclusive-mva-leads" className={A}>exclusive MVA leads</Link> and <Link href="/personal-injury-lead-generation" className={A}>personal injury lead generation</Link> campaigns, or read the written guide to <Link href="/blog/find-hidden-facebook-interests" className={A}>finding hidden Facebook interests</Link>.
+              See how we apply it in our <Link href="/exclusive-mva-leads" className={A}>exclusive MVA leads</Link> and <Link href="/personal-injury-lead-generation" className={A}>personal injury lead generation</Link> campaigns, or read the written guides to <Link href="/blog/find-hidden-facebook-interests" className={A}>finding hidden Facebook interests</Link> and <Link href="/blog/facebook-ads-for-personal-injury-lawyers" className={A}>Facebook ads for personal injury lawyers</Link>.
             </p>
           </div>
           <ul className="space-y-3">
