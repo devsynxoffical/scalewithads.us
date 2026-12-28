@@ -1,6 +1,6 @@
 ---
 title: "Personal Injury Facebook Ads: Sniper Method Mastermind"
-description: "Sniper Method mastermind for PI law firms and agencies: find hidden Facebook audiences for car, motorcycle, 18-wheeler and rideshare accident cases."
+description: "Personal injury Facebook ads mastermind for law firms and agencies: the Sniper Method for hidden audiences in car, motorcycle, truck and rideshare cases."
 url: https://www.scalewithads.us/private-mastermind/personal-injury-facebook-ads
 ---
 
@@ -46,7 +46,7 @@ Spotting new opportunities instead of bidding on the same audiences as every oth
 Why this matters
 ## Stop targeting the same audiences as every other PI agency
 Whether you run a personal injury law firm or manage Facebook ads for attorneys, finding untapped audiences can help you:
-See how we apply it in our [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) and [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) campaigns, or read the written guide to [finding hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) .
+See how we apply it in our [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) and [personal injury lead generation](https://www.scalewithads.us/personal-injury-lead-generation) campaigns, or read the written guides to [finding hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) and [Facebook ads for personal injury lawyers](https://www.scalewithads.us/blog/facebook-ads-for-personal-injury-lawyers) .
 - Generate more relevant potential case inquiries.
 - Find new audience segments your competitors miss.
 - Cut wasted ad spend on irrelevant targeting.
