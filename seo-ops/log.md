@@ -16,3 +16,4 @@
 | 2026-12-27 pm | Evening run | No changes: nothing eligible with demand; see seo-ops/daily/2026-12-27-pm.md |
 | 2026-12-28 am | Morning run (Monday positions) | PI Facebook ads mastermind page; see seo-ops/daily/2026-12-28-am.md |
 | 2026-12-28 pm | Evening run | No changes: nothing eligible with demand; see seo-ops/daily/2026-12-28-pm.md |
+| 2026-12-29 am | Morning run | Law firm branding guide; see seo-ops/daily/2026-12-29-am.md |

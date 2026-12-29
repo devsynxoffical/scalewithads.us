@@ -282,18 +282,22 @@ export const GUIDE_POSTS: Post[] = [
   {
     slug: "law-firm-branding",
     title: "Law Firm Branding: A Practical Guide for Small Firms",
-    metaTitle: "Law Firm Branding: A Practical Guide",
+    metaTitle: "Law Firm Branding: A Practical Guide for Lawyers",
     description:
-      "Law firm branding in plain terms: what a brand is, the 7 parts to decide, a step by step process and how branding makes your advertising work harder.",
+      "Law firm branding and legal branding in plain terms: what a brand is, the 7 parts to decide, a step by step process and how it makes your ads work harder.",
     category: "Legal Marketing",
     datePublished: "2026-12-02",
-    dateModified: "2026-12-02",
+    dateModified: "2026-12-29",
     primaryKeyword: "law firm branding",
     related: { label: "See law firm marketing", href: "/law-firm-marketing" },
     faqs: [
       {
         q: "What is law firm branding?",
         a: "Law firm branding is the set of choices that make a firm recognizable and tell people what it stands for. It includes the firm's name, the clients it serves, its message, its visual style and the way staff treat people. A brand is what clients remember and repeat to others.",
+      },
+      {
+        q: "What is personal branding for a lawyer?",
+        a: "Personal branding for a lawyer is how one attorney is known: the cases they focus on, how they explain things and where people see them, such as the firm website, a profile page, talks or social media. For a solo or small firm, the lawyer's personal brand and the firm's brand are often the same thing.",
       },
       {
         q: "Does a small law firm need a brand?",
