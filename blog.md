@@ -53,7 +53,7 @@ What a law firm intake specialist does, the skills the job needs, a first call c
 [Read article](https://www.scalewithads.us/blog/intake-specialist)
 [Legal Marketing](https://www.scalewithads.us/blog/law-firm-branding) December 2, 2026 5 min read
 ### [Law Firm Branding: A Practical Guide for Small Firms](https://www.scalewithads.us/blog/law-firm-branding)
-Law firm branding in plain terms: what a brand is, the 7 parts to decide, a step by step process and how branding makes your advertising work harder.
+Law firm branding and legal branding in plain terms: what a brand is, the 7 parts to decide, a step by step process and how it makes your ads work harder.
 [Read article](https://www.scalewithads.us/blog/law-firm-branding)
 [Legal Marketing](https://www.scalewithads.us/blog/best-law-firm-websites) December 2, 2026 6 min read
 ### [Best Law Firm Websites: 12 Things They Have in Common](https://www.scalewithads.us/blog/best-law-firm-websites)
