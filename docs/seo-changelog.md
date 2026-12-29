@@ -572,3 +572,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Description, link to written guide | /private-mastermind/personal-injury-facebook-ads |
+
+## 2026-12-29 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Title, description, personal branding FAQ | /blog/law-firm-branding |
