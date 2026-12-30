@@ -578,3 +578,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Title, description, personal branding FAQ | /blog/law-firm-branding |
+
+## 2026-12-30 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Print ad example, design tips, small firm section, FAQ | /blog/law-firm-advertising-examples |
