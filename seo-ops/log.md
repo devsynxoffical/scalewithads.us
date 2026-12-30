@@ -19,3 +19,4 @@
 | 2026-12-29 am | Morning run | Law firm branding guide; see seo-ops/daily/2026-12-29-am.md |
 | 2026-12-29 pm | Evening run | No changes: nothing eligible with demand; see seo-ops/daily/2026-12-29-pm.md |
 | 2026-12-30 am | Morning run | Law firm advertising examples; see seo-ops/daily/2026-12-30-am.md |
+| 2026-12-30 pm | Evening run | Facebook ads for lawyers FAQs; see seo-ops/daily/2026-12-30-pm.md |
