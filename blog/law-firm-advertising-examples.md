@@ -8,19 +8,22 @@ url: https://www.scalewithads.us/blog/law-firm-advertising-examples
 Legal Marketing
 # Law Firm Advertising Examples: 7 Ad Templates for Personal Injury Firms
 Law firm advertising examples you can adapt: Facebook, Google and retargeting ad templates for personal injury firms, plus the ad mistakes that break bar rules.
-Scale With Ads™ Team December 18, 2026 Updated December 23, 2026 7 min read
+Scale With Ads™ Team December 18, 2026 Updated December 30, 2026 9 min read
 Legal Marketing
 In this guide
 - 01 How to use these law firm advertising examples
 - 02 Facebook ad examples for personal injury lawyers
 - 03 Google Ads examples for law firms
 - 04 Retargeting ad example
-- 05 Real results from law firm ads built this way
-- 06 Attorney advertising examples that break the rules
-- 07 A checklist for every law firm ad
-- 08 Key takeaways
-- 09 Frequently asked questions
-Good law firm advertising examples share one structure: a hook that names the reader's situation, a short body, one clear next step and the details the state bar requires, such as the responsible lawyer and office location. Below are 7 templates for Facebook, Google and retargeting, the real results our law firm campaigns produced, and the mistakes that break bar rules.
+- 05 Law firm print ad example
+- 06 Law firm ad design tips
+- 07 Running these templates at a small law firm
+- 08 Real results from law firm ads built this way
+- 09 Attorney advertising examples that break the rules
+- 10 A checklist for every law firm ad
+- 11 Key takeaways
+- 12 Frequently asked questions
+Good law firm advertising examples share one structure: a hook that names the reader's situation, a short body, one clear next step and the details the state bar requires, such as the responsible lawyer and office location. Below are 7 templates for Facebook, Google and retargeting, a print ad layout, design tips, the real results our law firm campaigns produced, and the mistakes that break bar rules.
 ## How to use these law firm advertising examples
 These are templates we wrote for this guide, not ads copied from client accounts. Each one shows the structure we use for personal injury firms: a hook that names the situation, a short body, one clear next step and the details state bars require. Replace every [bracket] with your own facts, delete anything that is not true for your firm, and have a lawyer at your firm approve the final version. This is not legal advice.
 Before you run any example
@@ -66,6 +69,21 @@ Google responsive search ads take headlines of up to 30 characters and descripti
 - Audience: people who visited your accident pages in the last 30 days and did not submit a form
 - Keep it general: no mention of the person's injury or case
 For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](https://www.scalewithads.us/facebook-ads-for-lawyers) and [Google Ads for lawyers](https://www.scalewithads.us/google-ads-for-lawyers) . To choose who sees the Facebook examples, see [how to find hidden Facebook interests](https://www.scalewithads.us/blog/find-hidden-facebook-interests) .
+## Law firm print ad example
+Print ads in local papers, magazines and directories follow the same structure, with less room and no form. This layout works for a quarter page or a full page.
+- Headline: Hurt in an accident in [City]? Talk to a local injury lawyer.
+- Body: One or two short sentences on the cases you take and the areas you serve.
+- Next step: one phone number and one short web address or QR code that goes to a matching landing page.
+- Required details: [Responsible lawyer], [City] office, and any label or disclosure your state requires.
+- Tracking: use a phone number and web address that appear only in this ad, so you can count the calls and visits it produces.
+## Law firm ad design tips
+- Lead with the reader's situation, not the firm's name.
+- Use one message and one next step per ad.
+- Keep text readable on a phone: short lines and high contrast.
+- Use real photos of your lawyers or office, or simple graphics. Many states restrict dramatizations and actors unless they are labeled.
+- Match the landing page to the ad, so the headline the person clicked is the first thing they see.
+## Running these templates at a small law firm
+A small firm does not need many ads to start. Pick one case type, run one Facebook ad and one form for it in the areas you serve, and make sure someone can call every lead within minutes. Once that campaign produces signed cases at a cost you can live with, add the next case type.
 ## Real results from law firm ads built this way
 The templates above follow the same structure as the campaigns we run for personal injury firms. These are real results from those campaigns, each read from a dated Meta Ads dashboard. Past results do not guarantee future results; cost depends on state, case type and intake speed.
 Published law firm Meta Ads results Campaign Leads Cost per lead Ad spend Dates
@@ -104,6 +122,8 @@ What are examples of unethical attorney advertising?
 Common examples are guaranteeing or predicting a result, advertising a verdict without saying the client received less after it was reduced, a no fee claim with no cost disclosure, undisclosed paid endorsements and unlabeled dramatizations. Each of these is covered by state rules such as Texas Rule 7.01, California Rule 7.1 and Pennsylvania Rule 7.2.
 Can I copy these law firm ad templates?
 Yes, they are written to be adapted. Replace every bracket with your own details, remove anything that is not true for your firm, and have a lawyer at your firm check the final ad against your state bar's rules before it runs.
+Can a small law firm use these Facebook ad templates?
+Yes. Start with one template for the case type you most want, fill in your own details, and run it to the areas you serve with a short screening form. Make sure someone can call every lead within minutes, then add a second case type once the first produces signed cases.
 Are there real results from law firm Facebook ads?
 Yes. Our published law firm campaigns include 530 leads in 7 days at $26.93 per lead for a Texas personal injury firm, 76 MVA leads in 5 days at $17.13 per lead and 203 MVA leads in 21 days at $18.69 per lead. Each figure comes from a dated Meta Ads dashboard.
 Which type of ad works best for a personal injury firm?
@@ -121,11 +141,14 @@ In this guide
 - 02 Facebook ad examples for personal injury lawyers
 - 03 Google Ads examples for law firms
 - 04 Retargeting ad example
-- 05 Real results from law firm ads built this way
-- 06 Attorney advertising examples that break the rules
-- 07 A checklist for every law firm ad
-- 08 Key takeaways
-- 09 Frequently asked questions
+- 05 Law firm print ad example
+- 06 Law firm ad design tips
+- 07 Running these templates at a small law firm
+- 08 Real results from law firm ads built this way
+- 09 Attorney advertising examples that break the rules
+- 10 A checklist for every law firm ad
+- 11 Key takeaways
+- 12 Frequently asked questions
 [Related See law firm advertising Open](https://www.scalewithads.us/law-firm-advertising) Free strategy call
 Get a 90-day Meta Ads plan for your business.
 [Book a call](https://www.scalewithads.us/contact)
