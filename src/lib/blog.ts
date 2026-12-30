@@ -836,7 +836,7 @@ export const POSTS: Post[] = [
       "Law firm advertising examples you can adapt: Facebook, Google and retargeting ad templates for personal injury firms, plus the ad mistakes that break bar rules.",
     category: "Legal Marketing",
     datePublished: "2026-12-18",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     primaryKeyword: "law firm advertising examples",
     related: { label: "See law firm advertising", href: "/law-firm-advertising" },
     faqs: [
@@ -853,6 +853,10 @@ export const POSTS: Post[] = [
         a: "Yes, they are written to be adapted. Replace every bracket with your own details, remove anything that is not true for your firm, and have a lawyer at your firm check the final ad against your state bar's rules before it runs.",
       },
       {
+        q: "Can a small law firm use these Facebook ad templates?",
+        a: "Yes. Start with one template for the case type you most want, fill in your own details, and run it to the areas you serve with a short screening form. Make sure someone can call every lead within minutes, then add a second case type once the first produces signed cases.",
+      },
+      {
         q: "Are there real results from law firm Facebook ads?",
         a: "Yes. Our published law firm campaigns include 530 leads in 7 days at $26.93 per lead for a Texas personal injury firm, 76 MVA leads in 5 days at $17.13 per lead and 203 MVA leads in 21 days at $18.69 per lead. Each figure comes from a dated Meta Ads dashboard.",
       },
@@ -862,7 +866,7 @@ export const POSTS: Post[] = [
       },
     ],
     body: [
-      { type: "p", text: "Good law firm advertising examples share one structure: a hook that names the reader's situation, a short body, one clear next step and the details the state bar requires, such as the responsible lawyer and office location. Below are 7 templates for Facebook, Google and retargeting, the real results our law firm campaigns produced, and the mistakes that break bar rules." },
+      { type: "p", text: "Good law firm advertising examples share one structure: a hook that names the reader's situation, a short body, one clear next step and the details the state bar requires, such as the responsible lawyer and office location. Below are 7 templates for Facebook, Google and retargeting, a print ad layout, design tips, the real results our law firm campaigns produced, and the mistakes that break bar rules." },
       { type: "h2", text: "How to use these law firm advertising examples" },
       { type: "p", text: "These are templates we wrote for this guide, not ads copied from client accounts. Each one shows the structure we use for personal injury firms: a hook that names the situation, a short body, one clear next step and the details state bars require. Replace every [bracket] with your own facts, delete anything that is not true for your firm, and have a lawyer at your firm approve the final version. This is not legal advice." },
       { type: "callout", title: "Before you run any example", text: "Check your state's rules first. Our guide to [attorney advertising rules](/blog/attorney-advertising-rules) compares Texas, Florida, California, Illinois and Pennsylvania, with links to the official rules." },
@@ -886,6 +890,13 @@ export const POSTS: Post[] = [
       { type: "h3", text: "7. Follow-up ad for people who visited but did not call" },
       { type: "ul", items: ["Primary text: Still have questions after your accident? [Firm Name] answers calls and messages from [hours]. Tap to finish your short form or call [phone].", "Headline: Questions about your case?", "Audience: people who visited your accident pages in the last 30 days and did not submit a form", "Keep it general: no mention of the person's injury or case"] },
       { type: "p", text: "For how these ads fit into one campaign per case type, see [Facebook ads for lawyers](/facebook-ads-for-lawyers) and [Google Ads for lawyers](/google-ads-for-lawyers). To choose who sees the Facebook examples, see [how to find hidden Facebook interests](/blog/find-hidden-facebook-interests)." },
+      { type: "h2", text: "Law firm print ad example" },
+      { type: "p", text: "Print ads in local papers, magazines and directories follow the same structure, with less room and no form. This layout works for a quarter page or a full page." },
+      { type: "ul", items: ["Headline: Hurt in an accident in [City]? Talk to a local injury lawyer.", "Body: One or two short sentences on the cases you take and the areas you serve.", "Next step: one phone number and one short web address or QR code that goes to a matching landing page.", "Required details: [Responsible lawyer], [City] office, and any label or disclosure your state requires.", "Tracking: use a phone number and web address that appear only in this ad, so you can count the calls and visits it produces."] },
+      { type: "h2", text: "Law firm ad design tips" },
+      { type: "ul", items: ["Lead with the reader's situation, not the firm's name.", "Use one message and one next step per ad.", "Keep text readable on a phone: short lines and high contrast.", "Use real photos of your lawyers or office, or simple graphics. Many states restrict dramatizations and actors unless they are labeled.", "Match the landing page to the ad, so the headline the person clicked is the first thing they see."] },
+      { type: "h2", text: "Running these templates at a small law firm" },
+      { type: "p", text: "A small firm does not need many ads to start. Pick one case type, run one Facebook ad and one form for it in the areas you serve, and make sure someone can call every lead within minutes. Once that campaign produces signed cases at a cost you can live with, add the next case type." },
       { type: "h2", text: "Real results from law firm ads built this way" },
       { type: "p", text: "The templates above follow the same structure as the campaigns we run for personal injury firms. These are real results from those campaigns, each read from a dated Meta Ads dashboard. Past results do not guarantee future results; cost depends on state, case type and intake speed." },
       {
