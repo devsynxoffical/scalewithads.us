@@ -584,3 +584,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Print ad example, design tips, small firm section, FAQ | /blog/law-firm-advertising-examples |
+
+## 2026-12-30 evening: SEO run
+
+| Change | Page |
+|---|---|
+| 2 FAQs: Facebook PPC, Facebook marketing vs ads | /facebook-ads-for-lawyers |
