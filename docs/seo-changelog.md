@@ -590,3 +590,10 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | 2 FAQs: Facebook PPC, Facebook marketing vs ads | /facebook-ads-for-lawyers |
+
+## 2026-12-31 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Internal link to workers comp guide | /blog/law-firm-advertising-examples |
+| Internal link to workers comp guide | /blog/how-to-choose-a-legal-lead-generation-company |
