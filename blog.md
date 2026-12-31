@@ -19,7 +19,7 @@ By Scale With Ads™ Team [Read article](https://www.scalewithads.us/blog/how-mu
 ### [How to Get Workers' Comp Leads: A Practical Guide for Attorneys](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)
 Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
 [Read article](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads)
-[Legal Marketing](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) November 24, 2026 3 min read
+[Legal Marketing](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company) November 24, 2026 4 min read
 ### [How to Choose a Legal Lead Generation Company: 8 Criteria](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company)
 8 criteria for choosing a legal lead generation company, a comparison of the 4 lead source types, the red flags to avoid and the questions to ask a vendor.
 [Read article](https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-company)

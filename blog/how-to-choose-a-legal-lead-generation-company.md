@@ -8,7 +8,7 @@ url: https://www.scalewithads.us/blog/how-to-choose-a-legal-lead-generation-comp
 Legal Marketing
 # How to Choose a Legal Lead Generation Company: 8 Criteria
 8 criteria for choosing a legal lead generation company, a comparison of the 4 lead source types, the red flags to avoid and the questions to ask a vendor.
-Scale With Ads™ Team November 24, 2026 Updated November 29, 2026 3 min read
+Scale With Ads™ Team November 24, 2026 Updated November 29, 2026 4 min read
 Legal Marketing
 In this guide
 - 01 How do you choose a legal lead generation company?
@@ -37,7 +37,7 @@ Ads in your own account (in-house or agency) Yes Your firm Ad spend to the platf
 - 7 Reporting: you see cost per lead and cost per signed case, by case type.
 - 8 Proof: the company publishes results with dates and dashboards, not only testimonials.
 ## One campaign per case type
-Car accidents, mass torts and workplace injuries need different ads and different screening questions. Ask whether the company runs a separate campaign for each case type, such as [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) , [mass tort leads](https://www.scalewithads.us/mass-tort-leads) and [workers comp leads](https://www.scalewithads.us/workers-comp-leads) .
+Car accidents, mass torts and workplace injuries need different ads and different screening questions. Ask whether the company runs a separate campaign for each case type, such as [exclusive MVA leads](https://www.scalewithads.us/exclusive-mva-leads) , [mass tort leads](https://www.scalewithads.us/mass-tort-leads) and [workers comp leads](https://www.scalewithads.us/workers-comp-leads) . For workplace injuries, our guide on [how to get workers' comp leads](https://www.scalewithads.us/blog/how-to-get-workers-comp-leads) lists the screening questions to ask.
 ## Red flags
 - No answer on whether leads are shared.
 - No screening questions on the form.
