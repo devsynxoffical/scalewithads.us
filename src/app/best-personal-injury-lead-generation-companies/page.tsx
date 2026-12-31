@@ -8,7 +8,7 @@ const PATH = "/best-personal-injury-lead-generation-companies";
 const A = "font-bold text-purple-700 underline underline-offset-4";
 
 export const metadata: Metadata = pageMeta({
-  title: "Best Personal Injury Lead Generation Companies",
+  title: "Best Personal Injury Lead Generation Companies: How to Compare",
   description:
     "How to compare personal injury lead generation companies: the 4 provider types, 8 criteria, red flags and a fair comparison table. We are one option.",
   path: PATH,
@@ -148,6 +148,7 @@ const config: PillarPageConfig = {
   ],
   faqs: [
     { q: "Who are the best personal injury lead generation companies?", a: "The best one depends on your firm. Compare providers by type (shared, exclusive vendor, pay per signed case or ads in your own account) and score each on exclusivity, screening, verification, speed, ownership, compliance, reporting and proof." },
+    { q: "What do personal injury lead generation companies do?", a: "They find people who were recently injured and want to talk to a lawyer, then pass those inquiries to law firms. Some sell the same lead to several firms, some sell exclusive leads, some deliver live calls and some, like agencies, run the ads in your own account so you own every lead and the data." },
     { q: "What are PI leads?", a: "PI leads are inquiries from people who were injured, for example in a car or truck accident or at work, and want to speak with a personal injury lawyer. Good PI leads are screened for the incident, injuries, treatment and existing representation before your intake team calls." },
     { q: "Are shared personal injury leads worth it?", a: "They can work for firms that call instantly and want low-cost volume, but the same person may be sold to several firms. Compare them with exclusive leads on cost per signed case." },
     { q: "What is the difference between a lead vendor and a marketing agency?", a: "A lead vendor runs its own ads and sells you the leads. An agency like ours runs ads in your firm's account, so you own the source, the data and the history." },

@@ -597,3 +597,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 |---|---|
 | Internal link to workers comp guide | /blog/law-firm-advertising-examples |
 | Internal link to workers comp guide | /blog/how-to-choose-a-legal-lead-generation-company |
+
+## 2026-12-31 evening: SEO run
+
+| Change | Page |
+|---|---|
+| Title, FAQ on what PI lead gen companies do | /best-personal-injury-lead-generation-companies |
