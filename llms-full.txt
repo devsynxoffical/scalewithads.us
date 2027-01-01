@@ -2375,6 +2375,8 @@ What we do not do is collect or review medical records. Record retrieval and the
 Mass Tort Leads FAQ
 ## Questions about mass tort leads.
 Vetted mass tort leads are claimants who have already been checked against a tort's criteria, such as product use, dates, diagnosis, state and whether they have a lawyer, before they reach intake. Ask every provider exactly which checks were done, because the word is used loosely.
+Qualified mass tort leads are claimants whose answers match the case criteria your firm sets, such as product use, exposure dates, diagnosis and no current lawyer. Qualified means they passed that screening. Medical records and the final eligibility decision still sit with your firm.
+Run one campaign per tort in your firm's own ad account. Ads ask about product use, never about a medical condition, because Meta does not allow ads that imply the viewer has one. A short form then screens dates, diagnosis and representation before intake calls.
 A mass tort is a legal action where many people are injured by the same product, drug or event. Each person files an individual claim, which is different from a class action, where one case represents everyone.
 Yes. Plaintiff firms can run mass tort Facebook advertising in their own ad account, with one campaign per tort and every claimant screened against the case criteria before intake. The firm approves every ad against its state bar rules.
 A mass tort lead is a person who may qualify for a specific mass tort, such as a defective product or drug case, and has asked to speak to a law firm. A good lead has already been screened against the case criteria.
