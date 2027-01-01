@@ -196,6 +196,7 @@ Each lead answers questions about accident date, injury type, medical treatment,
 Prices vary by state, case type and exclusivity. Shared leads cost less per lead but convert worse. Track cost per signed case to compare sources fairly.
 No. We do not sell pay per call leads. Our campaigns produce screened form leads in your own ad account, each person gets an automatic text within seconds, and your intake team is alerted to call within minutes, with the screening answers in front of them.
 No. We do not sell leads. We build and run personal injury campaigns in your firm's own Meta ad account, so every lead is exclusive to your firm, never resold, and the ads and data stay with you if you stop.
+No one can honestly guarantee signed cases, because outcomes depend on the facts, your intake speed and your state's rules. Some vendors guarantee a number of leads or replace invalid ones. We do not guarantee results; we show dated dashboards from past campaigns and report cost per lead and cost per signed case.
 Exclusive leads, transparent reporting, campaigns in your own ad account, real screening, compliance with bar rules and published results.
 ## Get a PI lead plan for your firm
 Tell us your case types and your market. We reply within one business day with a campaign plan, built in your own ad account. Past results do not guarantee future results.
