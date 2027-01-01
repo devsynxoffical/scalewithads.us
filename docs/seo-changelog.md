@@ -609,3 +609,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Description, 2 FAQs | /mass-tort-leads |
+
+## 2027-01-01 evening: SEO run
+
+| Change | Page |
+|---|---|
+| FAQ on guaranteed leads | /personal-injury-lead-generation |
