@@ -603,3 +603,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | Title, FAQ on what PI lead gen companies do | /best-personal-injury-lead-generation-companies |
+
+## 2027-01-01 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Description, 2 FAQs | /mass-tort-leads |
