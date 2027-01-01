@@ -106,6 +106,10 @@ const faqs: Faq[] = [
     a: "No. We do not sell leads. We build and run personal injury campaigns in your firm's own Meta ad account, so every lead is exclusive to your firm, never resold, and the ads and data stay with you if you stop.",
   },
   {
+    q: "Can personal injury leads be guaranteed?",
+    a: "No one can honestly guarantee signed cases, because outcomes depend on the facts, your intake speed and your state's rules. Some vendors guarantee a number of leads or replace invalid ones. We do not guarantee results; we show dated dashboards from past campaigns and report cost per lead and cost per signed case.",
+  },
+  {
     q: "What makes a good personal injury lead generation company?",
     a: "Exclusive leads, transparent reporting, campaigns in your own ad account, real screening, compliance with bar rules and published results.",
   },
