@@ -31,3 +31,7 @@
 
 date | URL | type of change | main keyword | position before | commit
 ---|---|---|---|---|---
+2027-01-02 | / | title (65 to 52 characters) | facebook ads agency for personal injury law firms | 27.9 (90 days) | 0503bd9
+2027-01-02 | /law-firm-marketing/uk | title (68 to 58 characters) | law firm marketing uk | 52.0 (90 days) | 3ca3d6c
+2027-01-02 | /law-firm-marketing/pittsburgh-pa | title (63 to 57 characters) | law firm marketing pittsburgh | 25.4 (90 days) | 2b532a0
+2027-01-02 | /llms.txt | AEO: audience line and date | n/a | n/a | 3f9f307
