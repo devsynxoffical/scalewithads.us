@@ -24,3 +24,4 @@
 | 2026-12-31 pm | Evening run | Best PI lead generation companies title and FAQ; see seo-ops/daily/2026-12-31-pm.md |
 | 2027-01-01 am | Morning run | Mass tort leads description and 2 FAQs; see seo-ops/daily/2027-01-01-am.md |
 | 2027-01-01 pm | Evening run | PI lead generation FAQ; see seo-ops/daily/2027-01-01-pm.md |
+| 2027-01-02 am | Morning run | Workers comp guide source table; see seo-ops/daily/2027-01-02-am.md |
