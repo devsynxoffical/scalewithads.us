@@ -1,5 +1,5 @@
 ---
-title: "Law Firm Marketing in the UK: Solicitor Advertising Within SRA Rules"
+title: "UK Law Firm Marketing: Solicitor Advertising and SRA Rules"
 description: "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA rules, the referral fee ban and the CAP Code."
 url: https://www.scalewithads.us/law-firm-marketing/uk
 ---

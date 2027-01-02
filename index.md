@@ -1,5 +1,5 @@
 ---
-title: "Scale With Ads: Facebook Ads Agency for Personal Injury Law Firms"
+title: "Personal Injury Facebook Ads Agency | Scale With Ads"
 description: "Facebook advertising agency for personal injury law firms: exclusive case leads from Meta ads, screened and followed up in minutes, with real legal results"
 url: https://www.scalewithads.us
 ---

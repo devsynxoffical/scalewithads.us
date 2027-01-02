@@ -1,5 +1,5 @@
 ---
-title: "Personal Injury Law Firm Marketing in Pittsburgh and Western PA"
+title: "Pittsburgh Law Firm Marketing for Western PA Injury Firms"
 description: "Lawyer marketing for Pittsburgh and Western PA personal injury firms: Meta ads in your own account, written to Pennsylvania ad rules, with screened leads."
 url: https://www.scalewithads.us/law-firm-marketing/pittsburgh-pa
 ---
