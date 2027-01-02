@@ -25,3 +25,9 @@
 | 2027-01-01 am | Morning run | Mass tort leads description and 2 FAQs; see seo-ops/daily/2027-01-01-am.md |
 | 2027-01-01 pm | Evening run | PI lead generation FAQ; see seo-ops/daily/2027-01-01-pm.md |
 | 2027-01-02 am | Morning run | Workers comp guide source table; see seo-ops/daily/2027-01-02-am.md |
+| 2027-01-02 day0 | Day 0 audit, version 2 prompt | pages.csv, keywords.csv, plan.md v2; no live changes; see seo-ops/daily/2027-01-02-day0.md |
+
+## Version 2 log (from 3 Jan 2027)
+
+date | URL | type of change | main keyword | position before | commit
+---|---|---|---|---|---
