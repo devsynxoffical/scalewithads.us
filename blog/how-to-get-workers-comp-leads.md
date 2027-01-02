@@ -1,14 +1,14 @@
 ---
 title: "How to Get Workers' Comp Leads: Guide for Attorneys"
-description: "Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget."
+description: "How attorneys find and generate workers' compensation leads: the 4 sources compared, reaching injured workers with Meta Ads, screening questions and mistakes."
 url: https://www.scalewithads.us/blog/how-to-get-workers-comp-leads
 ---
 
 [Book Call](https://www.scalewithads.us/contact)
 Legal Marketing
 # How to Get Workers' Comp Leads: A Practical Guide for Attorneys
-Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.
-Scale With Ads™ Team November 23, 2026 Updated December 26, 2026 4 min read
+How attorneys find and generate workers' compensation leads: the 4 sources compared, reaching injured workers with Meta Ads, screening questions and mistakes.
+Scale With Ads™ Team November 23, 2026 Updated January 2, 2027 4 min read
 Legal Marketing
 In this guide
 - 01 Where workers' comp leads come from
@@ -25,6 +25,11 @@ Workers' compensation cases come from people who were hurt on the job and are no
 - Search: people searching for a workers' comp lawyer after a problem with their claim.
 - Social ads: reaching workers in high-injury jobs before they search.
 - Lead vendors: buying leads, often shared with other firms.
+Workers' comp lead sources compared Source How it works Exclusive to your firm? How fast it scales
+Referrals Past clients, doctors and other attorneys send cases Yes Slow, depends on your network
+Search (SEO and Google Ads) Workers find you when they search after a claim problem Yes SEO is slow; search ads are fast but competitive
+Social ads (Meta) Ads reach workers in high-injury jobs, a form screens the claim Yes, when run in your own ad account Fast once the campaign is set up
+Lead vendors You buy leads someone else generated Often shared with other firms Fast, but quality varies by vendor
 ## Reaching injured workers with Meta Ads
 You cannot target people by injury or medical condition on Meta, and you should not try. Instead, campaigns reach workers by the jobs and industries where injuries are common, such as construction, warehouses, delivery and healthcare, in the areas you practice. The ad speaks to a situation the worker recognizes, and the form confirms whether they actually have a claim.
 ## The questions that qualify a workers' comp lead
