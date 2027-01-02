@@ -6,7 +6,7 @@ import { HOME_FAQS } from "@/lib/faqs";
 import { HOME_SERVICE_JSONLD, faqJsonLd, pageMeta } from "@/lib/seo";
 
 export const metadata: Metadata = pageMeta({
-  title: "Scale With Ads: Facebook Ads Agency for Personal Injury Law Firms",
+  title: "Personal Injury Facebook Ads Agency | Scale With Ads",
   description:
     "Facebook advertising agency for personal injury law firms: exclusive case leads from Meta ads, screened and followed up in minutes, with real legal results",
   path: "/",
