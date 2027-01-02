@@ -17,7 +17,7 @@ const DFT = "https://www.gov.uk/government/statistics/reported-road-casualties-g
 const OIC = "https://www.officialinjuryclaim.org.uk/media/32mhbxbj/oic-july-september-2026-data-publication.pdf";
 
 export const metadata: Metadata = pageMeta({
-  title: "Law Firm Marketing in the UK: Solicitor Advertising Within SRA Rules",
+  title: "UK Law Firm Marketing: Solicitor Advertising and SRA Rules",
   description:
     "Law firm marketing in the UK: Facebook and Instagram ads in your own ad account, planned around SRA rules, the referral fee ban and the CAP Code.",
   path: PATH,
