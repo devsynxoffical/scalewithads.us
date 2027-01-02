@@ -615,3 +615,9 @@ All figures are from published dashboards already on the site. Ops notes in seo-
 | Change | Page |
 |---|---|
 | FAQ on guaranteed leads | /personal-injury-lead-generation |
+
+## 2027-01-02 morning: SEO run
+
+| Change | Page |
+|---|---|
+| Description, lead source comparison table | /blog/how-to-get-workers-comp-leads |

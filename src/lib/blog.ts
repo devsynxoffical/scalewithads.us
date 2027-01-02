@@ -479,10 +479,10 @@ export const POSTS: Post[] = [
     title: "How to Get Workers' Comp Leads: A Practical Guide for Attorneys",
     metaTitle: "How to Get Workers' Comp Leads: Guide for Attorneys",
     description:
-      "Where workers' compensation leads come from, how to reach injured workers with Meta Ads, the questions to ask and the mistakes that waste budget.",
+      "How attorneys find and generate workers' compensation leads: the 4 sources compared, reaching injured workers with Meta Ads, screening questions and mistakes.",
     category: "Legal Marketing",
     datePublished: "2026-11-23",
-    dateModified: "2026-12-26",
+    dateModified: "2027-01-02",
     primaryKeyword: "how to get workers comp leads",
     related: { label: "Get workers comp leads", href: "/workers-comp-leads" },
     faqs: [
@@ -515,6 +515,17 @@ export const POSTS: Post[] = [
       { type: "p", text: "Workers' compensation cases come from people who were hurt on the job and are now dealing with an employer's insurer. Many only look for a lawyer after a claim is denied, delayed or cut off. This guide covers where those leads come from and how to generate them yourself. If you would rather have them generated for your firm, see our [workers comp leads](/workers-comp-leads) service." },
       { type: "h2", text: "Where workers' comp leads come from" },
       { type: "ul", items: ["Referrals from past clients, doctors and other attorneys.", "Search: people searching for a workers' comp lawyer after a problem with their claim.", "Social ads: reaching workers in high-injury jobs before they search.", "Lead vendors: buying leads, often shared with other firms."] },
+      {
+        type: "table",
+        caption: "Workers' comp lead sources compared",
+        head: ["Source", "How it works", "Exclusive to your firm?", "How fast it scales"],
+        rows: [
+          ["Referrals", "Past clients, doctors and other attorneys send cases", "Yes", "Slow, depends on your network"],
+          ["Search (SEO and Google Ads)", "Workers find you when they search after a claim problem", "Yes", "SEO is slow; search ads are fast but competitive"],
+          ["Social ads (Meta)", "Ads reach workers in high-injury jobs, a form screens the claim", "Yes, when run in your own ad account", "Fast once the campaign is set up"],
+          ["Lead vendors", "You buy leads someone else generated", "Often shared with other firms", "Fast, but quality varies by vendor"],
+        ],
+      },
       { type: "h2", text: "Reaching injured workers with Meta Ads" },
       { type: "p", text: "You cannot target people by injury or medical condition on Meta, and you should not try. Instead, campaigns reach workers by the jobs and industries where injuries are common, such as construction, warehouses, delivery and healthcare, in the areas you practice. The ad speaks to a situation the worker recognizes, and the form confirms whether they actually have a claim." },
       { type: "h2", text: "The questions that qualify a workers' comp lead" },
